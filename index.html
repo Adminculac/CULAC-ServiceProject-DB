@@ -394,6 +394,9 @@ td .res5-sw,.prop-form td .res5-sw{display:inline-flex!important;align-items:cen
 .pill.act{background:#e7f2fc;color:#0c447c;border:1px solid #1d7fd455}
 .pill.clo{background:#fbeaf0;color:#8a1145;border:1px solid #e11d6b55}
 .pill.done{background:#e3f6ee;color:#0f6e56;border:1px solid #1d9e7555}
+.reg-subf{display:flex;justify-content:space-between;align-items:center;gap:8px}.reg-subf .btn{padding:3px 10px}
+.lg-regf{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 12px;padding:7px 10px;border:1px dashed #e8a5c0;border-radius:8px;font-size:13px}.lg-regf .btn{margin-left:auto}
+.imp-notreg{margin:8px 0 12px;border:1px solid #f0b4b4;border-radius:10px;background:#fff6f6;padding:8px 12px;font-size:13px;color:#000}.imp-notreg summary{cursor:pointer;font-weight:700;color:#a1162b}.imp-notreg table{width:100%;border-collapse:collapse;margin-top:8px}.imp-notreg th,.imp-notreg td{border-bottom:1px solid #f3d0d0;padding:5px 6px;text-align:left;color:#000}.imp-notreg .r{text-align:right}
 .reg-sub{margin:14px 16px 8px;padding:7px 13px;font-size:13px;font-weight:700;color:#173355;background:#eef4fb;border-left:4px solid var(--pink);border-radius:8px}
 .net-box{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:var(--pink-xl);border-top:1px solid var(--line)}
 .net-box .nl{font-weight:700} .net-box .nv{font-family:'Sarabun';font-weight:700;font-size:22px;color:var(--pink-d);font-variant-numeric:tabular-nums}
@@ -555,6 +558,28 @@ input.money{text-align:right;font-family:'Sarabun';font-weight:500}
 .crop-sel{position:absolute;border:2.5px solid var(--pink-d);background:rgba(217,90,140,.12);box-shadow:0 0 0 9999px rgba(43,34,48,.35);pointer-events:none}
 .crop-f{display:flex;justify-content:flex-end;gap:10px;padding:10px 16px;border-top:1px solid var(--line-d)}
 @media(max-width:640px){.dec-opts,.dec-opts.two{grid-template-columns:1fr}}
+
+/* v41.2: นำเข้าข้อมูล CUERP / ธนาคาร */
+.imp-in{max-width:1280px}.imp-body{background:#fff;padding:12px 16px}
+.imp-sum{font-size:13.5px;margin-bottom:8px}.imp-legend{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.imp-tbl{width:100%;font-size:13px}.imp-tbl td{vertical-align:top;padding:8px}.imp-tbl tr.off td{opacity:.45}
+.imp-chip{display:inline-flex;align-items:center;gap:4px;border-radius:7px;padding:2px 8px;margin:2px 4px 2px 0;font-size:12.5px;border:1px solid;line-height:1.45}
+.imp-chip.fill{background:var(--green-l);border-color:#b7dfc6;color:#14532d}.imp-chip.diff{background:var(--amber-l);border-color:#e0c58a;color:#5c3a00;cursor:pointer}.imp-chip.diff input{width:auto;margin:0}
+.imp-chip.miss{background:var(--red-l);border-color:#f0b4b4;color:#8a1616}
+.imp-none{color:var(--ink)}.imp-ok{color:var(--green);font-weight:700}.imp-nm{font-size:12px;margin-top:2px;line-height:1.4}.imp-src{font-size:11.5px;margin-top:4px;color:var(--pink-d)}
+.imp-fill summary{cursor:pointer;font-weight:700;color:#14532d}.imp-fill summary span{font-weight:400;color:var(--ink);font-size:12px}.imp-fill[open] summary{margin-bottom:4px}
+.imp-new{display:inline-block;background:var(--pink-l);color:var(--pink-d);border-radius:6px;padding:0 7px;font-size:12px;font-weight:700}
+.imp-no{width:120px;margin:4px 0;padding:4px 8px;font-size:13px}
+.imp-opt{display:flex;gap:8px;align-items:flex-start;margin-top:10px;font-size:13px;font-weight:600}.imp-opt input{width:auto;margin-top:3px}
+.imp-centre{margin-top:10px;font-size:12.5px;border:1px solid var(--line-d);border-radius:10px;padding:8px 12px}.imp-centre summary{cursor:pointer;font-weight:700;color:var(--pink-d)}.imp-centre div{padding:3px 0;border-top:1px solid var(--line)}
+
+/* v41.4: แบบฟอร์มโครงการเดิม */
+.lg-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 12px;font-size:13.5px}
+.lg-seg{display:inline-flex;border:1.5px solid var(--line-d);border-radius:10px;overflow:hidden}.lg-seg button{border:0;background:#fff;padding:6px 14px;font:inherit;font-size:13px;cursor:pointer;color:var(--ink)}.lg-seg button.on{background:var(--pink-l);color:var(--pink-d);font-weight:700}
+.lg-tbl td{vertical-align:top}.lg-nm{font-weight:600;line-height:1.45}.lg-sub{font-size:12px;color:var(--ink);margin-top:2px}.lg-act{margin-top:5px}
+.lg-ok{color:var(--green);font-weight:700}.lg-no{color:var(--red);font-weight:700}.lg-cl{display:inline-block;margin-top:3px;font-size:11px;border:1px solid var(--line-d);border-radius:6px;padding:0 6px}
+.lg-budbox td:first-child input{text-align:left!important}
+.lg-fix{display:flex;gap:8px;align-items:flex-start;font-size:13px;font-weight:600;margin:0 0 10px;background:var(--pink-xl);border:1px solid var(--line-d);border-radius:8px;padding:7px 10px}.lg-fix input{width:auto;margin-top:3px}
 </style>
 </head>
 <body>
@@ -574,6 +599,7 @@ input.money{text-align:right;font-family:'Sarabun';font-weight:500}
 <button data-v="proposal"><svg class="ni" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>เขียนโครงการ (ขออนุมัติ)</button>
 <button data-v="open"><svg class="ni" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M12 12v6M9 15h6"/></svg>เปิดโครงการใหม่</button>
 <button data-v="reg"><svg class="ni" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M9 12h6M9 16h6"/></svg>ทะเบียนโครงการ</button>
+<button data-v="legacy"><svg class="ni" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>แบบฟอร์มโครงการเดิม</button>
 <div class="nav-group">งานการเงิน</div>
 <button data-v="fin"><svg class="ni" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg>บันทึกการเงิน</button>
 <button data-v="ledger"><svg class="ni" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>สมุดรับ-จ่าย</button>
@@ -584,7 +610,7 @@ input.money{text-align:right;font-family:'Sarabun';font-weight:500}
 <div class="nav-group">จัดการระบบ</div>
 <button data-v="settings"><svg class="ni" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>ตั้งค่า / สำรองข้อมูล</button>
 </nav>
-<div class="foot"><div id="clockBox" class="clock"></div><div id="roleBadge" style="margin-bottom:8px"></div><div id="syncBadge" style="margin-bottom:8px;font-size:12.5px"></div><span class="ver">v41.1</span></div>
+<div class="foot"><div id="clockBox" class="clock"></div><div id="roleBadge" style="margin-bottom:8px"></div><div id="syncBadge" style="margin-bottom:8px;font-size:12.5px"></div><span class="ver">v41.4</span></div>
 </aside>
 <button class="menu-toggle" onclick="toggleMenu()" aria-label="เปิดเมนู" aria-controls="side"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
 <button class="help-btn" onclick="openHelp()" title="วิธีใช้หน้านี้ (กด ?)" aria-label="วิธีใช้หน้านี้">?</button>
@@ -862,8 +888,8 @@ function isCoordOf(p){return !!(p&&CURRENT_USER&&personMatch(p.coordinator,CURRE
 function isVetOf(p){return !!(p&&CURRENT_USER&&personMatch(p.vet,CURRENT_USER));}
 function projRolesOf(u){const out=[];(DB.projects||[]).forEach(p=>{if(String(p.status||'').indexOf('ปิดแล้ว')===0)return;if(personMatch(p.head,u))out.push({no:p.projNo,role:'หัวหน้าโครงการ'});if(personMatch(p.coordinator,u))out.push({no:p.projNo,role:'ผู้ประสานงาน'});if(personMatch(p.vet,u))out.push({no:p.projNo,role:'สัตวแพทย์'});});return out;}
 const NAV={
-  admin:['dash','proposal','open','fin','reg','ledger','bank','settings'],
-  finance:['dash','proposal','fin','reg','ledger','bank'],
+  admin:['dash','proposal','open','fin','reg','legacy','ledger','bank','settings'],
+  finance:['dash','proposal','fin','reg','legacy','ledger','bank'],
   policy:['dash','proposal','reg'],
   exec:['dash','proposal','reg'],
   staff:['dash','proposal','fin','reg','ledger','bank']     // เจ้าหน้าที่ทั่วไป: เห็นเฉพาะโครงการที่ตนมีบทบาท (หัวหน้า/ผู้ประสานงาน/สัตวแพทย์)
@@ -980,7 +1006,7 @@ function go(v,arg){VIEW=v;document.querySelectorAll('#nav button').forEach(x=>x.
 
 function render(arg){
   const m=document.getElementById('main');
-  if(ROLE){ if(VIEW==='settings'&&!can('admin'))VIEW='dash'; if(VIEW==='fin'&&!can('record'))VIEW='dash'; if(VIEW==='open'&&!can('editProject'))VIEW='dash'; if(VIEW==='open'&&!EDIT_NO&&ROLE!=='admin')VIEW='dash'; if((VIEW==='bank'||VIEW==='ledger'||VIEW==='proposal')&&!(NAV[ROLE]||[]).includes(VIEW))VIEW='dash'; }
+  if(ROLE){ if(VIEW==='settings'&&!can('admin'))VIEW='dash'; if(VIEW==='fin'&&!can('record'))VIEW='dash'; if(VIEW==='open'&&!can('editProject'))VIEW='dash'; if(VIEW==='open'&&!EDIT_NO&&ROLE!=='admin')VIEW='dash'; if((VIEW==='bank'||VIEW==='ledger'||VIEW==='proposal'||VIEW==='legacy')&&!(NAV[ROLE]||[]).includes(VIEW))VIEW='dash'; }
   if(VIEW==='dash')m.innerHTML=vDash();
   else if(VIEW==='open')m.innerHTML=vOpen();
   else if(VIEW==='fin')m.innerHTML=vFin();
@@ -988,6 +1014,7 @@ function render(arg){
   else if(VIEW==='ledger')m.innerHTML=vLedger();
   else if(VIEW==='bank')m.innerHTML=vBank(arg);
   else if(VIEW==='proposal')m.innerHTML=vProposal(arg);
+  else if(VIEW==='legacy')m.innerHTML=vLegacy();
   else if(VIEW==='settings')m.innerHTML=vSettings();
   document.querySelectorAll('img.logo-src').forEach(i=>{i.src=LOGO;});
   document.querySelectorAll('.form-card [data-sec]').forEach(f=>{
@@ -1281,7 +1308,7 @@ function saveTx(){
   { const _p=DB.projects.find(x=>x.projNo===projNo);
     if(_p&&!canRecord(_p)){toast('คุณไม่มีสิทธิ์บันทึกรับ-จ่ายของโครงการนี้ (เฉพาะการเงิน หัวหน้าโครงการ ผู้ประสานงาน)','bad');return;}
     if(_p&&isClosed(_p)&&ROLE!=='admin'){toast('โครงการปิดแล้ว บันทึกรายการเพิ่มไม่ได้','bad');return;}
-    if(_p&&!FIN_EDIT&&document.getElementById('fType').value==='รับโอนจาก Sponsor'&&_p.fromProposal&&!stepDone(_p,'cuerp')&&ROLE!=='admin'){toast('บันทึกรับเงินได้หลังแผนขึ้นงบ CUERP (ขั้น ③) แล้ว','bad');return;} }
+    if(_p&&!FIN_EDIT&&document.getElementById('fType').value==='รับโอนจาก Sponsor'&&_p.fromProposal&&!legacyProj(_p)&&!stepDone(_p,'cuerp')&&ROLE!=='admin'){toast('บันทึกรับเงินได้หลังแผนขึ้นงบ CUERP (ขั้น ③) แล้ว','bad');return;} }
   let ok=true;const bad=(id,c)=>{document.getElementById('f-'+id).classList.toggle('bad',!c);if(!c)ok=false;};
   bad('fProj',!!projNo);bad('fAmt',amt>0);if(!ok){toast('ตรวจสอบช่องที่ไฮไลต์','bad');return;}
   { // v24: ตรวจความสมเหตุสมผลของวันที่และวงเงิน (เตือนให้ยืนยัน ไม่ปิดกั้น)
@@ -1573,7 +1600,7 @@ function vReg(arg){
   if(arg)REGSEL=arg;
   const p=DB.projects.find(x=>x.projNo===REGSEL);
   const sel=`<div class="head"><div><h1>ทะเบียนโครงการ</h1><div class="desc">${p?'ข้อมูลและสรุปการเงินแบบสด':'ค้นหาด้วยเลขที่ ชื่อโครงการ หัวหน้าโครงการ หรือผู้ประสานงาน'}</div></div>
-${p?`<div class="no-print" style="min-width:300px;max-width:400px;width:100%">${acBox('regSel',REGSEL,'reg','ค้นหา: เลขที่ · ชื่อ · หัวหน้าโครงการ · ผู้ประสานงาน')}</div>`:''}</div>`;   // v38.6: หน้ารวมเหลือช่องค้นหาช่องเดียว
+${p?`<div class="no-print" style="min-width:300px;max-width:400px;width:100%">${acBox('regSel',REGSEL,'reg','ค้นหา: เลขที่ · ชื่อ · หัวหน้าโครงการ · ผู้ประสานงาน')}</div>`:(ROLE==='admin'?`<button class="btn ghost sm no-print" onclick="impOpen()">📥 นำเข้าข้อมูล CUERP / ธนาคาร</button>`:'')}</div>`;   // v38.6: หน้ารวมเหลือช่องค้นหาช่องเดียว
   if(!p)return sel+regList();
   if(!canView(p.projNo))return sel+`<div class="panel"><div class="empty"><div class="big"></div>คุณไม่มีสิทธิ์เข้าถึงโครงการนี้<br><span style="font-size:13px">หัวหน้าโครงการ/ผู้ประสานงานเห็นได้เฉพาะโครงการของตน</span></div></div>`;
   const c=calc(p);
@@ -1664,6 +1691,7 @@ ${changeReqPanel(p)}
 </div>
 <div class="panel">
 <div class="panel-h"><h2>สรุปการเงิน<span style="font-size:12px;color:var(--muted)">(สด)</span></h2>${(isHeadOf(p)||ROLE==='admin')&&p.status!=='ปิดแล้ว'?`<button class="btn ghost sm no-print" onclick="openChangeReq('${esc(p.projNo)}','ปรับงบประมาณ')">+ ขอปรับงบประมาณ</button>`:''}</div>
+${legacyProj(p)&&(ROLE==='admin'||ROLE==='finance'||isHeadOf(p))?(()=>{const _lp=propOfProj(p);return `<div class="lg-regf no-print">${_lp?`<span class="lg-ok">✓ แบบฟอร์มงบ</span> <span class="lg-sub">${esc(_lp.legacySrc||'')}</span>`:`<span class="lg-no">ยังไม่มีแบบฟอร์มงบ</span> <span class="lg-sub">ใช้เป็นตัวเลข "เดิม" เวลาขอปรับงบ</span>`}${(ROLE==='admin'||_lp)?`<button class="btn ghost sm" onclick="lgBudget('${esc(p.projNo)}')">${_lp?(ROLE==='admin'?'ดู / แก้งบ':'ดูงบ'):'+ กรอกงบ'}</button>`:''}</div>`;})():''}
 <div class="fin-row"><span>ประมาณการรายได้</span><span class="v">${fmt(p.estRevenue)}</span></div>
 <div class="fin-row"><span>รวมรับโอนแล้ว<span style="color:var(--muted);font-size:12px">(${(c.pct*100).toFixed(0)}%)</span></span><span class="v in">${fmt(c.received)}</span></div>
 <div class="fin-row"><span>ยืมเงินรองจ่าย (สุทธิ)</span><span class="v out">${fmt(c.borrowed-c.returned)}</span></div>
@@ -1671,7 +1699,7 @@ ${changeReqPanel(p)}
       ${fee('เงินอุดหนุน ศสท. 10%',c.subsidy,c.subPaid)}
 <div class="net-box"><span class="nl">คงเหลือสุทธิ</span><span class="nv ${c.net<0?'neg':''}">${fmt(c.net)}</span></div>
 <div class="reg-sub" style="display:flex;justify-content:space-between;align-items:center">รายการรับ-จ่าย (${c.n})
-        ${canRecord(p)&&!(isClosed(p)&&ROLE!=='admin')?((stepDone(p,'cuerp')||!p.fromProposal)?`<button class="btn primary sm no-print" onclick="FIN_PROJ='${esc(p.projNo)}';go('fin')">+ เพิ่มรายการ</button>`:`<button class="btn ghost sm no-print" onclick="toast('ต้องขึ้นงบ CUERP (ขั้น ③) ก่อนบันทึกรับเงิน','bad')" title="ล็อก">บันทึกรับเงิน</button>`):''}</div>
+        ${canRecord(p)&&!(isClosed(p)&&ROLE!=='admin')?((stepDone(p,'cuerp')||legacyProj(p))?`<button class="btn primary sm no-print" onclick="FIN_PROJ='${esc(p.projNo)}';go('fin')">+ เพิ่มรายการ</button>`:`<button class="btn ghost sm no-print" onclick="toast('ต้องขึ้นงบ CUERP (ขั้น ③) ก่อนบันทึกรับเงิน','bad')" title="ล็อก">บันทึกรับเงิน</button>`):''}</div>
 <div class="tbl-wrap"><table><thead><tr><th>วันที่</th><th>ประเภท</th><th>รายละเอียด</th><th>เอกสาร</th><th class="r">รับ</th><th class="r">จ่าย</th><th class="no-print"></th></tr></thead>
 <tbody>${txRows||'<tr><td colspan="7" class="empty" style="padding:24px">ยังไม่มีรายการ</td></tr>'}</tbody></table></div>
 </div>
@@ -2144,7 +2172,7 @@ function budCatSums(b){
   (Array.isArray(b.rev)?b.rev:[]).forEach(r=>{out.rev+=bnum(r&&r.amount);});
   BUD_CATS.forEach(x=>{let t=0;((b.cats&&b.cats[x[0]])||[]).forEach(r=>{t+=bnum(r&&r.amount);});out.cats[x[0]]=t;});
   // หมวดอัตโนมัติ (สาธารณูปโภค 5% · อุดหนุน 10% · สำรอง 5%) คำนวณจากรายรับด้วยสูตรเดียวกับแบบเสนอ
-  Object.keys(BUD_AUTO).forEach(k=>{if(k in out.cats)out.cats[k]=Math.round(out.rev*autoRate(b,k));});
+  if(!b.fixed)Object.keys(BUD_AUTO).forEach(k=>{if(k in out.cats)out.cats[k]=Math.round(out.rev*autoRate(b,k));});
   return out;
 }
 function cuerpSetHtml(p){
@@ -2195,7 +2223,7 @@ function saveRenew(no,ri){
   if(embedded&&REV){
     const t=revTotals();newRev=t.rn;newExp=t.en;
     newBudget={rev:REV.rev.map(r=>({label:r.label,amount:bnum(r.neu)})),cats:{}};
-    BUD_CATS.forEach(x=>{newBudget.cats[x[0]]=REV.cats[x[0]].map(r=>({label:r.label,amount:bnum(r.neu)}));});if(REV.noRes5)newBudget.noRes5=true;
+    BUD_CATS.forEach(x=>{newBudget.cats[x[0]]=REV.cats[x[0]].map(r=>({label:r.label,amount:bnum(r.neu)}));});if(REV.noRes5)newBudget.noRes5=true;if(REV.fixed)newBudget.fixed=true;
   } else {
     const revRaw=(document.getElementById('rn_rev')||{}).value||'', expRaw=(document.getElementById('rn_exp')||{}).value||'';
     newRev=revRaw.trim()?numv('rn_rev'):null;newExp=expRaw.trim()?numv('rn_exp'):null;
@@ -2645,7 +2673,7 @@ function myTasks(){
   scopeProjects(DB.projects||[]).forEach(p=>{
     if(String(p.status||'').indexOf('ปิดแล้ว')===0)return;
     const ns=nextStepHint(p);const age=daysSince(lastActivityAt(p));
-    const legacy=(age==null&&!p.fromProposal&&!(p.steps&&Object.values(p.steps).some(x=>x&&x.done)));   // โครงการเดิมก่อนใช้ระบบ: ไม่ไล่ขั้นตอนย้อนหลัง
+    const legacy=(legacyProj(p)&&!(p.steps&&Object.values(p.steps).some(x=>x&&x.done&&!x.src)));   // v41.4: โครงการเดิม (รวมที่มีแบบฟอร์มย่อ/ข้อมูลนำเข้า) ไม่ไล่ขั้นตอนย้อนหลัง   // โครงการเดิมก่อนใช้ระบบ: ไม่ไล่ขั้นตอนย้อนหลัง
     const wr=ns?WHO_ROLE[ns.who]:'';
     const mine=!legacy&&ns&&(wr===ROLE||(wr==='head'&&isHeadOf(p))||(wr==='coord'&&(isCoordOf(p)||(isHeadOf(p)&&!p.coordinator))));
     if(mine)out.push({no:p.projNo,name:p.shortName||p.fullName||'',what:ns.what,sub:'ขั้นถัดไปของโครงการ',age:age,view:'reg',arg:p.projNo});
@@ -2677,7 +2705,7 @@ function vProposal(arg){
 }
 function vPropList(){
   const canWrite=can('proposal');
-  const list=scopeProposals(DB.proposals||[]).slice().reverse();
+  const list=scopeProposals(DB.proposals||[]).filter(x=>!x.legacy).slice().reverse();   // v41.4: ไม่แสดงแบบฟอร์มย่อของโครงการเดิม
   const rows=list.map(p=>`<tr>
 <td>${esc(p.projName)||'<span style="color:var(--muted)">(ยังไม่ตั้งชื่อ)</span>'}</td>
 <td>${esc(p.headName)}</td><td>${propPill(p.status)}${(+p.round||0)>1?`<div style="font-size:12px;margin-top:3px">ยื่นครั้งที่ ${+p.round}</div>`:''}</td>
@@ -2722,7 +2750,7 @@ function vPropForm(id){
 <div class="no-print" style="display:flex;gap:8px;align-items:center">
 ${(ROLE==='admin'&&pr.status==='ยื่นขออนุมัติ')?`<button class="btn primary sm" onclick="approveProp('${pr.id}')">พิจารณา / บันทึกมติ</button>`:''}
 <button class="btn ghost sm" onclick="PROPSEL=null;go('proposal')">← กลับรายการ</button></div></div>
-${propDecBanner(pr)}<div class="form-card prop-form">
+${pr.legacy?'<div class="dec-ban info no-print"><div class="dec-ban-n">แบบฟอร์มย่อของโครงการเดิม (บันทึกเฉพาะงบประมาณ) · แก้ไขที่เมนู <b>แบบฟอร์มโครงการเดิม</b></div></div>':''}${propDecBanner(pr)}<div class="form-card prop-form">
 <div class="no-print" style="display:flex;gap:8px;align-items:center;margin-bottom:10px;flex-wrap:wrap">
 <span style="font-size:12.5px;color:var(--muted)">คลิกที่หัวข้อเพื่อย่อ/ขยาย</span>
 <button type="button" class="btn ghost sm" onclick="propCollapseAll(true)">▸ ย่อทั้งหมด</button>
@@ -2806,7 +2834,7 @@ function bnum(v){return parseFloat((''+(v==null?'':v)).replace(/[^0-9.\-]/g,''))
 const BUD_AUTO={util:0.05,sub10:0.10,res5:0.05};
 function autoRate(b,k){return (k==='res5'&&b&&b.noRes5)?0:BUD_AUTO[k];}   // v39.6: เงินสำรองทั่วไป 5% เลือกไม่ตั้งได้
 function budToggleRes5(on){if(!BUD_EDIT)return;BUD.noRes5=!on;renderBud();budUpd();}
-function budApplyAuto(){const rev=BUD.rev.reduce((s,r)=>s+bnum(r.amount),0);Object.keys(BUD_AUTO).forEach(k=>{if(BUD.cats[k]&&BUD.cats[k][0])BUD.cats[k][0].amount=Math.round(rev*autoRate(BUD,k));});if(BUD.noRes5&&BUD.cats.res5)BUD.cats.res5.forEach(r=>r.amount=0);return rev;}
+function budApplyAuto(){const rev=BUD.rev.reduce((s,r)=>s+bnum(r.amount),0);if(BUD.fixed)return rev;Object.keys(BUD_AUTO).forEach(k=>{if(BUD.cats[k]&&BUD.cats[k][0])BUD.cats[k][0].amount=Math.round(rev*autoRate(BUD,k));});if(BUD.noRes5&&BUD.cats.res5)BUD.cats.res5.forEach(r=>r.amount=0);return rev;}
 function budTotals(){const rev=budApplyAuto();let exp=0;const subs={};BUD_CATS.forEach(x=>{const st=BUD.cats[x[0]].reduce((s,r)=>s+bnum(r.amount),0);subs[x[0]]=st;exp+=st;});return {rev,exp,subs};}
 function budRowHtml(section,cat,idx,r,pfx,auto){const dis=(BUD_EDIT&&!auto)?'':'disabled';const amtId=auto?` id="budAuto_${cat}"`:'';return `<tr><td>${pfx?`<span class="bud-no">${pfx}</span>`:''}<input value="${esc(r.label)}" ${BUD_EDIT?'':'disabled'} oninput="budSet('${section}','${cat}',${idx},'label',this.value)" placeholder="รายการ..." style="display:inline-block;width:${pfx?'calc(100% - 42px)':'100%'}"></td><td class="r"><input${amtId} value="${r.amount?fmt2(r.amount):''}" ${dis} inputmode="numeric" oninput="budSet('${section}','${cat}',${idx},'amount',this.value);budUpd()" onblur="moneyFmtInput(this)" onkeydown="if(event.key==='Enter'){event.preventDefault();this.blur();}" style="text-align:right${auto?';background:#eef6f0;color:#1f7a4d;font-weight:600':''}" ${auto?'title="คำนวณอัตโนมัติจากยอดรายรับ"':''}></td><td class="c no-print">${(BUD_EDIT&&!auto)?`<button type="button" class="btn ghost sm" onclick="budDel('${section}','${cat}',${idx})">✕</button>`:''}</td></tr>`;}
 function budTable(){const t=budTotals();let h=`<table class="bud-tbl"><thead><tr><th>รายละเอียด</th><th class="r">งบประมาณที่ตั้งไว้ (บาท)</th><th class="no-print"></th></tr></thead><tbody>`;
@@ -2819,7 +2847,7 @@ function budTable(){const t=budTotals();let h=`<table class="bud-tbl"><thead><tr
     const isRes=x[0]==='res5',resOn=!BUD.noRes5;   // v39.6
     h+=`<tr class="bud-cat"><td>${x[1]}${isRes?`<label class="res5-sw"><input type="checkbox" ${resOn?'checked':''} ${BUD_EDIT?'':'disabled'} onchange="budToggleRes5(this.checked)"> ตั้งเงินสำรองทั่วไป 5% ในโครงการนี้</label>`:''}</td><td class="r" id="budSub_${x[0]}">${fmt2(t.subs[x[0]])}</td><td class="no-print"></td></tr>`;
     if(isRes&&!resOn)return;
-    BUD.cats[x[0]].forEach((r,i)=>h+=budRowHtml('exp',x[0],i,r,(ci+1)+'.'+(i+1),(BUD_AUTO[x[0]]&&i===0)));
+    BUD.cats[x[0]].forEach((r,i)=>h+=budRowHtml('exp',x[0],i,r,(ci+1)+'.'+(i+1),(BUD_AUTO[x[0]]&&i===0&&!BUD.fixed)));
     if(BUD_EDIT)h+=`<tr class="no-print bud-add"><td colspan="3" style="padding-left:24px"><button type="button" class="btn ghost sm" onclick="budAdd('exp','${x[0]}')">+ เพิ่มรายการ</button></td></tr>`;});
   h+=`<tr class="bud-total"><td>รวมประมาณการรายจ่าย</td><td class="r" id="budExpTotal">${fmt2(t.exp)}</td><td class="no-print"></td></tr>`;
   h+=`<tr class="bud-net"><td>ประมาณการรายรับเหนือรายจ่าย</td><td class="r" id="budNet">${fmt2(t.rev-t.exp)}</td><td class="no-print"></td></tr>`;
@@ -3120,6 +3148,233 @@ function doAssignNo(id){
   notifyM('finance','โครงการเลขที่ '+no+' อนุมัติแล้ว — ขอเลข Vendor + เปิดบัญชี','โครงการเลขที่ '+no+' "'+(pr.projName||'')+'" ได้รับอนุมัติแล้ว กรุณาขอเลข Vendor และเปิดบัญชีธนาคาร',no);
   save();closeModal();render();updNotifBell();toast('ออกรหัสโครงการ '+no+' แล้ว · แจ้งการเงินแล้ว','ok');
 }
+/* ===== v41.4: แบบฟอร์มโครงการเดิม — งบประมาณแยกหมวด (ไม่ต้องมีรายละเอียด) + บัญชีธนาคารกรอกได้ทันที =====
+   โครงการที่เริ่มก่อนใช้ระบบไม่มีแบบเสนอ → ขอปรับงบแล้ว "เดิม" เป็น 0 · หน้านี้สร้างแบบฟอร์มย่อ (legacy) ผูกกับโครงการ */
+function propOfProj(p){return p&&p.fromProposal?((DB.proposals||[]).find(x=>x.id===p.fromProposal)||null):null;}
+function legacyProj(p){if(!p)return false;if(!p.fromProposal)return true;const pr=propOfProj(p);return !!(pr&&pr.legacy);}
+function budExpSum(b){const s=budCatSums(b);return Object.keys(s.cats).reduce((a,k)=>a+s.cats[k],0);}
+let LGF='open',LG_NO=null;
+function vLegacy(){
+  const canB=(ROLE==='admin'||ROLE==='finance'),canF=(ROLE==='admin');
+  const all=(DB.projects||[]).filter(legacyProj).sort((a,b)=>String(b.projNo).localeCompare(String(a.projNo)));
+  const L=all.filter(p=>LGF==='all'||!isClosed(p));
+  const noForm=L.filter(p=>!propOfProj(p)).length,noBank=L.filter(p=>!String(p.bankAccount||'').trim()).length;
+  const rows=L.map(p=>{const pr=propOfProj(p),b=pr&&pr.budget;const s=b?budCatSums(b):null;
+    const rv=b?s.rev:(+p.estRevenue||0),ex=b?budExpSum(b):(+p.estExpense||0);
+    return `<tr><td class="nowrap"><b>${esc(p.projNo)}</b>${isClosed(p)?'<div class="lg-cl">ปิดแล้ว</div>':''}</td>
+<td><div class="lg-nm">${esc(p.shortName||p.fullName||'')}</div><div class="lg-sub">${esc(personName(p.head)||'—')}</div></td>
+<td class="r nowrap"><div>${fmt2(rv)}</div><div class="lg-sub">${fmt2(ex)}</div></td>
+<td>${b?`<span class="lg-ok">✓ มีแล้ว</span><div class="lg-sub">${esc(pr.legacySrc||'')}</div>`:'<span class="lg-no">ยังไม่มี</span>'}${(canF||b)?`<div class="lg-act"><button class="btn ghost sm" onclick="lgBudget('${esc(p.projNo)}')">${b?(canF?'ดู / แก้งบ':'ดูงบ'):'กรอกงบ'}</button></div>`:''}</td>
+<td>${p.bankAccount?`<div><b>${esc(p.bankAccount)}</b></div><div class="lg-sub">${esc(p.bank||'')}${p.branch?' · '+esc(p.branch):''}</div>`:'<span class="lg-no">ยังไม่มี</span>'}${canB?`<div class="lg-act"><button class="btn ghost sm" onclick="lgBank('${esc(p.projNo)}')">${p.bankAccount?'แก้ไข':'กรอกบัญชี'}</button></div>`:''}</td></tr>`;}).join('');
+  return `<div class="head"><div><h1>แบบฟอร์มโครงการเดิม</h1><div class="desc">โครงการที่เริ่มก่อนใช้ระบบ · งบประมาณแยกหมวด (ไม่ต้องมีรายละเอียด) และบัญชีธนาคาร</div></div>
+${canF?`<button class="btn primary sm no-print" onclick="impOpen()">📥 สร้างจากไฟล์ CUERP / ธนาคาร</button>`:''}</div>
+<div class="lg-bar"><div class="lg-seg"><button class="${LGF==='open'?'on':''}" onclick="LGF='open';render()">ยังไม่ปิด</button><button class="${LGF==='all'?'on':''}" onclick="LGF='all';render()">ทั้งหมด</button></div>
+<span>${L.length} โครงการ · <b class="${noForm?'lg-no':'lg-ok'}">ยังไม่มีแบบฟอร์มงบ ${noForm}</b> · <b class="${noBank?'lg-no':'lg-ok'}">ยังไม่มีบัญชีธนาคาร ${noBank}</b></span></div>
+<div class="panel"><div class="tbl-wrap"><table class="lg-tbl"><thead><tr><th style="width:11%">เลขโครงการ</th><th>โครงการ / หัวหน้าโครงการ</th><th class="r" style="width:15%">รายรับ / รายจ่าย</th><th style="width:16%">แบบฟอร์มงบ</th><th style="width:20%">บัญชีธนาคาร</th></tr></thead>
+<tbody>${rows||'<tr><td colspan="5" class="empty" style="padding:24px">ไม่มีโครงการเดิม</td></tr>'}</tbody></table></div></div>`;}
+function lgBlankBudget(p){const b=budDefault();b.rev=[{label:'รายได้จากการดำเนินงาน',amount:+p.estRevenue||0}];b.cats.comp=[{label:'',amount:0}];b.cats.oper=[{label:'',amount:0}];b.cats.mat=[{label:'',amount:0}];return b;}
+function lgBudget(no){const p=DB.projects.find(x=>x.projNo===no);if(!p)return;const pr=propOfProj(p);LG_NO=no;
+  BUD_EDIT=(ROLE==='admin');budInit({budget:(pr&&pr.budget)||lgBlankBudget(p)});
+  openModal(`<div class="mh">งบประมาณโครงการเดิม — ${esc(no)}</div>
+<p style="font-size:13px;margin-bottom:8px">${esc(p.fullName||p.shortName||'')}${pr&&pr.legacySrc?' · ที่มา: '+esc(pr.legacySrc):''}</p>
+${BUD_EDIT?`<label class="lg-fix"><input type="checkbox" ${BUD.fixed?'checked':''} onchange="BUD.fixed=this.checked;renderBud();budUpd()"> ใช้ตัวเลขตามเอกสาร (ไม่คำนวณสาธารณูปโภค 5% · อุดหนุน 10% · สำรอง 5% ให้อัตโนมัติ)</label>`:''}
+<div id="budBox" class="lg-budbox" style="overflow-x:auto">${budTable()}</div>
+<div class="mf"><button class="btn ghost" onclick="closeModal()">${BUD_EDIT?'ยกเลิก':'ปิด'}</button>${BUD_EDIT?`<button class="btn primary" onclick="lgSaveBudget()">บันทึกแบบฟอร์มงบ</button>`:''}</div>`,{wide:true});}
+function lgUpsert(p,budget,src){let pr=propOfProj(p);
+  const rev=(budget.rev||[]).reduce((s,r)=>s+bnum(r.amount),0),exp=budExpSum(budget);
+  if(!pr){let nid;do{nid=newPropId()+Math.random().toString(36).slice(2,6);}while((DB.proposals||[]).some(x=>x.id===nid));pr={id:nid,legacy:true,status:'สมบูรณ์',createdAt:new Date().toISOString()};DB.proposals=DB.proposals||[];DB.proposals.push(pr);p.fromProposal=pr.id;}
+  Object.assign(pr,{projNo:p.projNo,projName:p.fullName||p.shortName||'',headName:personName(p.head)||'',headUser:p.headUser||'',
+    startDate:p.approvedStart||p.startDate||'',endDate:p.endDate||'',period:p.period||'',approveMeetingNo:p.meetingNo||'',approveDate:p.approveDate||'',
+    budget,budgetRevenue:rev,budgetExpense:exp,legacySrc:src,legacyAt:Date.now()});
+  p.estRevenue=rev;p.estExpense=exp;return pr;}
+function lgSaveBudget(){if(ROLE!=='admin')return;const p=DB.projects.find(x=>x.projNo===LG_NO);if(!p)return;
+  const t=budTotals();const oR=+p.estRevenue||0,oE=+p.estExpense||0;
+  if((Math.abs(oR-t.rev)>0.004||Math.abs(oE-t.exp)>0.004)&&!confirm('ประมาณการในทะเบียนโครงการจะเปลี่ยนตามแบบฟอร์มงบ\nรายรับ '+fmt2(oR)+' → '+fmt2(t.rev)+'\nรายจ่าย '+fmt2(oE)+' → '+fmt2(t.exp)+'\n\nบันทึกหรือไม่?'))return;
+  lgUpsert(p,JSON.parse(JSON.stringify(BUD)),'กรอกเอง '+new Date().toLocaleDateString('th-TH'));
+  logAct('บันทึกแบบฟอร์มงบโครงการเดิม '+p.projNo+' (รายรับ '+fmt2(t.rev)+' · รายจ่าย '+fmt2(t.exp)+')');
+  save();closeModal();render();toast('บันทึกแบบฟอร์มงบแล้ว','ok');}
+function lgBank(no){const p=DB.projects.find(x=>x.projNo===no);if(!p)return;if(!(ROLE==='admin'||ROLE==='finance')){toast('เฉพาะหัวหน้างานหรือการเงิน','bad');return;}
+  openModal(`<div class="mh">บัญชีธนาคาร — ${esc(no)}</div><p style="font-size:13px;margin-bottom:10px">${esc(p.fullName||p.shortName||'')}</p>
+<div class="grid2"><div class="fld"><label>ธนาคาร</label><input id="lb_bank" value="${esc(p.bank||'')}" placeholder="เช่น กสิกรไทย"></div><div class="fld"><label>สาขา</label><input id="lb_branch" value="${esc(p.branch||'')}"></div>
+<div class="fld"><label>เลขที่บัญชี<span class="req">*</span></label><input id="lb_acct" value="${esc(p.bankAccount||'')}" placeholder="xxx-x-xxxxx-x"></div><div class="fld"><label>ชื่อบัญชี</label><input id="lb_name" value="${esc(p.bankName||'')}"></div></div>
+<div class="mf"><button class="btn ghost" onclick="closeModal()">ยกเลิก</button><button class="btn primary" onclick="lgSaveBank('${esc(no)}')">บันทึก</button></div>`);}
+function lgSaveBank(no){const p=DB.projects.find(x=>x.projNo===no);if(!p)return;if(!(ROLE==='admin'||ROLE==='finance'))return;
+  const g=id=>((document.getElementById(id)||{}).value||'').trim();const ac=g('lb_acct');if(!ac){toast('กรอกเลขที่บัญชี','bad');return;}
+  const dup=DB.projects.find(x=>x.projNo!==no&&impAcct(x.bankAccount)&&impAcct(x.bankAccount)===impAcct(ac));
+  if(dup&&!confirm('เลขที่บัญชีนี้ใช้กับโครงการ '+dup.projNo+' อยู่แล้ว ใช้ร่วมกันหรือไม่?'))return;
+  const me=CURRENT_USER||{};p.bank=g('lb_bank');p.branch=g('lb_branch');p.bankAccount=ac;p.bankName=g('lb_name');
+  p.steps=p.steps||{};if(!stepDone(p,'bank'))p.steps.bank={done:true,by:me.email||'',byName:me.name||me.email||'',at:Date.now(),src:'แบบฟอร์มโครงการเดิม'};
+  logAct('บันทึกบัญชีธนาคารโครงการเดิม '+no+' · '+ac);save();closeModal();render();toast('บันทึกบัญชีธนาคารแล้ว','ok');}
+/* สร้างงบแยกหมวดจากรายการในรายงาน CUERP (ตัวเลขตามเอกสาร) */
+function impLegacyBudget(c){const b={rev:[],cats:{},fixed:true};BUD_CATS.forEach(x=>{b.cats[x[0]]=[];});
+  const cat=gl=>{const g=String(gl||'');if(/^5999/.test(g))return 'res5';if(!/^50/.test(g))return 'cap';if(/^5031/.test(g))return 'comp';if(/^5033/.test(g))return 'mat';if(/^504|^5052010109/.test(g))return 'util';if(/^505[456]/.test(g))return 'sub10';return 'oper';};
+  const agg={util:[],sub10:[],res5:[]};
+  (c.items||[]).forEach(it=>{if(!it.est)return;if(it.sect==='rev'){b.rev.push({label:it.label,amount:it.est});return;}const k=cat(it.gl);if(agg[k])agg[k].push(it);else b.cats[k].push({label:it.label,amount:it.est});});
+  const AL={util:'ค่าสาธารณูปโภค',sub10:'เงินอุดหนุน',res5:'เงินสำรองทั่วไป'};
+  Object.keys(agg).forEach(k=>{const a=agg[k];if(!a.length)return;const sum=Math.round(a.reduce((s,i)=>s+i.est,0)*100)/100;
+    b.cats[k]=[{label:(a.length===1&&k!=='util')?a[0].label:(AL[k]+' ('+a.map(i=>i.label).join(' · ')+')'),amount:sum}];});
+  if(!b.cats.res5.length)b.noRes5=true;
+  if(!b.rev.length)b.rev=[{label:'',amount:0}];BUD_CATS.forEach(x=>{if(!b.cats[x[0]].length)b.cats[x[0]]=[{label:'',amount:0}];});return b;}
+
+/* ===== v41.2: นำเข้าข้อมูลจากรายงาน CUERP (งบรายได้-รายจ่ายของโครงการ) และรายงานงบกระทบยอดเงินฝากธนาคาร =====
+   อ่าน PDF ในเครื่อง → จับคู่กับโครงการด้วย เลขโครงการ / ศูนย์ต้นทุน / Vendor / เลขที่บัญชี เท่านั้น (ไม่เดาจากชื่อ)
+   → เติมเฉพาะช่องที่ว่าง · ค่าที่ต่างจากเดิมให้เลือกเอง · แสดงข้อมูลที่ยังขาด */
+let IMP=null;
+const IMP_MAP={'É':'่','Ê':'้','Ř':'0','ř':'1','Ś':'2','ś':'3','Ŝ':'4','ŝ':'5','Ş':'6','ş':'7','Š':'8','š':'9'};
+function impFix(t){t=String(t||'')   // รายงานกระทบยอดธนาคาร: วรรณยุกต์/สระบนบางตัวถูกเก็บเป็นอักขระว่าง (U+0000) → ซ่อมตามรูปแบบที่พบ
+    .replace(/ฝ\u0000า/g,'ฝ่า').replace(/ฝ\u0000ก/g,'ฝึก').replace(/ป\u0000น/g,'ป็น').replace(/ป\u0000ด/g,'ปิด').replace(/\u0000(?=า)/g,'\u0e49\u0e4d')
+    .replace(/ิ\u0000(?![ก-ฮ])/g,'ิ\u0e4c').replace(/\u0000/g,'\u0e48').replace(/[ÉÊŘřŚśŜŝŞşŠš]/g,c=>IMP_MAP[c]);
+  t=t.replace(/\s+(?=[่-๋])/g,'').replace(/([่-๋])\s+(?=[ก-ฮะ-ูเ-ๆ])/g,'$1').replace(/ํา/g,'ำ');return t;}
+const IMP_MO={'มกราคม':1,'กุมภาพันธ์':2,'มีนาคม':3,'เมษายน':4,'พฤษภาคม':5,'มิถุนายน':6,'กรกฎาคม':7,'สิงหาคม':8,'กันยายน':9,'ตุลาคม':10,'พฤศจิกายน':11,'ธันวาคม':12};
+function impDate(s){const m=String(s||'').replace(/\s+/g,'').match(/(\d{1,2})(?:เดือน)?([ก-๙]+?)(?:พ\.ศ\.)?(\d{4})/);if(!m||!IMP_MO[m[2]])return '';
+  return (+m[3]-543)+'-'+String(IMP_MO[m[2]]).padStart(2,'0')+'-'+String(+m[1]).padStart(2,'0');}
+function impNum(s){const m=String(s||'').replace(/\s/g,'').match(/^\(?(-?)([\d,]+\.\d\d)(-?)\)?$/);if(!m)return null;const v=parseFloat(m[2].replace(/,/g,''));return (m[1]||m[3]||/^\(/.test(String(s).trim()))?-v:v;}
+function impSeg(r,x0,x1){return impFix(r.items.filter(i=>i.x>=x0&&i.x<x1).map(i=>i.s).join('')).replace(/\s+/g,' ').trim();}
+async function impPages(file){const lib=await loadPdfJs();const doc=await lib.getDocument({data:new Uint8Array(await file.arrayBuffer())}).promise;const out=[];
+  for(let n=1;n<=doc.numPages;n++){const pg=await doc.getPage(n);const tc=await pg.getTextContent();const rows=[];
+    tc.items.forEach(it=>{if(!it.str)return;const y=it.transform[5];let r=rows.find(z=>Math.abs(z.y-y)<=2.5);if(!r){r={y,items:[]};rows.push(r);}r.items.push({x:it.transform[4],s:it.str});});
+    rows.sort((a,b)=>b.y-a.y);out.push(rows);}   // คงลำดับตัวอักษรตามไฟล์ (วรรณยุกต์ไม่หลุดตำแหน่ง)
+  try{doc.destroy();}catch(e){}return out;}
+function impCuerp(rows){
+  const L=rows.map(r=>({r,left:impSeg(r,0,345),right:impSeg(r,345,9999)}));const sq=s=>s.replace(/\s/g,'');
+  if(!L.some(l=>sq(l.left+l.right).indexOf('งบรายได้-รายจ่ายของโครงการ')>=0))return null;
+  const iV=L.findIndex(l=>/^รหัสเจ้าหนี้/.test(sq(l.left))),iC=L.findIndex(l=>/^ศูนย์ต้นทุน/.test(sq(l.left)));if(iV<0||iC<0)return null;
+  let nm=L[iV].left.replace(/^รหัสเจ้าหนี้\s*:?\s*/,'');for(let i=iV+1;i<iC;i++)nm+=L[i].left;
+  const m=nm.match(/^(\d{7})\s*-\s*(.*)$/);if(!m)return null;
+  const r={src:'cuerp',vendorId:m[1]};let rest=m[2];const m2=rest.match(/^(\d{7})\s*-?\s*(.*)$/);if(m2){r.jobNo=m2[1];rest=m2[2];}
+  r.name=rest.replace(/^-\s*/,'').trim();
+  const cc=L[iC].left.replace(/^ศูนย์ต้นทุน\s*:?\s*/,'').match(/^(\d+)\s*-\s*(.*)$/);if(cc){r.costCenter=cc[1];r.costName=cc[2].trim();}
+  const fl=re=>{for(const l of L){const x=l.left.match(re);if(x)return x;}return null;};
+  const f=fl(/^เงินทุน\/กองทุน\s*:?\s*(\d+)\s*-\s*(.*)$/);if(f){r.fund=f[1];r.fundName=f[2].trim();}
+  const z=fl(/^เขตตามหน้าที่\s*:?\s*(\d+)\s*-\s*(.*)$/);if(z){r.dutyZone=z[1];r.zoneName=z[2].trim();}
+  const rt=lab=>{const l=L.find(l=>sq(l.right).indexOf(lab)===0);return l?l.right.replace(/^[^:]*:\s*/,'').trim():'';};
+  r.startDate=impDate(rt('วันที่เริ่มต้นสัญญา'));r.endDate=impDate(rt('วันที่ครบกำหนดสัญญา'));
+  r.contractNo=rt('สัญญาเลขที่');r.headName=rt('ชื่อหัวหน้าโครงการ');r.announceNo=rt('ประกาศเลขที่');
+  const asOf=L.map(l=>sq(l.left+l.right)).find(s=>/^ณวันที่/.test(s));r.asOf=impDate(asOf||'');
+  r.items=[];let sect='';   // v41.4: รายการงบแยกบัญชี
+  L.forEach(l=>{const raw=impSeg(l.r,0,240),lb=sq(raw),e=impNum(impSeg(l.r,330,470)),gl=(impSeg(l.r,240,330).match(/\d{10}/)||[''])[0];
+    if(/^รายจ่ายจากการดำเนินงาน/.test(lb)&&e==null){sect='exp';return;}
+    if(/^รายได้จากการดำเนินงาน/.test(lb)&&e==null&&!sect){sect='rev';return;}
+    if(!sect||e==null||!lb||/^หมวด/.test(lb)||/^รวม/.test(lb))return;if(sect==='exp'&&!gl)return;
+    r.items.push({sect,label:raw,gl,est:e});});
+  L.forEach(l=>{const lab=sq(impSeg(l.r,0,240)),est=impNum(impSeg(l.r,330,470)),act=impNum(impSeg(l.r,470,9999));
+    if(lab==='รวมรายได้'){r.estRevenue=est;r.actRevenue=act;}else if(lab==='รวมรายจ่าย'){r.estExpense=est;r.actExpense=act;}else if(/^จุฬาลงกรณ์มหาวิทยาลัย/.test(lab))r.toCU=est;});
+  return r;}
+function impBank(rows){const A=rows.map(r=>impSeg(r,0,9999));const sq=s=>s.replace(/\s/g,'');
+  if(!A.some(a=>sq(a).indexOf('รายงานงบกระทบยอดเงินฝากธนาคาร')>=0))return null;
+  const r={src:'bank'};const lb=A.find(a=>/^ธนาคาร\s/.test(a))||'';
+  const mb=lb.match(/^ธนาคาร\s*(.+?)\s+สาขา\s*(.*)$/);if(mb){r.bank=mb[1].trim();r.branch=mb[2].replace(/^\.+$/,'').trim();}
+  const la=A.find(a=>/^เลขที่บัญชี/.test(a))||'';const ma=la.match(/^เลขที่บัญชี\s*([\d-]+)\s*(?:ประเภทบัญชี\s*(\S+))?/);if(ma){r.acct=ma[1];r.type=ma[2]||'';}
+  const iN=A.findIndex(a=>/^ชื่อบัญชี/.test(a)),iG=A.findIndex(a=>/^รหัสบัญชี/.test(a));
+  if(iN>=0){let n=A[iN].replace(/^ชื่อบัญชี\s*/,'');for(let i=iN+1;i<iG;i++)n+=A[i];r.name=n.trim();}
+  const mg=(A[iG]||'').match(/(\d{6,})/);if(mg)r.gl=mg[1];
+  const ld=A.find(a=>/^ณ\s*วันที่/.test(a));r.asOf=impDate(ld||'');
+  const ls=A.find(a=>/Bank\s*Statement/i.test(a))||'';const nums=ls.match(/\(?-?[\d,]+\.\d\d\)?/g);r.balance=nums?impNum(nums[nums.length-1]):null;
+  const mj=(r.name||'').match(/^(\d{7})\s*-/);if(mj)r.jobNo=mj[1];
+  return r.acct?r:null;}
+const IMP_F={vendorId:'Vendor ID',costCenter:'รหัสศูนย์ต้นทุน',costName:'ศูนย์ต้นทุน',fund:'รหัสกองทุน/เงินทุน',fundName:'กองทุน/เงินทุน',dutyZone:'รหัสเขตตามหน้าที่',zoneName:'เขตตามหน้าที่',
+  startDate:'วันเริ่มโครงการ',endDate:'วันสิ้นสุดโครงการ',estRevenue:'ประมาณการรายได้',estExpense:'ประมาณการรายจ่าย',bank:'ธนาคาร',branch:'สาขา',bankAccount:'เลขที่บัญชี',bankName:'ชื่อบัญชี'};
+const IMP_NEED=[['head','หัวหน้าโครงการ'],['coordinator','ผู้ประสานงาน'],['sponsor','ผู้สนับสนุน'],['meetingNo','มติอนุมัติ (ครั้งที่ประชุม)'],['approveDate','วันที่อนุมัติ'],['vendorId','Vendor ID'],['costCenter','ศูนย์ต้นทุน'],['bankAccount','บัญชีธนาคาร'],['endDate','วันสิ้นสุดโครงการ'],['estRevenue','ประมาณการรายได้']];
+const impAcct=s=>String(s||'').replace(/\D/g,'');
+const impBlank=(k,v)=>(k==='estRevenue'||k==='estExpense')?!(+v):!String(v==null?'':v).trim();
+const impSame=(k,a,b)=>(k==='estRevenue'||k==='estExpense')?Math.abs((+a||0)-(+b||0))<0.005:(k==='bankAccount'?impAcct(a)===impAcct(b):String(a==null?'':a).replace(/\s+/g,'')===String(b==null?'':b).replace(/\s+/g,''));
+function impOpen(){if(ROLE!=='admin'){toast('เฉพาะหัวหน้างาน','bad');return;}
+  const old=document.getElementById('impOv');if(old)old.remove();IMP={recs:[],files:[]};
+  const d=document.createElement('div');d.className='crop-ov';d.id='impOv';
+  d.innerHTML=`<div class="crop-in imp-in"><div class="crop-h"><b>📥 นำเข้าข้อมูลจากรายงาน CUERP / รายงานกระทบยอดธนาคาร</b><button class="btn ghost sm" onclick="impClose()">✕ ปิด</button></div>
+<div class="crop-bar"><label class="btn primary sm">📄 เลือกไฟล์ PDF (เลือกได้หลายไฟล์)<input type="file" id="impInp" accept="application/pdf" multiple hidden onchange="impFiles(this)"></label><span class="crop-msg" id="impMsg"></span></div>
+<div class="crop-stage imp-body" id="impBody"><div class="crop-empty">เลือกไฟล์ "งบรายได้-รายจ่ายของโครงการ" จาก CUERP และ/หรือ "รายงานงบกระทบยอดเงินฝากธนาคาร"<br>ระบบเติมเฉพาะช่องที่ยังว่าง · ตรวจรายการก่อนกดบันทึก</div></div>
+<div class="crop-f" id="impFoot"><button class="btn ghost" onclick="impClose()">ยกเลิก</button></div></div>`;
+  document.body.appendChild(d);}
+function impGoReg(no){impClose();REGSEL=no;REGQ='';go('reg');}
+function impClose(){const d=document.getElementById('impOv');if(d)d.remove();IMP=null;}
+function impMsg(t){const m=document.getElementById('impMsg');if(m)m.textContent=t||'';}
+async function impFiles(inp){const fs=[...(inp.files||[])];inp.value='';if(!fs.length||!IMP)return;
+  for(const f of fs){if(f.type!=='application/pdf'&&!/\.pdf$/i.test(f.name)){toast(f.name+' ไม่ใช่ PDF','bad');continue;}
+    impMsg('กำลังอ่าน '+f.name+' …');
+    try{const pages=await impPages(f);let c=0,b=0;
+      pages.forEach((rows,i)=>{const x=impCuerp(rows)||impBank(rows);if(!x)return;x.file=f.name;x.page=i+1;
+        if(x.src==='cuerp'){IMP.recs=IMP.recs.filter(o=>!(o.src==='cuerp'&&o.vendorId===x.vendorId));c++;}else{IMP.recs=IMP.recs.filter(o=>!(o.src==='bank'&&impAcct(o.acct)===impAcct(x.acct)));b++;}
+        IMP.recs.push(x);});
+      IMP.files.push(f.name+' ('+(c?c+' โครงการ':'')+(c&&b?' · ':'')+(b?b+' บัญชี':'')+(!c&&!b?'ไม่พบข้อมูลที่อ่านได้':'')+')');}
+    catch(e){toast('อ่าน '+f.name+' ไม่ได้: '+(e.message||e),'bad');}}
+  impMsg('');impPlan();impRender();}
+function impPlan(){const P=DB.projects||[];const E=[];const byKey={};const notReg=[];
+  const ent=(p,key)=>{if(byKey[key])return byKey[key];const e={key,proj:p,cuerp:null,banks:[],inc:true,newNo:'',ovr:{}};byKey[key]=e;E.push(e);return e;};
+  IMP.recs.filter(r=>r.src==='cuerp').forEach(r=>{
+    const p=(r.jobNo&&P.find(q=>q.projNo===r.jobNo))||(r.costCenter&&P.find(q=>String(q.costCenter||'')===r.costCenter))||(r.vendorId&&P.find(q=>String(q.vendorId||'')===r.vendorId))||null;
+    if(!p){notReg.push(r);return;}const e=ent(p,'p:'+p.projNo);e.cuerp=r;});
+  const centre=[];
+  IMP.recs.filter(r=>r.src==='bank').forEach(r=>{
+    const ps=P.filter(q=>(r.jobNo&&q.projNo===r.jobNo)||(impAcct(q.bankAccount)&&impAcct(q.bankAccount)===impAcct(r.acct)));
+    if(ps.length){ps.forEach(p=>ent(p,'p:'+p.projNo).banks.push(r));return;}
+    const nr=r.jobNo&&notReg.find(x=>x.jobNo===r.jobNo);if(nr){(nr.banks=nr.banks||[]).push(r);return;}
+    centre.push(r);});
+  E.forEach(e=>{e.fields=impFields(e);e.form='';
+    if(e.cuerp&&legacyProj(e.proj)){e.fb=impLegacyBudget(e.cuerp);const pr=e.proj&&propOfProj(e.proj);
+      if(!pr)e.form='new';else if(pr.legacy&&(Math.abs(budExpSum(pr.budget||{})-budExpSum(e.fb))>0.004||Math.abs(budCatSums(pr.budget||{}).rev-budCatSums(e.fb).rev)>0.004))e.form='upd';}});
+  if(IMP.formOn===undefined)IMP.formOn=true;
+  E.sort((a,b)=>String(a.proj.projNo).localeCompare(String(b.proj.projNo)));
+  IMP.ents=E;IMP.centre=centre;IMP.notReg=notReg;}
+function impFields(e){const p=e.proj||{},c=e.cuerp,b=e.banks[0];const src={};
+  if(c){['vendorId','costCenter','costName','fund','fundName','dutyZone','zoneName','startDate','endDate'].forEach(k=>{if(c[k])src[k]=c[k];});
+    if(c.estRevenue!=null)src.estRevenue=c.estRevenue;if(c.estExpense!=null)src.estExpense=c.estExpense;}
+  if(b){if(b.bank)src.bank=b.bank;if(b.branch)src.branch=b.branch;if(b.acct)src.bankAccount=b.acct;if(b.name)src.bankName=b.name;}
+  return Object.keys(src).map(k=>{const old=p[k],neu=src[k];return {k,old,neu,mode:impBlank(k,old)?'fill':(impSame(k,old,neu)?'same':'diff')};}).filter(f=>f.mode!=='same');}
+function impVal(k,v){if(v==null||v==='')return '—';if(k==='estRevenue'||k==='estExpense')return fmt2(v);if(k==='startDate'||k==='endDate')return fmtDate(v);return String(v);}
+function impMissing(p,e){const after=Object.assign({},p||{});(e?e.fields:[]).forEach(f=>{if(f.mode==='fill'||e.ovr[f.k])after[f.k]=f.neu;});
+  const m=IMP_NEED.filter(([k])=>impBlank(k,after[k])).map(x=>x[1]);if((!p||legacyProj(p))&&!(p&&propOfProj(p))&&!(e&&e.form==='new'&&IMP.formOn))m.push('แบบฟอร์มงบประมาณ');return m;}
+function impMissP(p){const m=IMP_NEED.filter(([k])=>impBlank(k,p[k])).map(x=>x[1]);if(legacyProj(p)&&!propOfProj(p))m.push('แบบฟอร์มงบประมาณ');return m;}
+function impRender(){const B=document.getElementById('impBody'),F=document.getElementById('impFoot');if(!B||!IMP)return;
+  if(!IMP.ents||(!IMP.ents.length&&!IMP.centre.length&&!IMP.notReg.length)){B.innerHTML='<div class="crop-empty">ไม่พบข้อมูลที่อ่านได้ · ตรวจว่าเป็นไฟล์ "งบรายได้-รายจ่ายของโครงการ" หรือ "รายงานงบกระทบยอดเงินฝากธนาคาร"</div>';return;}
+  const asOf=(IMP.recs.find(r=>r.asOf)||{}).asOf;
+  const row=(e,i)=>{const p=e.proj;const fill=e.fields.filter(f=>f.mode==='fill'),diff=e.fields.filter(f=>f.mode==='diff');const miss=impMissing(p,e);
+    const who=`<b>${esc(p.projNo)}</b><div class="imp-nm">${esc(p.shortName||p.fullName||'')}</div>`;
+    const src=[e.cuerp?'CUERP (Vendor '+esc(e.cuerp.vendorId)+')':'',e.banks.length?'ธนาคาร '+e.banks.map(b=>esc(b.acct)).join(', '):''].filter(Boolean).join(' · ');
+    return `<tr class="${e.inc?'':'off'}"><td class="c"><input type="checkbox" ${e.inc?'checked':''} onchange="IMP.ents[${i}].inc=this.checked;this.closest('tr').classList.toggle('off',!this.checked)"></td>
+<td>${who}<div class="imp-src">${src}</div></td>
+<td>${(e.form==='new'&&IMP.formOn)?`<span class="imp-chip fill">แบบฟอร์มงบ: สร้างใหม่ · รายรับ <b>${fmt2(budCatSums(e.fb).rev)}</b> · รายจ่าย <b>${fmt2(budExpSum(e.fb))}</b></span>`:''}${fill.length?`<details class="imp-fill"><summary>เติม ${fill.length} ช่อง <span>(${fill.map(f=>esc(IMP_F[f.k])).join(' · ')})</span></summary>${fill.map(f=>`<span class="imp-chip fill">${esc(IMP_F[f.k])}: <b>${esc(impVal(f.k,f.neu))}</b></span>`).join('')}</details>`:'<span class="imp-none">—</span>'}</td>
+<td>${e.form==='upd'?`<label class="imp-chip diff"><input type="checkbox" ${e.ovr.__form?'checked':''} onchange="IMP.ents[${i}].ovr.__form=this.checked;impRender()"> แบบฟอร์มงบ: แทนด้วยตัวเลข CUERP (รายจ่าย ${fmt2(budExpSum((propOfProj(e.proj)||{}).budget||{}))} → <b>${fmt2(budExpSum(e.fb))}</b>)</label>`:''}${diff.length?diff.map(f=>{const byForm=((e.form==='new'&&IMP.formOn)||(e.form==='upd'&&e.ovr.__form))&&(f.k==='estRevenue'||f.k==='estExpense');return `<label class="imp-chip diff"><input type="checkbox" ${(e.ovr[f.k]||byForm)?'checked':''} ${byForm?'disabled':''} onchange="IMP.ents[${i}].ovr['${f.k}']=this.checked;impRender()"> ${esc(IMP_F[f.k])}: เดิม ${esc(impVal(f.k,f.old))} → <b>${esc(impVal(f.k,f.neu))}</b>${byForm?' (ตามแบบฟอร์มงบ)':''}</label>`;}).join(''):(e.form==='upd'?'':'<span class="imp-none">—</span>')}</td>
+<td>${miss.length?miss.map(m=>`<span class="imp-chip miss">${esc(m)}</span>`).join(''):'<span class="imp-ok">ครบ</span>'}</td></tr>`;};
+  const nOpen=IMP.ents.filter(e=>e.proj&&e.banks.length&&e.banks[0].balance!=null&&!(+e.proj.openingBalance)&&!(DB.ledger||[]).some(x=>x.projNo===e.proj.projNo)).length;
+  B.innerHTML=`<div class="imp-sum">อ่านแล้ว: ${IMP.files.map(esc).join(' · ')}${asOf?' · ข้อมูล ณ '+esc(fmtDate(asOf)):''}</div>
+<div class="imp-legend"><span class="imp-chip fill">จะเติม (ช่องที่ยังว่าง)</span><span class="imp-chip diff">ต่างจากในระบบ — ติ๊กเมื่อต้องการแทนค่าเดิม</span><span class="imp-chip miss">ยังขาด ต้องกรอกเอง</span></div>
+${IMP.notReg.length?`<details class="imp-notreg" open><summary>ยังไม่มีในทะเบียนโครงการ ${IMP.notReg.length} โครงการ — ไม่นำเข้า · เพิ่มโครงการในทะเบียนก่อน แล้วนำเข้าไฟล์นี้อีกครั้ง</summary><table><thead><tr><th style="width:14%">เลขที่งาน (CUERP)</th><th>ชื่อในรายงาน</th><th style="width:13%">Vendor ID</th><th class="r" style="width:15%">ประมาณการรายได้</th><th style="width:16%">บัญชีธนาคาร</th></tr></thead><tbody>${IMP.notReg.map(r=>`<tr><td><b>${esc(r.jobNo||'— ไม่มี —')}</b></td><td>${esc(r.name||'')}</td><td>${esc(r.vendorId||'')}</td><td class="r">${r.estRevenue!=null?fmt2(r.estRevenue):'—'}</td><td>${(r.banks||[]).map(b=>esc(b.acct)).join(', ')||'—'}</td></tr>`).join('')}</tbody></table></details>`:''}
+${IMP.ents.length?`<div class="tbl-wrap"><table class="imp-tbl"><thead><tr><th style="width:34px"></th><th style="width:22%">โครงการ</th><th>จะเติม</th><th>ต่างจากในระบบ</th><th style="width:18%">ยังขาด</th></tr></thead><tbody>${IMP.ents.map(row).join('')}</tbody></table></div>`:''}
+${IMP.ents.some(e=>e.form==='new')?`<label class="imp-opt"><input type="checkbox" ${IMP.formOn?'checked':''} onchange="IMP.formOn=this.checked;impRender()"> สร้าง "แบบฟอร์มงบประมาณ" ให้โครงการเดิมจากตัวเลข CUERP (${IMP.ents.filter(e=>e.form==='new').length} โครงการ) — ใช้เป็นตัวเลข "เดิม" เวลาขอปรับงบ</label>`:''}
+${nOpen?`<label class="imp-opt"><input type="checkbox" id="impOpenBal"> ใช้ยอดคงเหลือในธนาคาร${asOf?' ณ '+esc(fmtDate(asOf)):''} เป็น "ยอดยกมา" ของทะเบียนบัญชีธนาคาร (${nOpen} โครงการ ที่ยังไม่มีรายการรับ-จ่ายและยังไม่มียอดยกมา)</label>`:''}
+${IMP.centre.length?`<details class="imp-centre"><summary>บัญชีที่ไม่ผูกกับโครงการ ${IMP.centre.length} บัญชี (ไม่นำเข้า)</summary>${IMP.centre.map(b=>`<div>${esc(b.bank||'')} ${esc(b.acct)} · ${esc(b.name||'')} · คงเหลือ ${b.balance!=null?fmt2(b.balance):'—'}</div>`).join('')}</details>`:''}`;
+  const n=IMP.ents.filter(e=>e.inc).length;
+  F.innerHTML=`<button class="btn ghost" onclick="impClose()">ยกเลิก</button><button class="btn primary" onclick="impApply()" ${n?'':'disabled'}>บันทึกข้อมูล (${n} โครงการ)</button>`;}
+function impApply(){if(!IMP||ROLE!=='admin')return;const me=CURRENT_USER||{};const stamp={done:true,by:me.email||'',byName:me.name||me.email||'',at:Date.now(),src:'นำเข้าจากรายงาน'};
+  const useOpen=!!((document.getElementById('impOpenBal')||{}).checked);const done=[],skip=[];
+  for(const e of IMP.ents.filter(x=>x.inc)){let p=e.proj;
+    if(!p)continue;
+    const ch=[];e.fields.forEach(f=>{if(f.mode==='fill'||e.ovr[f.k]){p[f.k]=f.neu;ch.push(IMP_F[f.k]);}});
+    if(!p.period&&p.startDate&&p.endDate)p.period=fmtDate(p.startDate)+' – '+fmtDate(p.endDate);
+    p.steps=p.steps||{};
+    if(p.vendorId&&!stepDone(p,'vendor'))p.steps.vendor=Object.assign({},stamp);
+    if(p.bankAccount&&!stepDone(p,'bank'))p.steps.bank=Object.assign({},stamp);
+    if(p.costCenter&&!stepDone(p,'cuerp'))p.steps.cuerp=Object.assign({},stamp);
+    const b=e.banks[0];
+    if(e.fb&&((e.form==='new'&&IMP.formOn)||(e.form==='upd'&&e.ovr.__form))){lgUpsert(p,JSON.parse(JSON.stringify(e.fb)),'CUERP ณ '+fmtDate(e.cuerp.asOf||''));ch.push('แบบฟอร์มงบ');}
+    if(useOpen&&b&&b.balance!=null&&!(+p.openingBalance)&&!(DB.ledger||[]).some(x=>x.projNo===p.projNo)){p.openingBalance=b.balance;p.bankOpenDate=b.asOf||'';ch.push('ยอดยกมา');}
+    normProj(p);
+    if(ch.length){logAct('เติมข้อมูลจากรายงาน '+p.projNo+(ch.length?' · '+ch.join(', '):''));done.push({p,e,ch});}}
+  save();render();
+  const M=done.map(x=>({no:x.p.projNo,name:x.p.shortName||x.p.fullName||'',isNew:!!x.e.isNew,ch:x.ch,miss:impMissP(x.p)}));IMP.result=M;
+  const B=document.getElementById('impBody'),F=document.getElementById('impFoot');const bar=document.querySelector('#impOv .crop-bar');if(bar)bar.style.display='none';
+  B.innerHTML=`<div class="imp-sum"><b>บันทึกแล้ว ${M.length} โครงการ</b>${(IMP.notReg||[]).length?' · ยังไม่มีในทะเบียน '+IMP.notReg.length+' โครงการ (ไม่นำเข้า)':''} · ข้อมูลที่ยังขาด กด "เปิดในทะเบียน" เพื่อกรอก</div>
+<div class="tbl-wrap"><table class="imp-tbl"><thead><tr><th style="width:24%">โครงการ</th><th>เติมแล้ว</th><th style="width:34%">ยังขาด ต้องกรอกเอง</th></tr></thead><tbody>${M.map(x=>`<tr><td><b>${esc(x.no)}</b><div class="imp-nm">${esc(x.name)}</div>${x.miss.length?`<button class="btn ghost sm" style="margin-top:4px" onclick="impGoReg('${esc(x.no)}')">เปิดในทะเบียน</button>`:''}</td><td>${x.ch.length?x.ch.map(esc).join(' · '):'—'}</td><td>${x.miss.length?x.miss.map(m=>`<span class="imp-chip miss">${esc(m)}</span>`).join(''):'<span class="imp-ok">ครบ</span>'}</td></tr>`).join('')}</tbody></table></div>`;
+  F.innerHTML=`<button class="btn ghost" onclick="impPrintMissing()">🖨 พิมพ์รายการข้อมูลที่ยังขาด</button><button class="btn primary" onclick="impClose()">เสร็จ</button>`;
+  toast('นำเข้าข้อมูลแล้ว '+M.length+' โครงการ','ok');}
+function impPrintMissing(){const M=(IMP&&IMP.result||[]).filter(x=>x.miss.length);
+  const html=`<div class="rpt pp-doc" data-pfoot="รายการข้อมูลโครงการที่ยังขาด" style="font-family:'Sarabun';color:#000;font-size:15px;line-height:1.55">
+<div class="pp-sec" style="text-align:center"><img src="${LOGO}" style="height:52px" alt=""><div style="font-weight:700;font-size:19px;margin-top:4px">รายการข้อมูลโครงการที่ยังขาด</div><div>หลังนำเข้าจากรายงาน CUERP / รายงานกระทบยอดธนาคาร · พิมพ์ ${new Date().toLocaleDateString('th-TH')}</div></div>
+<div class="pp-sec"><table class="rpt-tbl" style="font-size:14px"><tr><th style="width:16%">เลขโครงการ</th><th>ชื่อโครงการ</th><th style="width:34%">ข้อมูลที่ยังขาด</th></tr>
+${M.map(x=>`<tr><td>${esc(x.no)}</td><td>${esc(x.name)}</td><td>${x.miss.map(esc).join(', ')}</td></tr>`).join('')}</table></div></div>`;
+  impClose();doPrint(html,'รายการข้อมูลโครงการที่ยังขาด');}
+
 /* ===== v41: ประวัติมติ · ส่งกลับแก้ไข · ไม่อนุมัติ · ตัดตอนรายงานการประชุม ===== */
 const DEC_K={approve:'อนุมัติ',ret:'ส่งกลับให้แก้ไข',rej:'ไม่อนุมัติ',pre:'ส่งกลับก่อนเข้า คก.'};
 const PROP_FL=[['projName','ชื่อโครงการ'],['projType','ประเภทโครงการ'],['jointWith','ร่วมกับ'],['startDate','วันเริ่มโครงการ'],['endDate','วันสิ้นสุดโครงการ'],['principle','1. หลักการและเหตุผล'],['objective','2. วัตถุประสงค์'],['strategy','3. ความสอดคล้องกับยุทธศาสตร์'],['benefit','4. ประโยชน์ที่คาดว่าจะได้รับ'],['budgetSource','5. แหล่งงบประมาณ'],['headName','6. ชื่อหัวหน้าโครงการ'],['headTitle','6. ตำแหน่ง'],['committee','7. คณะกรรมการดำเนินงาน'],['venue','8. สถานที่'],['target','9. กลุ่มเป้าหมาย'],['gantt','10. ขั้นตอนการดำเนินงาน'],['evaluation','11. การประเมินโครงการ'],['budget','12. ประมาณการรับ-จ่าย'],['budgetNote','12. หมายเหตุงบประมาณ'],['compensation','อัตราค่าตอบแทน'],['exemption','การขอยกเว้นเงินอุดหนุน/สาธารณูปโภค/สำรอง'],['quoteFileId','ใบเสนอราคา']];
@@ -3390,9 +3645,9 @@ ${approved?`<div style="text-align:center;margin-top:30px;font-size:14px">
 /* ===== ขอปรับปรุงโครงการ (เดิม ↔ ขอปรับใหม่) ===== */
 let REV=null;
 function revInit(pr){const b=pr.budget||budDefault();
-  REV={rev:(b.rev||[]).map(r=>({label:r.label,old:bnum(r.amount),neu:bnum(r.amount)})),cats:{},noRes5:!!b.noRes5};
+  REV={rev:(b.rev||[]).map(r=>({label:r.label,old:bnum(r.amount),neu:bnum(r.amount)})),cats:{},noRes5:!!b.noRes5,fixed:!!b.fixed};
   BUD_CATS.forEach(x=>{REV.cats[x[0]]=((b.cats&&b.cats[x[0]])||[]).map(r=>({label:r.label,old:bnum(r.amount),neu:bnum(r.amount)}));});}
-function revApplyAuto(){const rn=REV.rev.reduce((s,r)=>s+bnum(r.neu),0);Object.keys(BUD_AUTO).forEach(k=>{if(REV.cats[k]&&REV.cats[k][0])REV.cats[k][0].neu=Math.round(rn*autoRate(REV,k));});}
+function revApplyAuto(){const rn=REV.rev.reduce((s,r)=>s+bnum(r.neu),0),ro=REV.rev.reduce((s,r)=>s+bnum(r.old),0);Object.keys(BUD_AUTO).forEach(k=>{if(REV.cats[k]&&REV.cats[k][0])REV.cats[k][0].neu=(REV.fixed&&Math.abs(rn-ro)<0.005)?REV.cats[k][0].old:Math.round(rn*autoRate(REV,k));});}   // v41.4: งบตามเอกสาร รายรับไม่เปลี่ยน = คงเดิม
 function revTotals(){revApplyAuto();let ro=0,rn=0,eo=0,en=0;const so={},sn={};
   REV.rev.forEach(r=>{ro+=r.old;rn+=bnum(r.neu);});
   BUD_CATS.forEach(x=>{let a=0,c=0;REV.cats[x[0]].forEach(r=>{a+=r.old;c+=bnum(r.neu);});so[x[0]]=a;sn[x[0]]=c;eo+=a;en+=c;});
@@ -3457,7 +3712,7 @@ function saveBudgetRevision(id){
   if(!changeTime&&!changeBudget){toast('เลือกอย่างน้อย 1 อย่าง (เวลา/งบ)','bad');return;}
   const oldBudget=JSON.parse(JSON.stringify(pr.budget||budDefault()));
   const newBudget={rev:REV.rev.map(r=>({label:r.label,amount:bnum(r.neu)})),cats:{}};
-  BUD_CATS.forEach(x=>{newBudget.cats[x[0]]=REV.cats[x[0]].map(r=>({label:r.label,amount:bnum(r.neu)}));});if(REV.noRes5)newBudget.noRes5=true;
+  BUD_CATS.forEach(x=>{newBudget.cats[x[0]]=REV.cats[x[0]].map(r=>({label:r.label,amount:bnum(r.neu)}));});if(REV.noRes5)newBudget.noRes5=true;if(REV.fixed)newBudget.fixed=true;
   const t=revTotals();
   const rv={date:document.getElementById('rv_date').value.trim(),meetingNo:document.getElementById('rv_meet').value.trim(),note:document.getElementById('rv_note').value.trim(),
     changeTime,changeBudget,oldStart:pr.startDate||'',oldEnd:pr.endDate||'',
