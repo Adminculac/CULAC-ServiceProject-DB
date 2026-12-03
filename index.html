@@ -288,6 +288,29 @@ body.role-viewer .canedit{display:none!important}
 .rpt-tot td{font-weight:700;background:#fbeef4}
 .rpt-sign{display:flex;justify-content:space-around;gap:20px;margin-top:40px;text-align:center;font-size:12.5px}
 .rpt-sign .sg{flex:1}
+
+/* v42.5: แบบเสนอแบ่งหมวดแบบ index (ตามระบบ CUVET) */
+.pf-ix{position:sticky;top:0;z-index:6;background:#fff;display:flex;margin:-6px -6px 16px;padding:14px 6px 12px;border-bottom:1px solid var(--line-d)}
+.pf-ix a{flex:1;min-width:0;position:relative;text-align:center;cursor:pointer;text-decoration:none;padding:0 2px}
+.pf-ix a:before{content:"";position:absolute;top:16px;left:-50%;width:100%;height:2px;background:var(--line-d);z-index:0}.pf-ix a:first-child:before{display:none}
+.pf-ix .c{position:relative;z-index:1;width:34px;height:34px;margin:0 auto;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;background:#fff;border:2px solid var(--line-d);color:var(--ink)}
+.pf-ix a.ms .c{border-color:#d9a54a;color:var(--amber)}.pf-ix a.ok .c{background:var(--green);border-color:var(--green);color:#fff}
+.pf-ix a.on .c{background:var(--pink-d);border-color:var(--pink-d);color:#fff;box-shadow:0 0 0 5px var(--pink-l)}
+.pf-ix .t{display:block;margin-top:7px;font-size:14px;font-weight:700;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pf-ix a.on .t{color:var(--pink-d)}
+.pf-ix .s{display:block;margin-top:3px;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink)}
+.pf-ix .s b{display:inline-block;padding:0 7px;border-radius:999px;font-size:11.5px;line-height:18px;font-weight:700}
+.pf-ix a.ok .s b{background:var(--green-l);color:var(--green)}.pf-ix a.ms .s b{background:var(--amber-l);color:var(--amber)}.pf-ix a.on .s b{background:var(--pink-l);color:var(--pink-d)}
+.pf-ix:empty,.pf-prog:empty{display:none}
+.prop-form.pf-steps>.pf-prog{display:flex;align-items:center;gap:14px;margin:0 4px 10px;font-size:13.5px;color:var(--ink)}
+.pf-prog .pr-h{display:contents}.pf-prog .pr-h span{flex:none;font-weight:600}.pf-prog .pr-h b{order:3;flex:none;color:var(--green);font-size:14px}
+.pf-prog .pr-b{flex:1;height:6px;border-radius:999px;background:var(--line);overflow:hidden}.pf-prog .pr-b i{display:block;height:100%;background:var(--green);border-radius:999px;transition:width .3s}
+.pf-steps .fsec.pf-hide{display:none}.pf-steps .fsec-t{pointer-events:none}.pf-steps .fsec-t::after{display:none}.pf-steps .pf-collapse{display:none!important}
+.pf-steps .fsec>.fsec-t{display:block;font-size:19px;color:var(--ink);padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.pf-steps .fsec>.fsec-t:before{content:attr(data-n);display:block;font-size:12.5px;font-weight:700;color:var(--pink-d);margin-bottom:2px}
+.pf-nav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--ink)}
+.pf-help{margin:0 0 12px;font-size:14px}.pf-help summary{cursor:pointer;color:var(--pink-d);font-weight:600;width:max-content}.pf-help[open] summary{margin-bottom:8px}
+@media print{.pf-steps .fsec.pf-hide{display:block}.pf-ix,.pf-nav,.pf-prog{display:none!important}}
+@media (max-width:760px){.pf-ix .s{display:none}.pf-ix .t{font-size:12px}.pf-ix .c{width:30px;height:30px}}
 .sys-stamp{display:inline-block;border:1.5px solid #1f4b7a;border-radius:8px;padding:8px 18px;font-size:14px;line-height:1.7;color:#000;text-align:center;background:#fff}.sys-stamp.draft{border-style:dashed;border-color:#8a1616;color:#8a1616}
 .sgtbl{width:100%;border-collapse:collapse;margin:2px 0 8px}.sgtbl th{font-size:12.5px;text-align:left;font-weight:600;padding:2px 4px;color:#2a1a22}.sgtbl td{padding:2px 4px}.sgtbl input{width:100%}#pj_signrows.noname .sgn{display:none}
 .prop-sign{margin-top:18px;padding-top:14px;border-top:1px dashed var(--line)}
@@ -654,7 +677,7 @@ input.money{text-align:right;font-family:'Sarabun';font-weight:500}
 <div class="nav-group">จัดการระบบ</div>
 <button data-v="settings"><svg class="ni" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>ตั้งค่า / สำรองข้อมูล</button>
 </nav>
-<div class="foot"><div id="clockBox" class="clock"></div><div id="roleBadge" style="margin-bottom:8px"></div><div id="syncBadge" style="margin-bottom:8px;font-size:12.5px"></div><span class="ver">v42.4</span></div>
+<div class="foot"><div id="clockBox" class="clock"></div><div id="roleBadge" style="margin-bottom:8px"></div><div id="syncBadge" style="margin-bottom:8px;font-size:12.5px"></div><span class="ver">v42.5</span></div>
 </aside>
 <button class="menu-toggle" onclick="toggleMenu()" aria-label="เปิดเมนู" aria-controls="side"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
 <button class="help-btn" onclick="openHelp()" title="วิธีใช้หน้านี้ (กด ?)" aria-label="วิธีใช้หน้านี้">?</button>
@@ -1082,6 +1105,7 @@ function render(arg){
     if(!canEditSec(nsec)){f.classList.add('sec-locked');f.querySelectorAll('input,select,textarea,button').forEach(el=>{el.disabled=true;});}
   });
   window.scrollTo(0,0);
+  if(VIEW==='proposal'){try{pfInit();}catch(e){}}
 }
 
 /* ================= DASHBOARD ================= */
@@ -2902,8 +2926,9 @@ function vPropForm(id){
 <div class="no-print" style="display:flex;gap:8px;align-items:center">
 ${(ROLE==='admin'&&pr.status==='ยื่นขออนุมัติ')?`<button class="btn primary sm" onclick="approveProp('${pr.id}')">พิจารณา / บันทึกมติ</button>`:''}
 <button class="btn ghost sm" onclick="PROPSEL=null;go('proposal')">← กลับรายการ</button></div></div>
-${pr.legacy?'<div class="dec-ban info no-print"><div class="dec-ban-n">แบบฟอร์มย่อของโครงการเดิม (บันทึกเฉพาะงบประมาณ) · แก้ไขที่เมนู <b>แบบฟอร์มโครงการเดิม</b></div></div>':''}${propDecBanner(pr)}<div class="form-card prop-form">
-<div class="no-print" style="display:flex;gap:8px;align-items:center;margin-bottom:10px;flex-wrap:wrap">
+${pr.legacy?'<div class="dec-ban info no-print"><div class="dec-ban-n">แบบฟอร์มย่อของโครงการเดิม (บันทึกเฉพาะงบประมาณ) · แก้ไขที่เมนู <b>แบบฟอร์มโครงการเดิม</b></div></div>':''}${propDecBanner(pr)}<div class="form-card prop-form" data-pid="${isNew?'new':esc(pr.id)}" data-edit="${editable?1:0}" data-legacy="${pr.legacy?1:0}">
+<div class="pf-prog no-print" id="pfProg"></div><div class="pf-ix no-print" id="pfIx"></div>
+<div class="no-print pf-collapse" style="display:flex;gap:8px;align-items:center;margin-bottom:10px;flex-wrap:wrap">
 <span style="font-size:12.5px;color:var(--muted)">คลิกที่หัวข้อเพื่อย่อ/ขยาย</span>
 <button type="button" class="btn ghost sm" onclick="propCollapseAll(true)">▸ ย่อทั้งหมด</button>
 <button type="button" class="btn ghost sm" onclick="propCollapseAll(false)">▾ ขยายทั้งหมด</button>
@@ -2916,32 +2941,36 @@ ${pr.legacy?'<div class="dec-ban info no-print"><div class="dec-ban-n">แบบ
 <label style="font-weight:400"><input type="radio" name="pf_projType" value="new" ${pr.projType!=='cont'?'checked':''} ${dis} style="width:auto;margin-right:6px">โครงการใหม่</label>
 <label style="font-weight:400"><input type="radio" name="pf_projType" value="cont" ${pr.projType==='cont'?'checked':''} ${dis} style="width:auto;margin-right:6px">โครงการต่อเนื่อง</label></div></div>
 </div>
-      ${ta('projName','ชื่อโครงการ',2)}
+      ${ta('projName','ชื่อโครงการ <span class="req">*</span>',2)}
 <div class="grid2">
 <div class="fld"><label>จัดโดย</label><input value="ศูนย์สัตว์ทดลอง จุฬาลงกรณ์มหาวิทยาลัย" disabled></div>
         ${inp('jointWith','ร่วมกับ (ถ้ามี)')}
-<div class="fld"><label>ระหว่างวันที่</label><input id="pf_startDate" type="date" value="${V('startDate')}" ${dis}></div>
-<div class="fld"><label>ถึงวันที่</label><input id="pf_endDate" type="date" value="${V('endDate')}" ${dis}></div>
+<div class="fld"><label>ระหว่างวันที่ <span class="req">*</span></label><input id="pf_startDate" type="date" value="${V('startDate')}" ${dis}></div>
+<div class="fld"><label>ถึงวันที่ <span class="req">*</span></label><input id="pf_endDate" type="date" value="${V('endDate')}" ${dis}></div>
 </div>
 </div>
-<div class="fsec"><div class="fsec-t">รายละเอียดโครงการ</div>
-      <div class="fld full" style="margin-bottom:2px"><label style="display:flex;align-items:center;gap:8px;font-weight:600"><input type="checkbox" id="pf_indentFirst" ${pr.indentFirst!==false?'checked':''} ${dis} style="width:auto"> ให้ระบบจัดย่อหน้าให้ตอนพิมพ์ (แนะนำ)</label>
+<div class="fsec"><div class="fsec-t">หลักการและวัตถุประสงค์</div>
+      <details class="pf-help no-print"><summary>วิธีพิมพ์ให้เอกสารจัดหน้าสวย</summary><div class="fld full" style="margin-bottom:2px"><label style="display:flex;align-items:center;gap:8px;font-weight:600"><input type="checkbox" id="pf_indentFirst" ${pr.indentFirst!==false?'checked':''} ${dis} style="width:auto"> ให้ระบบจัดย่อหน้าให้ตอนพิมพ์ (แนะนำ)</label>
 <div class="pf-howto">
 <div><b>ระบบย่อหน้าให้อัตโนมัติ</b> ไม่ต้องเคาะวรรคเอง พิมพ์ข้อความต่อกันไปได้เลย</div>
 <div><b>ขึ้นย่อหน้าใหม่</b> กด <kbd>Enter</kbd> 1 ครั้ง แล้วพิมพ์ต่อ ระบบจะย่อหน้าบรรทัดแรกให้</div>
 <div><b>อย่ากด Enter กลางประโยค</b> ข้อความยาวจะตัดบรรทัดเอง</div>
 <div><b>เขียนเป็นข้อ</b> กด <kbd>Enter</kbd> แล้วพิมพ์ <b>1.</b> <b>2.</b> <b>3.</b> หรือ <b>-</b> นำหน้าแต่ละข้อ ระบบจัดให้ตรงแนว (ข้อย่อย พิมพ์ <b>1.1</b> <b>1.2</b>)</div>
 <div><b>หัวข้อไหนไม่กรอก</b> จะไม่แสดงในเอกสารที่พิมพ์ และเลขหัวข้อจะเรียงใหม่ให้</div>
-</div></div>
+</div></div></details>
 ${ta('principle','1. หลักการและเหตุผล',3)}
       ${ta('objective','2. วัตถุประสงค์',3)}
       ${ta('strategy','3. โครงการสอดคล้องกับยุทธศาสตร์/พันธกิจ (ถ้ามี)',2)}
       ${ta('benefit','4. ประโยชน์ที่คาดว่าจะได้รับ',2)}
       ${inp('budgetSource','5. แหล่งงบประมาณ (ถ้ามี)')}
+</div>
+<div class="fsec"><div class="fsec-t">ผู้รับผิดชอบและกลุ่มเป้าหมาย</div>
 <div class="grid2">${inp('headName','6. ชื่อหัวหน้าโครงการ')}${inp('headTitle','ตำแหน่ง')}</div>
       ${ta('committee','7. คณะกรรมการดำเนินงานโครงการ (ถ้ามี)',3)}
       ${ta('venue','8. สถานที่จัดโครงการ/อบรม',2)}
       ${ta('target','9. กลุ่มเป้าหมาย/ผู้เข้าร่วม',2)}
+</div>
+<div class="fsec"><div class="fsec-t">แผนการดำเนินงานและการประเมิน</div>
 <div class="fld full"><label>10. ขั้นตอนการดำเนินงาน (แผนกิจกรรม × เดือน)<span class="hint">① ตั้งช่วงเวลา (เดือนเริ่ม · ปี พ.ศ. · จำนวนเดือน) แล้วกด "ใช้ช่วงนี้" ② พิมพ์กิจกรรม ③ แตะช่องเดือนที่ทำกิจกรรม</span></label>
 <div style="overflow-x:auto"><div id="ganttBox">${ganttTable()}</div></div>
 </div>
@@ -2954,17 +2983,17 @@ ${ta('principle','1. หลักการและเหตุผล',3)}
       <div class="fld full"><label>การขออนุมัติยกเว้น / ขอลดการจัดสรร (ถ้ามี) <span style="font-weight:400;font-size:12.5px">หมวดที่ขอยกเว้นหรือขอลด จะคำนวณตามที่ขอในตารางงบด้านบน</span></label><div class="ex-rows" id="exRows">${exRowsHtml(dis)}</div></div>
 <div id="exReasonBox" style="${exemptList(BUD).length||String(pr.exemption||'').trim()?'':'display:none'}">${ta('exemption','เหตุผลความจำเป็นที่ขอยกเว้น / ขอลด (เสนอคณะกรรมการบริหาร)',2)}</div>
 </div>
-<div class="fsec"><div class="fsec-t">สิ่งที่ส่งมาด้วย</div>
+<div class="fsec"><div class="fsec-t">สิ่งที่ส่งมาด้วยและการยื่น</div>
 <div class="fld full"><label>ใบเสนอราคา (ถ้ามี)<span class="hint">แนบไฟล์ PDF / JPG / PNG ไม่เกิน 10 MB</span></label>
 <input type="hidden" id="pf_quoteFileId" value="${V('quoteFileId')}"><input type="hidden" id="pf_quoteFileName" value="${V('quoteFileName')}">
 <div id="qfBox" data-edit="${editable?1:0}">${qfHtml(pr.quoteFileId,pr.quoteFileName,editable)}</div>
 <input type="hidden" id="pf_quoteUrl" value="${V('quoteUrl')}">${(pr.quoteUrl&&!pr.quoteFileId&&safeUrl(pr.quoteUrl))?`<div class="qf-old">ข้อเสนอนี้แนบเป็นลิงก์ไว้เดิม · <a href="${esc(safeUrl(pr.quoteUrl))}" target="_blank" rel="noopener">เปิดลิงก์เดิม</a>${editable?' · แนบไฟล์ด้านบนแทนได้':''}</div>`:''}</div>
-</div>
     ${footer}
 <div class="prop-sign">
 <input type="hidden" id="pf_signDate" value="${pr.signDate||todayISO()}" ${dis}>
 <div style="text-align:center">${(pr.submitDate&&!['ร่าง','ส่งกลับแก้ไข'].includes(pr.status))?propStamp(pr):`<div class="sys-stamp draft">ไม่ต้องลงนาม — เมื่อกด "ยื่นขออนุมัติ" ระบบบันทึกชื่อผู้ยื่นและวันเวลาให้แทนการลงนาม</div>`}</div>
 <div class="fld full" style="margin-top:12px"><label>หมายเหตุ</label><textarea id="pf_signNote" rows="2" ${dis}>${V('signNote')}</textarea></div>
+</div>
 </div>
 <div class="foot-bar no-print">
       ${canDel?`<button class="btn ghost sm" style="color:var(--red);margin-right:auto" onclick="delProposal('${pr.id}')">ลบร่าง</button>`:''}
@@ -4259,7 +4288,44 @@ function savePins(){const a=document.getElementById('pinAdmin').value.trim(),r=d
 
 let TOAST_T=null;
 function toast(msg,kind){const t=document.getElementById('toast');t.textContent=msg;t.className='toast show '+(kind||'');clearTimeout(TOAST_T);TOAST_T=setTimeout(()=>t.className='toast',kind==='bad'?5000:2600);
-  if(kind==='bad'){try{markMissing(String(msg));}catch(e){}}}
+  if(kind==='bad'){try{pfJump(String(msg));}catch(e){}try{markMissing(String(msg));}catch(e){}}}
+
+/* ================= v42.5 แบบเสนอแบ่ง 6 หมวด (index แบบ CUVET) ================= */
+let PFSTEP={id:null,i:0};
+const PF_NM=['ข้อมูลทั่วไป','หลักการ · วัตถุประสงค์','ผู้รับผิดชอบ','แผนดำเนินงาน','งบประมาณ','แนบไฟล์ · ยื่น'];
+const PF_NO=['ชื่อ · ระยะเวลา','ข้อ 1–5','ข้อ 6–9','ข้อ 10–11','ข้อ 12','ใบเสนอราคา · ยื่น'];
+function pfForm(){return document.querySelector('#main .prop-form');}
+function pfSecs(){const f=pfForm();return f?[...f.querySelectorAll(':scope > .fsec')]:[];}
+function pfInit(){const f=pfForm();if(!f||f.dataset.legacy==='1')return;const S=pfSecs();if(S.length!==6)return;const id=f.dataset.pid;if(PFSTEP.id!==id)PFSTEP={id:id,i:0};
+  f.classList.add('pf-steps');S.forEach((x,i)=>{const t=x.querySelector(':scope > .fsec-t');if(t)t.dataset.n='หมวดที่ '+(i+1)+' จาก '+S.length;});pfGo(PFSTEP.i,true);}
+function pfVal(id){return String((document.getElementById(id)||{}).value||'').trim();}
+function pfInfo(){const f=pfForm();const ed=f&&f.dataset.edit==='1';const R=[];
+  const req=[];if(!pfVal('pf_projName'))req.push(1);if(!pfVal('pf_startDate'))req.push(1);if(!pfVal('pf_endDate'))req.push(1);R.push({miss:req.length});
+  const cnt=a=>({fill:a.filter(id=>pfVal(id)).length,all:a.length});
+  R.push(cnt(['pf_principle','pf_objective','pf_strategy','pf_benefit','pf_budgetSource']));
+  R.push(cnt(['pf_headName','pf_headTitle','pf_committee','pf_venue','pf_target']));
+  const g=(()=>{try{return (GANTT&&GANTT.rows||[]).some(r=>String(r.act||'').trim())?1:0;}catch(e){return 0;}})();
+  const c4=cnt(['pf_evaluation']);R.push({fill:c4.fill+g,all:2});
+  let bm=0;try{if(BUD){if(budGlMissing(BUD))bm++;if(exBad(BUD))bm++;const S=budCatSums(BUD);let e=0;Object.keys(S.cats).forEach(k=>e+=S.cats[k]);if(e>S.rev+0.004)bm++;if(!(S.rev>0))bm++;if(exemptList(BUD).length&&!pfVal('pf_exemption'))bm++;}}catch(e){}
+  R.push({miss:bm});R.push({last:1});return {ed,R};}
+function pfBar(){const b=document.getElementById('pfIx');const S=pfSecs();if(!b||!S.length)return;const I=pfInfo();const last=S.length-1;let done=0;
+  b.innerHTML=S.map((_,i)=>{const on=i===PFSTEP.i;const x=I.R[i]||{};let cls='',c=i+1,st=PF_NO[i];
+    if(i<last&&I.ed){if('miss' in x){if(x.miss){cls='ms';st+=` · <b>ขาด ${x.miss}</b>`;}else{cls='ok';c='✓';st+=' · <b>ครบ</b>';done++;}}
+      else{if(x.fill){cls='ok';c='✓';done++;}st+=` · <b>${x.fill}/${x.all}</b>`;}}
+    if(on){cls='on';c=i+1;}
+    return `<a class="${cls}" role="button" tabindex="0" ${on?'aria-current="step"':''} onclick="pfGo(${i})" onkeydown="if(event.key==='Enter')pfGo(${i})"><span class="c">${c}</span><span class="t">${PF_NM[i]}</span><span class="s">${st}</span></a>`;}).join('');
+  const pg=document.getElementById('pfProg');if(pg){pg.innerHTML=I.ed?`<div class="pr-h"><span>ความครบถ้วน</span><b>${done} / ${last} หมวด</b></div><div class="pr-b"><i style="width:${Math.round(done/last*100)}%"></i></div>`:'';}}
+function pfGo(k,keep){const S=pfSecs();if(!S.length)return;k=Math.max(0,Math.min(S.length-1,+k||0));PFSTEP.i=k;
+  S.forEach((s,i)=>{s.classList.toggle('pf-hide',i!==k);s.classList.remove('collapsed');});
+  document.querySelectorAll('#main .pf-nav').forEach(x=>x.remove());const nv=document.createElement('div');nv.className='pf-nav no-print';
+  nv.innerHTML=`${k>0?`<button type="button" class="btn ghost" onclick="pfGo(${k-1})">← ${PF_NM[k-1]}</button>`:'<span></span>'}<span>${k+1} / ${S.length}</span>${k<S.length-1?`<button type="button" class="btn primary" onclick="pfGo(${k+1})">ถัดไป: ${PF_NM[k+1]} →</button>`:'<span></span>'}`;
+  S[k].appendChild(nv);pfBar();if(!keep){const f=pfForm();if(f)f.scrollIntoView({block:'start'});}
+  try{if(typeof taGrowAll==='function')taGrowAll(S[k]);}catch(e){}}
+function pfJump(msg){if(!pfForm()||!document.querySelector('#main .prop-form.pf-steps'))return;const m=String(msg||'');
+  const map=[[/ชื่อโครงการ|วันเริ่ม|วันสิ้นสุด|เลขโครงการ/,0],[/รายจ่าย|รายรับ|บัญชี|GL|ยกเว้น|ขอลด|ภาระผูกพัน|งบ/,4]];for(const [re,i] of map)if(re.test(m)){if(PFSTEP.i!==i)pfGo(i,true);return;}}
+let PF_T=null;
+document.addEventListener('input',function(e){if(e.target.closest&&e.target.closest('#main .prop-form.pf-steps')){clearTimeout(PF_T);PF_T=setTimeout(()=>{try{pfBar();}catch(x){}},250);}});
+document.addEventListener('change',function(e){if(e.target.closest&&e.target.closest('#main .prop-form.pf-steps')){clearTimeout(PF_T);PF_T=setTimeout(()=>{try{pfBar();}catch(x){}},120);}});
 /* v42.2: แจ้งข้อผิดพลาดแล้วชี้ไปที่ช่องที่ยังไม่กรอก (กรอบแดง + เลื่อนไปหา) */
 function markMissing(msg){if(!/(ระบุ|เลือก|กรอก|ใส่|แนบ|ยังไม่)/.test(msg))return;
   const m=document.getElementById('modal');const root=(m&&m.classList.contains('show'))?m:document.getElementById('main');if(!root)return;
