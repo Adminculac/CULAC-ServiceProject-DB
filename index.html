@@ -311,6 +311,70 @@ body.role-viewer .canedit{display:none!important}
 .pf-help{margin:0 0 12px;font-size:14px}.pf-help summary{cursor:pointer;color:var(--pink-d);font-weight:600;width:max-content}.pf-help[open] summary{margin-bottom:8px}
 @media print{.pf-steps .fsec.pf-hide{display:block}.pf-ix,.pf-nav,.pf-prog{display:none!important}}
 @media (max-width:760px){.pf-ix .s{display:none}.pf-ix .t{font-size:12px}.pf-ix .c{width:30px;height:30px}}
+
+/* ===== v42.9 ทะเบียนโครงการ: หนักแน่น อ่านง่าย ===== */
+.rl-tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:4px 0 16px}
+.rl-tile{all:unset;box-sizing:border-box;cursor:pointer;background:#fff;border:1.5px solid var(--line-d);border-top:5px solid #6b1338;border-radius:10px;padding:14px 16px 12px;display:flex;flex-direction:column;gap:2px;transition:transform .12s,box-shadow .12s}
+.rl-tile:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(80,10,40,.10)}
+.rl-tile .rl-n{font-size:30px;font-weight:800;line-height:1.1;color:#2a0f1c;font-variant-numeric:tabular-nums}.rl-tile .rl-l{font-size:14px;font-weight:700;color:#2a0f1c}
+.rl-tile.rl-pend{border-top-color:#b7791f}.rl-tile.rl-act{border-top-color:#1f5fa8}.rl-tile.rl-clo{border-top-color:#c0392b}.rl-tile.rl-done{border-top-color:#1a7a47}
+.rl-tile.on{background:#2a0f1c;border-color:#2a0f1c}.rl-tile.on .rl-n,.rl-tile.on .rl-l{color:#fff}
+.rl-panel{background:#fff;border:1.5px solid var(--line-d);border-radius:12px;overflow:hidden}
+.rl-bar-top{display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:14px 16px;border-bottom:1.5px solid var(--line-d);background:#fbf8fa}
+.rl-search{flex:1 1 360px}.rl-search input{width:100%;font-size:15px;padding:11px 14px;border:1.5px solid #cdb6c3;border-radius:9px;background:#fff}
+.rl-search input:focus{outline:none;border-color:#6b1338;box-shadow:0 0 0 3px rgba(107,19,56,.12)}
+.rl-sum{font-size:13.5px;color:#2a0f1c}.rl-sum b{font-variant-numeric:tabular-nums}
+table.rl-tbl{table-layout:fixed;width:100%;border-collapse:collapse}
+.rl-tbl thead th{background:#2a0f1c;color:#fff;font-size:13px;font-weight:700;padding:11px 12px;text-align:left;border:0}.rl-tbl thead th.r{text-align:right}
+.rl-tbl td{padding:12px;border-bottom:1px solid #eee3e9;vertical-align:top;font-size:14px;color:#1e1418}
+.rl-row{border-left:5px solid transparent}.rl-row td:first-child{border-left:5px solid #1f5fa8}
+.rl-row.rl-pend td:first-child{border-left-color:#b7791f}.rl-row.rl-clo td:first-child{border-left-color:#c0392b}.rl-row.rl-done td:first-child{border-left-color:#1a7a47}
+.rl-row:hover td{background:#fbf3f7}
+.rl-no{font-weight:800;font-variant-numeric:tabular-nums;color:#2a0f1c;white-space:nowrap}
+.rl-name{font-weight:700;line-height:1.45;color:#1e1418}.rl-sub{font-size:12.5px;color:#3b2a33;margin-top:3px;line-height:1.4}
+.rl-date{font-weight:600;white-space:nowrap}.rl-amt{font-weight:800;font-variant-numeric:tabular-nums}
+.rl-bar,.rx-bar{height:6px;background:#eee3e9;border-radius:99px;overflow:hidden;margin-top:5px}.rl-bar i,.rx-bar i{display:block;height:100%;background:#1a7a47}
+.rl-pill{white-space:nowrap;display:inline-block;padding:3px 10px;border-radius:6px;font-size:12.5px;font-weight:700;border:1.5px solid}
+.rl-pill.pend{color:#8a5a12;border-color:#e2c48d;background:#fdf6e7}.rl-pill.act{color:#174a85;border-color:#b5cbe6;background:#eef4fb}
+.rl-pill.clo{color:#9b2b20;border-color:#ebb7b0;background:#fcefed}.rl-pill.done{color:#14532d;border-color:#b9dcc6;background:#edf7f1}
+.rx-d{display:inline-block;margin-top:4px;font-size:12px;font-weight:700;padding:1px 8px;border-radius:5px;background:#eef4fb;color:#174a85}
+.rx-d.warn{background:#fdf6e7;color:#8a5a12}.rx-d.bad{background:#fcefed;color:#9b2b20}
+.rx-bc{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:0 0 14px}
+.rx-back{all:unset;cursor:pointer;font-weight:700;color:#6b1338;padding:8px 12px;border:1.5px solid #e0cbd6;border-radius:8px;background:#fff}.rx-back:hover{background:#fbf3f7}
+.rx-search{flex:1;max-width:460px;margin-left:auto}
+.rx-hero{background:#2a0f1c;color:#fff;border-radius:14px;padding:20px 24px 16px;margin-bottom:14px;border-left:8px solid #1f5fa8}
+.rx-hero.rx-closing{border-left-color:#e0574a}.rx-hero.rx-closed{border-left-color:#2fa166}
+.rx-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.rx-id{display:flex;align-items:center;gap:12px}.rx-no{font-size:26px;font-weight:800;letter-spacing:.5px;font-variant-numeric:tabular-nums}
+.rx-st{font-size:13px;font-weight:700;padding:4px 12px;border-radius:6px;background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.4)}
+.rx-name{font-size:21px;font-weight:700;line-height:1.45;margin:8px 0 12px;color:#fff}
+.rx-meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 20px;padding:12px 0;border-top:1px solid rgba(255,255,255,.2);border-bottom:1px solid rgba(255,255,255,.2)}
+.rx-meta span{display:block;font-size:12px;color:#f3d9e5;font-weight:600}.rx-meta b{display:block;font-size:14.5px;margin-top:2px;word-break:break-word}
+.rx-tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.rx-hero .btn.ghost,.rx-nav .btn{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45)}.rx-hero .btn.ghost:hover{background:rgba(255,255,255,.12)}
+.rx-hero .btn.primary{background:#fff;color:#2a0f1c;border-color:#fff}
+.rx-nav{display:flex;gap:8px}
+.rx-kpi{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.rx-t{background:#fff;border:1.5px solid var(--line-d);border-radius:10px;padding:12px 14px;border-top:4px solid #2a0f1c}
+.rx-t.in{border-top-color:#1a7a47}.rx-t.out{border-top-color:#b7791f}.rx-t.net{border-top-color:#1f5fa8}.rx-t.neg{border-top-color:#c0392b}
+.rx-tl{font-size:13px;font-weight:700;color:#3b2a33}.rx-tv{font-size:24px;font-weight:800;color:#1e1418;font-variant-numeric:tabular-nums;margin-top:2px;line-height:1.2}
+.rx-t.neg .rx-tv{color:#c0392b}.rx-ts{font-size:12.5px;color:#3b2a33;margin-top:4px}
+.rx-tabs{display:flex;gap:4px;border-bottom:2px solid #2a0f1c;margin:6px 0 14px}
+.rx-tab{all:unset;cursor:pointer;padding:10px 18px;font-weight:700;font-size:15px;color:#3b2a33;border-radius:8px 8px 0 0}
+.rx-tab:hover{background:#f6eef2}.rx-tab.on{background:#2a0f1c;color:#fff}
+.rx-tn{display:inline-block;margin-left:6px;min-width:20px;padding:0 6px;border-radius:99px;font-size:12px;background:#eee3e9;color:#2a0f1c;text-align:center}.rx-tab.on .rx-tn{background:#fff}
+.rx-pane{display:none}.rx-pane.on{display:block}
+.hm-bar{display:flex;gap:8px;align-items:center;margin-bottom:8px}.hm-bar input{flex:1}
+.hm-list{max-height:300px;overflow:auto;border:1.5px solid var(--line-d);border-radius:10px}
+.hm-row{display:grid;grid-template-columns:22px 82px 1fr auto;gap:10px;align-items:start;padding:9px 12px;border-bottom:1px solid #f0e6eb;cursor:pointer;font-weight:400}
+.hm-row:last-child{border-bottom:0}.hm-row:hover{background:#fbf3f7}.hm-row.hold{background:#fffaf0}
+.hm-row input{width:18px;height:18px;min-height:0;margin:2px 0 0}.hm-no{font-weight:800;font-variant-numeric:tabular-nums}
+.hm-nm{font-weight:600;line-height:1.4}.hm-nm small{display:block;font-weight:400;font-size:12.5px;color:#3b2a33}.hm-nm small b{color:#8a5a12}
+.hm-to{font-size:12.5px;font-weight:700;color:#174a85;white-space:nowrap}.hm-cnt{font-size:13px;font-weight:700;margin-top:6px;color:#2a0f1c}
+@media (max-width:1100px){.rl-tiles{grid-template-columns:repeat(3,1fr)}.rx-kpi{grid-template-columns:repeat(2,1fr)}.rx-meta{grid-template-columns:repeat(2,1fr)}}
+@media print{.rx-pane{display:block!important}.rx-hero{background:#fff!important;color:#000!important;border:1.5px solid #000!important;border-left-width:6px!important}
+ .rx-hero *{color:#000!important}.rx-meta{border-color:#999!important}.rx-meta span{color:#000!important}.rx-kpi{grid-template-columns:repeat(5,1fr)}.rx-st{background:#fff!important;border-color:#000!important}}
+.modal input[type=checkbox],.modal input[type=radio]{width:18px;height:18px;min-height:0;flex:none;padding:0}
 .hd-msg{font-size:13px;margin-top:6px;color:#1f4b7a;min-height:0}.hd-msg:empty{display:none}.hd-msg.bad{color:#b71c1c;font-weight:600}
 .sys-stamp{display:inline-block;border:1.5px solid #1f4b7a;border-radius:8px;padding:8px 18px;font-size:14px;line-height:1.7;color:#000;text-align:center;background:#fff}.sys-stamp.draft{border-style:dashed;border-color:#8a1616;color:#8a1616}
 .sgtbl{width:100%;border-collapse:collapse;margin:2px 0 8px}.sgtbl th{font-size:12.5px;text-align:left;font-weight:600;padding:2px 4px;color:#2a1a22}.sgtbl td{padding:2px 4px}.sgtbl input{width:100%}#pj_signrows.noname .sgn{display:none}
@@ -678,7 +742,7 @@ input.money{text-align:right;font-family:'Sarabun';font-weight:500}
 <div class="nav-group">จัดการระบบ</div>
 <button data-v="settings"><svg class="ni" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>ตั้งค่า / สำรองข้อมูล</button>
 </nav>
-<div class="foot"><div id="clockBox" class="clock"></div><div id="roleBadge" style="margin-bottom:8px"></div><div id="syncBadge" style="margin-bottom:8px;font-size:12.5px"></div><span class="ver">v42.8</span></div>
+<div class="foot"><div id="clockBox" class="clock"></div><div id="roleBadge" style="margin-bottom:8px"></div><div id="syncBadge" style="margin-bottom:8px;font-size:12.5px"></div><span class="ver">v42.9</span></div>
 </aside>
 <button class="menu-toggle" onclick="toggleMenu()" aria-label="เปิดเมนู" aria-controls="side"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
 <button class="help-btn" onclick="openHelp()" title="วิธีใช้หน้านี้ (กด ?)" aria-label="วิธีใช้หน้านี้">?</button>
@@ -1206,7 +1270,7 @@ function focusPanel(re,inp1){setTimeout(()=>{const h=[...document.querySelectorA
 function myTurn(p,ns){if(!ns)return false;const wr=WHO_ROLE[ns.who];return wr===ROLE||(wr==='head'&&isHeadOf(p))||(wr==='coord'&&(isCoordOf(p)||(isHeadOf(p)&&!p.coordinator)));}
 function nextBanner(p){
   const ns=nextStepHint(p);
-  if(!ns)return `<div class="nb done no-print"><div><div class="nb-l">สถานะ</div><div class="nb-t">โครงการปิดเรียบร้อยแล้ว</div></div></div>`;
+  if(!ns)return isClosed(p)?`<div class="nb done no-print"><div><div class="nb-l">สถานะ</div><div class="nb-t">โครงการปิดเรียบร้อยแล้ว</div></div></div>`:`<div class="nb done no-print"><div><div class="nb-l">สถานะ</div><div class="nb-t">ไม่มีงานค้าง · อยู่ระหว่างดำเนินการ</div></div></div>`;
   const mine=myTurn(p,ns);
   return `<div class="nb ${mine?'mine':''} no-print"><div><div class="nb-l">${mine?'ถึงคิวคุณ':'ขั้นต่อไป'}</div><div class="nb-t">${mine?'':'<b>'+esc(ns.who)+'</b> — '}${esc(ns.what)}</div></div>${mine?`<button class="btn primary" onclick="runProj('${esc(p.projNo)}')">ทำเลย →</button>`:''}</div>`;
 }
@@ -1636,48 +1700,57 @@ function regStatusKey(p){
   if(st.indexOf('รอปิด')===0)return 'closing';
   return 'active';
 }
+
+/* ================= v42.9 ทะเบียนโครงการแบบใหม่ ================= */
+let REGTAB='ov';
+const RX_LAB={pending:['ระหว่างขออนุมัติ','pend'],active:['อยู่ระหว่างดำเนินการ','act'],closing:['ระหว่างขอปิด','clo'],closed:['ปิดแล้ว','done']};
+function rxDays(p){if(!p||!p.endDate)return null;const e=new Date(p.endDate+'T00:00:00'),t=new Date();t.setHours(0,0,0,0);if(isNaN(e))return null;return Math.round((e-t)/86400000);}
+function regTab(t){REGTAB=t;document.querySelectorAll('#main .rx-pane').forEach(e=>e.classList.toggle('on',e.dataset.t===t));document.querySelectorAll('#main .rx-tab').forEach(e=>e.classList.toggle('on',e.dataset.t===t));}
+function projPrev(p){let L=regOrder();let i=L.findIndex(x=>x.projNo===p.projNo);if(i<0||L.length<2)return '';const pv=L[(i-1+L.length)%L.length];
+  return `<button class="btn ghost sm" onclick="go('reg','${esc(pv.projNo)}');window.scrollTo(0,0)" title="${esc(pv.projNo)}">← ก่อนหน้า</button>`;}
 function regList(){
   const q=(REGQ||'').trim().toLowerCase();
   const projs=(scopeProjects(DB.projects||[])||[]).filter(Boolean);
   const props=(scopeProposals(DB.proposals||[])||[]).filter(x=>x&&x.status==='ยื่นขออนุมัติ');
   const cnt={all:0,pending:props.length,active:0,closing:0,closed:0};
-  projs.forEach(p=>{cnt[regStatusKey(p)]++;});
-  cnt.all=projs.length+props.length;
-  const TABS=[['','ทั้งหมด',cnt.all],['pending','ระหว่างขออนุมัติ',cnt.pending],['active','อยู่ระหว่างดำเนินการ',cnt.active],['closing','ระหว่างขอปิด',cnt.closing],['closed','ปิดแล้ว',cnt.closed]];
-  const tabs=TABS.map(t=>`<button class="rf-tab${REGFILTER===t[0]?' on':''}" onclick="REGFILTER='${t[0]}';render()">${t[1]}<span class="rf-n">${t[2]}</span></button>`).join('');
-  const hit=(s1)=>!q||String(s1||'').toLowerCase().indexOf(q)>=0;
+  projs.forEach(p=>{cnt[regStatusKey(p)]++;});cnt.all=projs.length+props.length;
+  let sumEst=0,sumRec=0;projs.filter(p=>regStatusKey(p)!=='closed').forEach(p=>{sumEst+=(+p.estRevenue||0);try{sumRec+=calc(p).received||0;}catch(e){}});
+  const T=[['','ทั้งหมด',cnt.all,'all'],['pending','ระหว่างขออนุมัติ',cnt.pending,'pend'],['active','อยู่ระหว่างดำเนินการ',cnt.active,'act'],['closing','ระหว่างขอปิด',cnt.closing,'clo'],['closed','ปิดแล้ว',cnt.closed,'done']];
+  const tiles=T.map(t=>`<button type="button" class="rl-tile rl-${t[3]}${REGFILTER===t[0]?' on':''}" onclick="REGFILTER='${t[0]}';render()"><span class="rl-n">${t[2]}</span><span class="rl-l">${t[1]}</span></button>`).join('');
+  const hit=v=>!q||String(v||'').toLowerCase().indexOf(q)>=0;
+  const endCell=p=>{const d=rxDays(p);const k=regStatusKey(p);return `<div class="rl-date">${p.endDate?fmtDate(p.endDate):'—'}</div>${d==null||k==='closed'?'':(d<0?`<span class="rx-d bad">เกิน ${-d} วัน</span>`:d<=60?`<span class="rx-d warn">เหลือ ${d} วัน</span>`:`<span class="rx-d">เหลือ ${d} วัน</span>`)}`;};
   let rows='';
   if(REGFILTER===''||REGFILTER==='pending'){
-    props.filter(x=>hit(x.projNo)||hit(x.projName)||hit(x.headName)).forEach(x=>{
-      rows+=`<tr class="clk" onclick="go('proposal','${esc(x.id)}')">
-        <td class="nowrap tnum">${esc(x.projNo)||'<span style="color:var(--muted)">—</span>'}</td>
-        <td style="white-space:normal;line-height:1.45">${esc(x.projName)||'(ยังไม่ตั้งชื่อ)'}</td>
-        <td>${esc(x.headName)}</td>
-        <td class="r tnum">${(function(){const v=propRev(x.budget);return v==null?'—':fmt(v);})()}</td>
-        <td class="c"><span class="pill pend">ระหว่างขออนุมัติ</span></td></tr>`;
-    });
+    props.filter(x=>hit(x.projNo)||hit(x.projName)||hit(x.headName)).forEach(x=>{const v=propRev(x.budget);
+      rows+=`<tr class="clk rl-row rl-pend" onclick="go('proposal','${esc(x.id)}')">
+        <td class="rl-no">${esc(x.projNo)||'—'}</td>
+        <td><div class="rl-name">${esc(x.projName)||'(ยังไม่ตั้งชื่อ)'}</div><div class="rl-sub">แบบเสนอ · ยื่น ${x.submitDate?fmtDate(String(x.submitDate).slice(0,10)):'—'}</div></td>
+        <td>${esc(x.headName)||'—'}</td><td>${x.endDate?`<div class="rl-date">${fmtDate(x.endDate)}</div>`:'—'}</td>
+        <td class="r"><div class="rl-amt">${v==null?'—':fmt(v)}</div><div class="rl-sub">ประมาณการ</div></td>
+        <td><span class="rl-pill pend">ระหว่างขออนุมัติ</span><div class="rl-sub">รอคณะกรรมการพิจารณา</div></td></tr>`;});
   }
   if(REGFILTER!=='pending'){
     projs.filter(p=>!REGFILTER||regStatusKey(p)===REGFILTER)
-      .filter(p=>hit(p.projNo)||hit(p.fullName)||hit(p.shortName)||hit(p.head)||hit(p.coordinator)||hit(personName(p.coordinator)))
+      .filter(p=>hit(p.projNo)||hit(p.fullName)||hit(p.shortName)||hit(p.head)||hit(personName(p.head))||hit(p.coordinator)||hit(personName(p.coordinator))||hit(p.sponsor))
       .sort((a,b)=>String(b.projNo||'').localeCompare(String(a.projNo||'')))
-      .forEach(p=>{
-        const k=regStatusKey(p);let c;try{c=calc(p);}catch(e){c={received:0};}
-        const lab={active:['อยู่ระหว่างดำเนินการ','act'],closing:['ระหว่างขอปิด','clo'],closed:['ปิดแล้ว','done']}[k];
-        rows+=`<tr class="clk" onclick="go('reg','${esc(p.projNo)}')">
-          <td class="nowrap tnum">${esc(p.projNo)}</td>
-          <td style="white-space:normal;line-height:1.45">${esc(p.fullName||p.shortName)}</td>
-          <td style="white-space:normal">${esc(personName(p.head)||p.head)}</td>
-          <td class="r tnum nowrap">${fmt(c.received)}</td>
-          <td class="c"><span class="pill ${lab[1]}">${lab[0]}</span></td></tr>`;
-      });
+      .forEach(p=>{const k=regStatusKey(p);let c;try{c=calc(p);}catch(e){c={received:0,pct:0};}const lab=RX_LAB[k];
+        let ns=null;try{ns=k==='closed'?null:nextStepHint(p);}catch(e){}
+        rows+=`<tr class="clk rl-row rl-${lab[1]}" onclick="REGTAB='ov';go('reg','${esc(p.projNo)}')">
+          <td class="rl-no">${esc(p.projNo)}</td>
+          <td><div class="rl-name">${esc(p.fullName||p.shortName)}</div><div class="rl-sub">${esc(p.sponsor)||'—'}${p.coordinator?' · ผู้ประสานงาน '+esc(personName(p.coordinator)):''}</div></td>
+          <td>${esc(personName(p.head)||p.head)||'—'}</td>
+          <td>${endCell(p)}</td>
+          <td class="r"><div class="rl-amt">${fmt(c.received)}</div><div class="rl-bar"><i style="width:${Math.min(100,(c.pct||0)*100)}%"></i></div><div class="rl-sub">จาก ${fmt(p.estRevenue)}</div></td>
+          <td><span class="rl-pill ${lab[1]}">${lab[0]}</span>${ns?`<div class="rl-sub">ถัดไป: ${esc(ns.who)}</div>`:''}</td></tr>`;});
   }
-  return `<div class="panel">
-    <div class="panel-h"><h2>ค้นหาโครงการตามสถานะ</h2>
-      <div class="searchbox no-print"><span class="si"></span><input id="rq" placeholder="ค้นหา: เลขที่ · ชื่อ · หัวหน้าโครงการ · ผู้ประสานงาน" value="${esc(REGQ)}" oninput="REGQ=this.value;redrawReg(this)" style="min-width:250px"></div></div>
-    <div class="rf-tabs no-print">${tabs}</div>
-    <div class="tbl-wrap"><table><thead><tr><th style="width:9%">เลขที่</th><th style="width:48%">ชื่อโครงการ</th><th style="width:17%">หัวหน้าโครงการ</th><th class="r" style="width:11%">รับแล้ว (บาท)</th><th class="c" style="width:15%">สถานะ</th></tr></thead>
-    <tbody>${rows||'<tr><td colspan="5" class="empty">ไม่พบโครงการตามเงื่อนไข</td></tr>'}</tbody></table></div>
+  return `<div class="rl-tiles no-print">${tiles}</div>
+  <div class="rl-panel">
+    <div class="rl-bar-top"><div class="rl-search"><input id="rq" placeholder="ค้นหา: เลขที่ · ชื่อโครงการ · หัวหน้าโครงการ · ผู้ประสานงาน · ผู้สนับสนุน" value="${esc(REGQ)}" oninput="REGQ=this.value;redrawReg(this)"></div>
+      <div class="rl-sum">โครงการที่ยังไม่ปิด · รับแล้ว <b>${fmt(sumRec)}</b> จากประมาณการ <b>${fmt(sumEst)}</b> บาท</div>
+      ${ROLE==='admin'?`<button class="btn primary sm no-print" onclick="hmOpen()">แจ้งแผน/การเงิน</button>`:''}</div>
+    <div class="tbl-wrap"><table class="rl-tbl"><colgroup><col style="width:9%"><col style="width:35%"><col style="width:14%"><col style="width:12%"><col style="width:13%"><col style="width:17%"></colgroup>
+      <thead><tr><th>เลขที่</th><th>โครงการ</th><th>หัวหน้าโครงการ</th><th>วันสิ้นสุด</th><th class="r">รับแล้ว (บาท)</th><th>สถานะ</th></tr></thead>
+      <tbody>${rows||'<tr><td colspan="6" class="empty">ไม่พบโครงการตามเงื่อนไข</td></tr>'}</tbody></table></div>
   </div>`;
 }
 function redrawReg(el){
@@ -1690,9 +1763,13 @@ function redrawReg(el){
 function vReg(arg){
   if(arg)REGSEL=arg;
   const p=DB.projects.find(x=>x.projNo===REGSEL);
+  if(p)return vRegDetail(p);
   const sel=`<div class="head"><div><h1>ทะเบียนโครงการ</h1><div class="desc">${p?'ข้อมูลและสรุปการเงินแบบสด':'ค้นหาด้วยเลขที่ ชื่อโครงการ หัวหน้าโครงการ หรือผู้ประสานงาน'}</div></div>
 ${p?`<div class="no-print" style="min-width:300px;max-width:400px;width:100%">${acBox('regSel',REGSEL,'reg','ค้นหา: เลขที่ · ชื่อ · หัวหน้าโครงการ · ผู้ประสานงาน')}</div>`:(ROLE==='admin'?`<button class="btn ghost sm no-print" onclick="impOpen()">📥 นำเข้าข้อมูล CUERP / ธนาคาร</button>`:'')}</div>`;   // v38.6: หน้ารวมเหลือช่องค้นหาช่องเดียว
-  if(!p)return sel+regList();
+  return sel+regList();
+}
+function vRegDetail(p){
+  const sel=`<div class="rx-bc no-print"><button class="rx-back" onclick="REGSEL=null;render()">← ทะเบียนโครงการ</button><div class="rx-search">${acBox('regSel',REGSEL,'reg','ค้นหาโครงการอื่น: เลขที่ · ชื่อ · หัวหน้าโครงการ')}</div></div>`;
   if(!canView(p.projNo))return sel+`<div class="panel"><div class="empty"><div class="big"></div>คุณไม่มีสิทธิ์เข้าถึงโครงการนี้<br><span style="font-size:13px">หัวหน้าโครงการ/ผู้ประสานงานเห็นได้เฉพาะโครงการของตน</span></div></div>`;
   const c=calc(p);
   const ri=(k,v)=>`<div class="ri"><span class="k">${k}</span><span class="v">${esc(v)||'—'}</span></div>`;
@@ -1704,42 +1781,71 @@ ${p?`<div class="no-print" style="min-width:300px;max-width:400px;width:100%">${
   const recvCount=L.filter(x=>x.type==='รับโอนจาก Sponsor'&&(+x.in||0)>0).length;
   const ckWord={g:'ผ่าน',r:'ยังไม่ดำเนินการ',a:'รอ'};
   const ck=(st,label,extra)=>`<div class="ci ci-${st}"><span class="ck ${st}">${st==='g'?'✓':st==='r'?'✗':'!'}</span><span style="flex:1">${label}${extra?` — ${extra}`:''}</span><b style="font-size:12px;color:${st==='g'?'var(--green)':st==='r'?'var(--red)':'var(--amber)'}">${ckWord[st]}</b></div>`;
+  const _k=regStatusKey(p);const _lab=RX_LAB[_k]||RX_LAB.active;const _spent=L.reduce((a,x)=>a+(+x.out||0),0);const _dl=rxDays(p);
+  const _nh=(p.renewals||[]).length+(p.changeReqs||[]).length;
+  const tile=(lbl,val,sub,cls)=>`<div class="rx-t ${cls||''}"><div class="rx-tl">${lbl}</div><div class="rx-tv">${val}</div>${sub?`<div class="rx-ts">${sub}</div>`:''}</div>`;
+  const tab=(t,l,n)=>`<button type="button" class="rx-tab${REGTAB===t?' on':''}" data-t="${t}" onclick="regTab('${t}')">${l}${n!=null?`<span class="rx-tn">${n}</span>`:''}</button>`;
   return sel+`
 <div class="print-only print-header">
 <img class="logo-src" alt="CULAC">
 <div><div class="pt">ทะเบียนโครงการบริการวิชาการ</div><div class="ps">ศูนย์สัตว์ทดลอง จุฬาลงกรณ์มหาวิทยาลัย (CULAC)</div></div>
 <div class="pd">เลขที่โครงการ ${esc(p.projNo)}<br>พิมพ์เมื่อ ${new Date().toLocaleDateString('th-TH')}</div>
 </div>
-${nextBanner(p)}
-<div class="reg-head2">
-<div class="rh2-top">
-<div style="min-width:0">
-<div class="rh2-no">${esc(p.projNo)}<span class="pill ${closed?'closed':'open'}">${esc(p.status)}</span></div>
-<div class="rh2-name">${esc(p.fullName||p.shortName)}</div>
-<div class="rh2-facts"><span>ผู้สนับสนุน: ${esc(p.sponsor)||'—'}</span><span>ผู้ประสานงาน: ${esc(personName(p.coordinator))||'—'}</span><span>ระยะเวลา: ${esc(p.period)||'—'}</span></div>
+<div class="rx-hero rx-${_k}">
+<div class="rx-top"><div class="rx-id"><span class="rx-no">${esc(p.projNo)}</span><span class="rx-st">${_lab[0]}</span></div>
+<div class="rx-nav no-print">${projPrev(p)}${projNav(p)}</div></div>
+<h2 class="rx-name">${esc(p.fullName||p.shortName)}</h2>
+<div class="rx-meta">
+<div><span>หัวหน้าโครงการ</span><b>${esc(personName(p.head)||p.head)||'—'}</b></div>
+<div><span>ผู้ประสานงาน</span><b>${esc(personName(p.coordinator))||'—'}</b></div>
+<div><span>ผู้สนับสนุน</span><b>${esc(p.sponsor)||'—'}</b></div>
+<div><span>ระยะเวลาโครงการ</span><b>${p.startDate?fmtDate(p.startDate):'—'} – ${p.endDate?fmtDate(p.endDate):'—'}</b></div>
 </div>
-<div class="rh2-right no-print">
-<button class="btn ghost sm" onclick="REGSEL=null;REGQ='';render()" title="กลับไปรายการโครงการทั้งหมด">← กลับหน้ารวม</button>
-${ROLE==='admin'?`<button class="btn ghost sm" onclick="editProject('${esc(p.projNo)}')">แก้ไข</button>`:''}
+<div class="rx-tools no-print">${ROLE==='admin'?`<button class="btn ghost sm" onclick="editProject('${esc(p.projNo)}')">แก้ไข</button>`:''}
         ${holdBtn(p)}${(ROLE==='admin'||isHeadOf(p))?`<button class="btn ghost sm" onclick="assignCoord('${esc(p.projNo)}')">กำหนดผู้เกี่ยวข้อง</button>`:''}
         ${(p.pdfUrl||p.pdfData)?`<button class="btn ghost sm" onclick="viewPdf('${esc(p.projNo)}')">ไฟล์แนบ</button>`:''}
         ${(()=>{const _pr=p.fromProposal&&(DB.proposals||[]).find(x=>x.id===p.fromProposal);if(_pr&&_pr.quoteFileId)return `<button class="btn ghost sm" onclick="qfOpenId('${esc(_pr.quoteFileId)}')">ใบเสนอราคา</button>`;return safeUrl(p.quoteUrl)?`<a class="btn ghost sm" href="${esc(safeUrl(p.quoteUrl))}" target="_blank" rel="noopener">ใบเสนอราคา</a>`:'';})()}
-<button class="btn ghost sm" onclick="openTimeline('${esc(p.projNo)}')">เส้นทางของงาน</button>
+
 <button class="btn ghost sm" onclick="doPrint(incExpReport('${esc(p.projNo)}'),ptitle('${esc(p.projNo)}','งบรายได้-รายจ่าย'))">งบรายได้-รายจ่าย</button>
-<button class="btn ghost sm" onclick="window.print()">พิมพ์</button>
-${projNav(p)}
+<button class="btn ghost sm" onclick="window.print()">พิมพ์</button></div>
 </div>
+<div class="rx-kpi">
+${tile('ประมาณการรายรับ',fmt(p.estRevenue),'บาท')}
+${tile('รับโอนแล้ว',fmt(c.received),`<div class="rx-bar"><i style="width:${Math.min(100,c.pct*100)}%"></i></div>${(c.pct*100).toFixed(0)}% ของประมาณการ`,'in')}
+${tile('จ่ายแล้ว',fmt(_spent),'บาท','out')}
+${tile('คงเหลือสุทธิ',fmt(c.net),'หลังหักค่าธรรมเนียม ศสท.',c.net<0?'neg':'net')}
+${tile('วันสิ้นสุดโครงการ',p.endDate?fmtDate(p.endDate):'—',_dl==null||isClosed(p)?'':(_dl<0?`<span class="rx-d bad">เกินกำหนด ${-_dl} วัน</span>`:`<span class="rx-d ${_dl<=60?'warn':''}">เหลือ ${_dl} วัน</span>`))}
 </div>
-<div class="rh2-prog">
-<div class="lbl"><span>รับโอนแล้ว ${(c.pct*100).toFixed(0)}%</span><span>${fmt(c.received)} / ${fmt(p.estRevenue)} บาท</span></div>
-<div class="bar"><i style="width:${Math.min(100,c.pct*100)}%"></i></div>
-</div>
-</div>
+${nextBanner(p)}
+<div class="rx-tabs no-print">${tab('ov','ภาพรวม')}${tab('fin','การเงิน',c.n)}${tab('info','ข้อมูลโครงการ')}${tab('hist','ประวัติ',_nh||null)}</div>
+<div class="rx-pane${REGTAB==='ov'?' on':''}" data-t="ov">
+  ${stepBox(p)}
+  ${(p.pendingCuerp&&(ROLE==='policy'||ROLE==='admin'))?`<div class="panel no-print" style="border-left:4px solid #b26a1a;background:#fdf6e9"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><div><div style="font-family:'Sarabun';font-weight:600;color:#8a5a10;font-size:14px">⏳ รอดำเนินการในระบบ CUERP</div><div style="font-size:12.5px;color:#7a5a12;margin-top:3px">อนุมัติแล้ว: ${[p.pendingCuerp.period?'ขยายเวลาโครงการ':'',p.pendingCuerp.budget?'ปรับงบประมาณ':'',p.pendingCuerp.disburse?'ขยายเวลาเบิกจ่าย':''].filter(Boolean).join(' + ')} — ใช้ข้อมูลด้านล่างดำเนินการในระบบ CUERP แล้วกดยืนยัน</div></div><button class="btn primary sm" onclick="confirmCuerp('${esc(p.projNo)}')">✓ ยืนยันทำใน CUERP แล้ว</button></div>
+<div class="cq-wrap">${cuerpWorkHtml(p)}</div></div>`:''}
+  ${(p.pendingCuerp&&ROLE!=='policy'&&ROLE!=='admin')?`<div class="panel no-print" style="border-left:4px solid #b26a1a;background:#fdf6e9"><div style="font-size:13px;color:#7a5a12">⏳ อนุมัติการเปลี่ยนแปลงแล้ว — รอเจ้าหน้าที่แผนดำเนินการในระบบ CUERP</div></div>`:''}
+  ${changeReqPanel(p)}
 <div class="panel">
 <div class="panel-h"><h2>ระยะเวลาโครงการ (อนุมัติ + การต่ออายุ)</h2>${(isHeadOf(p)||ROLE==='admin')&&p.status!=='ปิดแล้ว'?`<button class="btn ghost sm no-print" onclick="openChangeReq('${esc(p.projNo)}','ขยายเวลาโครงการ')">+ ขอขยายเวลาโครงการ</button>`:''}</div>
 <div class="tl-box">${periodTimeline(p)}</div>
 </div>
-${changeReqPanel(p)}
+</div>
+<div class="rx-pane${REGTAB==='fin'?' on':''}" data-t="fin">
+<div class="panel">
+<div class="panel-h"><h2>สรุปการเงิน<span style="font-size:12px;color:var(--muted)">(สด)</span></h2>${(isHeadOf(p)||ROLE==='admin')&&p.status!=='ปิดแล้ว'?`<button class="btn ghost sm no-print" onclick="openChangeReq('${esc(p.projNo)}','ปรับงบประมาณ')">+ ขอปรับงบประมาณ</button>`:''}</div>
+${legacyProj(p)&&(ROLE==='admin'||ROLE==='finance'||isHeadOf(p))?(()=>{const _lp=propOfProj(p);return `<div class="lg-regf no-print">${_lp?`<span class="lg-ok">✓ แบบฟอร์มงบ</span> <span class="lg-sub">${esc(_lp.legacySrc||'')}</span>`:`<span class="lg-no">ยังไม่มีแบบฟอร์มงบ</span> <span class="lg-sub">ใช้เป็นตัวเลข "เดิม" เวลาขอปรับงบ</span>`}${(ROLE==='admin'||_lp)?`<button class="btn ghost sm" onclick="lgBudget('${esc(p.projNo)}')">${_lp?(ROLE==='admin'?'ดู / แก้งบ':'ดูงบ'):'+ กรอกงบ'}</button>`:''}</div>`;})():''}
+<div class="fin-row"><span>ประมาณการรายได้</span><span class="v">${fmt(p.estRevenue)}</span></div>
+<div class="fin-row"><span>รวมรับโอนแล้ว<span style="color:var(--muted);font-size:12px">(${(c.pct*100).toFixed(0)}%)</span></span><span class="v in">${fmt(c.received)}</span></div>
+<div class="fin-row"><span>ยืมเงินรองจ่าย (สุทธิ)</span><span class="v out">${fmt(c.borrowed-c.returned)}</span></div>
+      ${fee(c.utilLbl,c.util,c.utilPaid)}
+      ${fee(c.subLbl,c.subsidy,c.subPaid)}
+<div class="net-box"><span class="nl">คงเหลือสุทธิ</span><span class="nv ${c.net<0?'neg':''}">${fmt(c.net)}</span></div>
+<div class="reg-sub" style="display:flex;justify-content:space-between;align-items:center">รายการรับ-จ่าย (${c.n})
+        ${canRecord(p)&&!(isClosed(p)&&ROLE!=='admin')?((stepDone(p,'cuerp')||legacyProj(p))?`<button class="btn primary sm no-print" onclick="FIN_PROJ='${esc(p.projNo)}';go('fin')">+ เพิ่มรายการ</button>`:`<button class="btn ghost sm no-print" onclick="toast('ต้องขึ้นงบ CUERP (ขั้น ③) ก่อนบันทึกรับเงิน','bad')" title="ล็อก">บันทึกรับเงิน</button>`):''}</div>
+<div class="tbl-wrap"><table><thead><tr><th>วันที่</th><th>ประเภท</th><th>รายละเอียด</th><th>เอกสาร</th><th class="r">รับ</th><th class="r">จ่าย</th><th class="no-print"></th></tr></thead>
+<tbody>${txRows||'<tr><td colspan="7" class="empty" style="padding:24px">ยังไม่มีรายการ</td></tr>'}</tbody></table></div>
+</div>
+</div>
+<div class="rx-pane${REGTAB==='info'?' on':''}" data-t="info">
 <div class="panel">
 <div class="panel-h"><h2>ข้อมูลโครงการ</h2></div>
 <div class="reg-grid g3">
@@ -1761,14 +1867,11 @@ ${changeReqPanel(p)}
         ${ri('ธนาคาร',p.bank)}${ri('สาขา',p.branch)}${ri('ชื่อบัญชี',p.bankName||p.cuerpAccount)}${ri('เลขที่บัญชี',p.bankAccount)}
 </div>
 </div>
-  ${(p.pendingCuerp&&(ROLE==='policy'||ROLE==='admin'))?`<div class="panel no-print" style="border-left:4px solid #b26a1a;background:#fdf6e9"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><div><div style="font-family:'Sarabun';font-weight:600;color:#8a5a10;font-size:14px">⏳ รอดำเนินการในระบบ CUERP</div><div style="font-size:12.5px;color:#7a5a12;margin-top:3px">อนุมัติแล้ว: ${[p.pendingCuerp.period?'ขยายเวลาโครงการ':'',p.pendingCuerp.budget?'ปรับงบประมาณ':'',p.pendingCuerp.disburse?'ขยายเวลาเบิกจ่าย':''].filter(Boolean).join(' + ')} — ใช้ข้อมูลด้านล่างดำเนินการในระบบ CUERP แล้วกดยืนยัน</div></div><button class="btn primary sm" onclick="confirmCuerp('${esc(p.projNo)}')">✓ ยืนยันทำใน CUERP แล้ว</button></div>
-<div class="cq-wrap">${cuerpWorkHtml(p)}</div></div>`:''}
-  ${(p.pendingCuerp&&ROLE!=='policy'&&ROLE!=='admin')?`<div class="panel no-print" style="border-left:4px solid #b26a1a;background:#fdf6e9"><div style="font-size:13px;color:#7a5a12">⏳ อนุมัติการเปลี่ยนแปลงแล้ว — รอเจ้าหน้าที่แผนดำเนินการในระบบ CUERP</div></div>`:''}
-  ${stepBox(p)}
-<div class="reg-cols reg-break" style="display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start">
+</div>
+<div class="rx-pane${REGTAB==='hist'?' on':''}" data-t="hist">
 <div class="panel">
-<div class="panel-h"><h2>ประวัติการแก้ไขโครงการ</h2></div>
-<div class="reg-sub hot">ประวัติการขยายเวลา / แก้ไขโครงการ${(p.renewals&&p.renewals.length)?`<span class="cnt">${p.renewals.length} ครั้ง</span>`:''}</div>
+<div class="panel-h"><h2>ประวัติการขยายเวลา / แก้ไขโครงการ</h2><button class="btn ghost sm no-print" onclick="openTimeline('${esc(p.projNo)}')">เส้นทางของงาน</button></div>
+
       ${(p.renewals&&p.renewals.length)?p.renewals.map((rn,i)=>{
         const cp=rn.changePeriod!==undefined?rn.changePeriod:!!rn.period;
         const cb=rn.changeBudget!==undefined?rn.changeBudget:!!rn.addRevenue;
@@ -1780,22 +1883,7 @@ ${changeReqPanel(p)}
         return `<div class="rn-item"><div class="rn-h"><span class="rn-badge">${tag}</span>ครั้งที่ ${i+1} · ${esc(fmtDate(rn.date))||esc(rn.date)||'-'} ${rn.meetingNo?'· มติ '+esc(rn.meetingNo):''}</div><div class="rn-b">${per}${bud}${disb}${rn.note?`<div>หมายเหตุ: ${esc(rn.note)}`:''}</div></div>`;
       }).join(''):'<div style="padding:9px 4px;color:var(--muted);font-size:13px">ยังไม่มีการขยายเวลา/แก้ไข</div>'}
 </div>
-<div class="panel">
-<div class="panel-h"><h2>สรุปการเงิน<span style="font-size:12px;color:var(--muted)">(สด)</span></h2>${(isHeadOf(p)||ROLE==='admin')&&p.status!=='ปิดแล้ว'?`<button class="btn ghost sm no-print" onclick="openChangeReq('${esc(p.projNo)}','ปรับงบประมาณ')">+ ขอปรับงบประมาณ</button>`:''}</div>
-${legacyProj(p)&&(ROLE==='admin'||ROLE==='finance'||isHeadOf(p))?(()=>{const _lp=propOfProj(p);return `<div class="lg-regf no-print">${_lp?`<span class="lg-ok">✓ แบบฟอร์มงบ</span> <span class="lg-sub">${esc(_lp.legacySrc||'')}</span>`:`<span class="lg-no">ยังไม่มีแบบฟอร์มงบ</span> <span class="lg-sub">ใช้เป็นตัวเลข "เดิม" เวลาขอปรับงบ</span>`}${(ROLE==='admin'||_lp)?`<button class="btn ghost sm" onclick="lgBudget('${esc(p.projNo)}')">${_lp?(ROLE==='admin'?'ดู / แก้งบ':'ดูงบ'):'+ กรอกงบ'}</button>`:''}</div>`;})():''}
-<div class="fin-row"><span>ประมาณการรายได้</span><span class="v">${fmt(p.estRevenue)}</span></div>
-<div class="fin-row"><span>รวมรับโอนแล้ว<span style="color:var(--muted);font-size:12px">(${(c.pct*100).toFixed(0)}%)</span></span><span class="v in">${fmt(c.received)}</span></div>
-<div class="fin-row"><span>ยืมเงินรองจ่าย (สุทธิ)</span><span class="v out">${fmt(c.borrowed-c.returned)}</span></div>
-      ${fee(c.utilLbl,c.util,c.utilPaid)}
-      ${fee(c.subLbl,c.subsidy,c.subPaid)}
-<div class="net-box"><span class="nl">คงเหลือสุทธิ</span><span class="nv ${c.net<0?'neg':''}">${fmt(c.net)}</span></div>
-<div class="reg-sub" style="display:flex;justify-content:space-between;align-items:center">รายการรับ-จ่าย (${c.n})
-        ${canRecord(p)&&!(isClosed(p)&&ROLE!=='admin')?((stepDone(p,'cuerp')||legacyProj(p))?`<button class="btn primary sm no-print" onclick="FIN_PROJ='${esc(p.projNo)}';go('fin')">+ เพิ่มรายการ</button>`:`<button class="btn ghost sm no-print" onclick="toast('ต้องขึ้นงบ CUERP (ขั้น ③) ก่อนบันทึกรับเงิน','bad')" title="ล็อก">บันทึกรับเงิน</button>`):''}</div>
-<div class="tbl-wrap"><table><thead><tr><th>วันที่</th><th>ประเภท</th><th>รายละเอียด</th><th>เอกสาร</th><th class="r">รับ</th><th class="r">จ่าย</th><th class="no-print"></th></tr></thead>
-<tbody>${txRows||'<tr><td colspan="7" class="empty" style="padding:24px">ยังไม่มีรายการ</td></tr>'}</tbody></table></div>
 </div>
-</div>
-  ${false&&p.fromProposal?`<div class="no-print" style="margin-top:12px;display:flex;justify-content:flex-end"><button class="btn ghost sm" onclick="PROPSEL='rev-${esc(p.fromProposal)}';go('proposal','rev-${esc(p.fromProposal)}')">ขอปรับปรุงงบ (เดิม↔ใหม่ · ตารางหมวด)</button></div>`:''}
   ${(()=>{const no=esc(p.projNo);const L=[],R=[];const H=(ROLE==='admin'||isHeadOf(p));   /* v38.6: รวมปุ่มเป็นแถวเดียว เรียงเป็นระเบียบ */
     if(ROLE==='admin'){if(!(p.changeReqs||[]).some(r=>r.status==='รออนุมัติ'))L.push(`<button class="btn ghost sm" onclick="openRenew('${no}')" title="ใช้เฉพาะโครงการเดิมที่ไม่มีคำขอในระบบ">บันทึกมติ (โครงการเดิม)</button>`);
       L.push(`<button class="btn ghost sm" style="color:var(--red)" onclick="delProject('${no}')">ลบโครงการ</button>`);}
@@ -1809,7 +1897,7 @@ ${legacyProj(p)&&(ROLE==='admin'||ROLE==='finance'||isHeadOf(p))?(()=>{const _lp
     if(p.status==='ปิดแล้ว'&&(ci.files||[]).length)ban=`<div class="no-print" style="margin-top:10px">${minLinks(ci.files)}</div>`;
     if(!L.length&&!R.length)return ban;
     return ban+`<div class="pact no-print"><div class="pact-l">${L.join('')}</div><div class="pact-r">${R.join('')}</div></div>`;})()}
-<style>@media(max-width:1500px){.reg-cols{grid-template-columns:1fr!important}}</style>`;
+`;
 }
 /* v38.5: เลื่อนไปโครงการก่อนหน้า/ถัดไป ตามลำดับในหน้ารวม (ตัวกรองและคำค้นเดียวกัน) */
 function regOrder(){
@@ -4672,13 +4760,55 @@ function holdGo(){if(ROLE!=='admin'||!HD)return;const g=id=>document.getElementB
     E.holds.push({id:'H'+Date.now().toString(36),kind:'manual',meetingNo:meet,date:'',items:items.map(it=>({to:it.to,title:it.title,body:it.body,projNo:it.projNo})),at:Date.now(),by:me.name||me.email||'',sent:Date.now(),sentBy:me.name||me.email||'',files:HDF.map(f=>({id:f.id,name:f.name}))});
     logAct('แจ้งแผน/การเงิน โครงการ '+p.projNo);}
   const back=VIEW==='reg'?HD.no:undefined;HD=null;HDF=[];HDL='';save();closeModal();render(back);updNotifBell();toast(n?('แจ้งแล้ว '+n+' รายการ'):'ไม่มีรายการให้แจ้ง',n?'ok':'bad');}
+
+/* v42.9: แจ้งแผน/การเงิน เลือกได้หลายโครงการในครั้งเดียว */
+let HM=null;
+function hmItems(p){const H=holdPend(p);if(H.length)return {hold:true,items:H.reduce((a,h)=>a.concat(h.items||[]),[]),meet:(H[0]||{}).meetingNo||''};return {hold:false,items:hdSuggest(p),meet:''};}
+function hmOpen(meet){if(ROLE!=='admin')return;HDF=[];HDL='';
+  const P=(DB.projects||[]).filter(p=>!isClosed(p)||holdPend(p).length).sort((a,b)=>(holdPend(b).length?1:0)-(holdPend(a).length?1:0)||String(b.projNo||'').localeCompare(String(a.projNo||'')));
+  HM={P:P.map(p=>p.projNo),sel:new Set(P.filter(p=>holdPend(p).some(h=>!meet||String(h.meetingNo||'')===String(meet))).map(p=>p.projNo)),q:'',meet:meet||''};
+  openModal(`<div class="mh">แจ้งแผน/การเงิน — เลือกโครงการ</div>
+  <div class="hm-bar"><input id="hm_q" placeholder="ค้นหาโครงการ: เลขที่ · ชื่อ · หัวหน้าโครงการ" oninput="HM.q=this.value;hmList()">
+   <button type="button" class="btn ghost sm" onclick="hmPick('hold')">เลือกที่รอแจ้ง</button><button type="button" class="btn ghost sm" onclick="hmPick('none')">ล้าง</button></div>
+  <div id="hmList" class="hm-list"></div>
+  <div class="hm-cnt" id="hmCnt"></div>
+  <div class="grid2" style="margin-top:10px"><div class="fld"><label>มติคณะกรรมการ ครั้งที่</label><input id="hd_meet" value="${esc(meet||'')}" placeholder="เช่น 1/2570"></div>
+   <div class="fld"><label>หมายเหตุถึงแผน/การเงิน (ถ้ามี)</label><input id="hd_note"></div></div>
+  <div class="fld"><label>รายงานการประชุม <span class="hint">PDF/Word/JPG/PNG ไม่เกิน 10 MB · แนบไปกับอีเมลทุกโครงการที่เลือก</span></label><div id="hdFiles"></div></div>
+  <div class="fld"><label>หรือลิงก์รายงานการประชุม (Google Drive)</label><input id="hd_link" placeholder="https://drive.google.com/..."></div>
+  <label id="hmOkL" style="display:none;gap:10px;align-items:center;margin:10px 0 2px;font-weight:600;cursor:pointer"><input type="checkbox" id="hd_ok" style="width:18px;height:18px;min-height:0;flex:none;margin:0"> รายงานการประชุมเสร็จเรียบร้อยแล้ว</label>
+  <div class="mf"><button class="btn ghost" onclick="closeModal()">ยกเลิก</button><button class="btn primary" id="hmGo" onclick="hmGo()">แจ้ง</button></div>`);
+  hdFilesRender();hmList();}
+function hmPick(m){if(!HM)return;if(m==='none')HM.sel.clear();else HM.P.forEach(no=>{const p=DB.projects.find(x=>x.projNo===no);if(p&&holdPend(p).length)HM.sel.add(no);});hmList();}
+function hmTog(no,on){if(!HM)return;if(on)HM.sel.add(no);else HM.sel.delete(no);hmCount();}
+function hmCount(){const n=HM.sel.size;const anyHold=[...HM.sel].some(no=>{const p=DB.projects.find(x=>x.projNo===no);return p&&holdPend(p).length;});
+  const c=document.getElementById('hmCnt');if(c)c.textContent=n?('เลือกแล้ว '+n+' โครงการ'):'ยังไม่ได้เลือกโครงการ';
+  const l=document.getElementById('hmOkL');if(l)l.style.display=anyHold?'flex':'none';const b=document.getElementById('hmGo');if(b)b.textContent=n?('แจ้ง '+n+' โครงการ'):'แจ้ง';}
+function hmList(){const b=document.getElementById('hmList');if(!b||!HM)return;const q=(HM.q||'').trim().toLowerCase();
+  const rows=HM.P.map(no=>DB.projects.find(x=>x.projNo===no)).filter(Boolean).filter(p=>!q||[p.projNo,p.fullName,p.shortName,personName(p.head),p.head].some(v=>String(v||'').toLowerCase().indexOf(q)>=0));
+  b.innerHTML=rows.map(p=>{const x=hmItems(p);const to=[...new Set(x.items.map(i=>i.to))].map(r=>r==='policy'?'แผน':'การเงิน').join(' · ');const t=(x.items[0]||{}).title||'';
+    return `<label class="hm-row${x.hold?' hold':''}"><input type="checkbox" ${HM.sel.has(p.projNo)?'checked':''} onchange="hmTog('${esc(p.projNo)}',this.checked)">
+     <span class="hm-no">${esc(p.projNo)}</span><span class="hm-nm">${esc(p.shortName||p.fullName||'')}<small>${x.hold?'<b>รอแจ้ง</b> · '+esc(HOLD_KIND[(holdPend(p)[0]||{}).kind]||'')+(x.meet?' ครั้งที่ '+esc(x.meet):'')+' · ':''}${esc(t)}</small></span><span class="hm-to">ถึง ${to||'—'}</span></label>`;}).join('')||'<div class="empty" style="padding:14px">ไม่พบโครงการ</div>';
+  hmCount();}
+function hmGo(){if(ROLE!=='admin'||!HM)return;const g=id=>document.getElementById(id);
+  if(!HM.sel.size){toast('เลือกโครงการอย่างน้อย 1 โครงการ','bad');return;}
+  const P=[...HM.sel].map(no=>DB.projects.find(x=>x.projNo===no)).filter(Boolean);
+  if(P.some(p=>holdPend(p).length)&&!(g('hd_ok')&&g('hd_ok').checked)){toast('ติ๊กยืนยันว่ารายงานการประชุมเสร็จแล้ว','bad');return;}
+  if(/กำลังอัปโหลด/.test((g('hdMsg')||{}).textContent||'')){toast('รอให้อัปโหลดไฟล์เสร็จก่อน','bad');return;}
+  HDL=((g('hd_link')||{}).value||'').trim();if(HDL&&!/^https:\/\/[^\s"'<>]+$/.test(HDL)){toast('ลิงก์ต้องขึ้นต้นด้วย https://','bad');return;}
+  const note=((g('hd_note')||{}).value||'').trim(),meet=((g('hd_meet')||{}).value||'').trim();const me=CURRENT_USER||{};let n=0;
+  P.forEach(p=>{if(holdPend(p).length){n+=holdSendP(p,false,note);}
+    else{const items=hdSuggest(p);items.forEach(it=>{hdNotify(p,it,it.title,it.body+hdTail(meet,note));n++;});
+      const E=ex42(p);E.holds=Array.isArray(E.holds)?E.holds:[];E.holds.push({id:'H'+Date.now().toString(36)+p.projNo,kind:'manual',meetingNo:meet,date:'',items:items.map(it=>({to:it.to,title:it.title,body:it.body,projNo:p.projNo})),at:Date.now(),by:me.name||me.email||'',sent:Date.now(),sentBy:me.name||me.email||'',files:HDF.map(f=>({id:f.id,name:f.name}))});}
+    logAct('แจ้งแผน/การเงิน โครงการ '+p.projNo);});
+  const k=P.length;HM=null;HDF=[];HDL='';save();closeModal();render();updNotifBell();toast('แจ้งแผน/การเงินแล้ว '+k+' โครงการ ('+n+' ข้อความ)','ok');}
 function holdBtn(p){if(ROLE!=='admin')return '';if(holdPend(p).length)return `<button class="btn primary sm" onclick="holdDlg('${esc(p.projNo)}',0)">แจ้งแผนและการเงิน</button>`;
   return `<button class="btn ghost sm" onclick="holdDlg('${esc(p.projNo)}',1)">แจ้งแผน/การเงิน</button>`;}
 function holdPanel42(m){if(ROLE!=='admin'||!m)return '';
   const P=[],S=[];(DB.projects||[]).forEach(p=>holdsOf(p).forEach(h=>{if(String(h.meetingNo||'')!==String(m.no||''))return;(h.sent?S:P).push({p,h});}));
   if(!P.length&&!S.length)return '';
   const tr=(x,act)=>`<tr><td>${pnm42(x.p)}</td><td>${esc(HOLD_KIND[x.h.kind]||'')}</td><td>${esc(holdRoles(x.h))}</td><td class="nowrap">${act}</td></tr>`;
-  return `<div class="panel p42"><div class="panel-h"><h2>แจ้งแผนและการเงิน (หลังรายงานการประชุมเสร็จ)</h2>${P.length?`<button class="btn primary sm" onclick="holdDlg('',0,'${esc(m.no)}')">รายงานการประชุมเสร็จแล้ว — แจ้งทั้งหมด (${P.length})</button>`:''}</div>
+  return `<div class="panel p42"><div class="panel-h"><h2>แจ้งแผนและการเงิน (หลังรายงานการประชุมเสร็จ)</h2>${P.length?`<button class="btn primary sm" onclick="hmOpen('${esc(m.no)}')">รายงานการประชุมเสร็จแล้ว — แจ้งแผน/การเงิน (${P.length})</button>`:''}</div>
   ${tbl42(['โครงการ','มติ','แจ้งถึง',''],P.map(x=>tr(x,st42('wait','รอแจ้ง'))).concat(S.map(x=>tr(x,st42('ok','แจ้งแล้ว '+fmtDate(new Date(x.h.sent).toISOString().slice(0,10)))+(x.h.resent&&x.h.resent.length?` <span class="mt-h">(ซ้ำ ${x.h.resent.length})</span>`:'')+` <button class="btn ghost sm" onclick="holdDlg('${esc(x.p.projNo)}',1)">แจ้งอีกครั้ง / แนบรายงาน</button>`))))}</div>`;}
 function weekTag(){const d=new Date();const onejan=new Date(d.getFullYear(),0,1);return d.getFullYear()+'w'+Math.ceil((((d-onejan)/86400000)+onejan.getDay()+1)/7);}
 function checkStale(){ // v26: งานค้างเกิน 7 วัน → แจ้งผู้รับผิดชอบสัปดาห์ละครั้ง · เกินกำหนดสิ้นสุดและยังไม่ปิด → แจ้งหัวหน้าโครงการ+หัวหน้างาน
