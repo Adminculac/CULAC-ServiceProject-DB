@@ -881,6 +881,12 @@ input.money{text-align:right;font-family:'Sarabun';font-weight:500}
 .memo-btns{display:flex;gap:8px;flex-wrap:wrap}
 .req-list{padding:10px 18px 2px}.req-row{display:flex;align-items:center;gap:14px;border:1.5px solid #F3C6D8;background:#FFF5F9;border-radius:12px;padding:10px 14px;margin-bottom:8px}.req-main{flex:1;min-width:0;color:#1F3A5F;font-size:14px}.req-main b{color:#7B0D30}.req-sub{font-size:13px;margin-top:2px}.req-amt{font-size:18px;font-weight:800;color:#B5294A;white-space:nowrap}.req-act{display:flex;gap:6px}.req-st{display:inline-block;border-radius:99px;padding:1px 10px;font-size:12.5px;font-weight:700;margin-left:6px}.req-st.wait{background:#FFF1D6;color:#8A5200}.req-st.memo{background:#E3ECFA;color:#1F3A5F}.req-st.done{background:#E8F3EC;color:#1d6f42}.req-hint{font-size:13px;color:#1F3A5F;margin-top:4px}
 .pp>summary{cursor:pointer;list-style:none}.pp>summary::-webkit-details-marker{display:none}.pp-tg{margin-left:14px;display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--line-d);border-radius:10px;padding:4px 12px;font-size:13px;font-weight:700;color:var(--pink-d);background:#fff;white-space:nowrap}.pp-tg::before{content:'กาง'}.pp[open] .pp-tg::before{content:'เก็บ'}.pp-tg::after{content:'';width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px)}.pp[open] .pp-tg::after{transform:rotate(-135deg) translateY(-2px)}@media print{.pp:not([open])>*:not(summary){display:block}}
+.rq-step{display:flex;align-items:baseline;gap:10px;font-size:16px;font-weight:800;color:#1F3A5F;margin:4px 0 10px}.rq-step b{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;border:2px solid var(--pink);color:var(--pink-d);font-size:14px;flex:none}.rq-step span{font-size:13px;font-weight:400}
+.rq-pick{display:grid;grid-template-columns:minmax(200px,1fr) minmax(260px,2fr);gap:10px;margin-bottom:8px}.rq-pick select{font-size:15px;font-weight:700}.rq-note{font-size:13px;margin:0 0 10px;color:#1F3A5F}
+.rq-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px 18px;background:#F7FAFF;border:1px solid #D5E0F2;border-radius:12px;padding:10px 14px;margin:6px 0 16px}.rq-sum span{display:block;font-size:12.5px;color:#1F3A5F}.rq-sum b{font-size:14.5px}
+.rq-wait{background:#FFF6E5;border:1px solid #F1D29A;color:#7A4B00;border-radius:10px;padding:9px 12px;font-weight:700;font-size:14px;margin-bottom:12px}
+.rq-ks{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:6px 0 14px}.rq-k{display:flex;flex-direction:column;gap:3px;text-align:left;border:1.5px solid var(--line-d);border-radius:12px;background:#fff;padding:12px 14px;cursor:pointer;font:inherit;color:#1F3A5F}.rq-k b{font-size:15px;color:var(--pink-d)}.rq-k span{font-size:12.5px}.rq-k:hover:not([disabled]){border-color:var(--pink);box-shadow:0 4px 12px rgba(194,69,122,.14)}.rq-k[disabled]{opacity:.45;cursor:not-allowed}
+@media(max-width:700px){.rq-pick{grid-template-columns:1fr}}
 .min-panel .req-row{background:#F7FAFF;border-color:#D5E0F2}.min-files{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}.min-old{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:4px 0;font-size:13.5px}.min-old span{font-weight:700;color:#1F3A5F;margin-right:4px}.memo-empty{color:#1F3A5F;font-size:14px;padding:4px 2px}
 .memo-tbl td,.memo-tbl th{vertical-align:middle}
 .mem-tag{font-size:12px;font-weight:700;color:#1F3A5F;white-space:nowrap}
@@ -937,7 +943,7 @@ input.money{text-align:right;font-family:'Sarabun';font-weight:500}
 <div class="nav-group">จัดการระบบ</div>
 <button data-v="settings"><svg class="ni" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>ตั้งค่า / สำรองข้อมูล</button>
 </nav>
-<div class="foot"><div id="clockBox" class="clock"></div><div id="roleBadge" style="margin-bottom:8px"></div><div id="syncBadge" style="margin-bottom:8px;font-size:12.5px"></div><span class="ver">v42.52</span></div>
+<div class="foot"><div id="clockBox" class="clock"></div><div id="roleBadge" style="margin-bottom:8px"></div><div id="syncBadge" style="margin-bottom:8px;font-size:12.5px"></div><span class="ver">v42.55</span></div>
 </aside>
 <button class="menu-toggle" onclick="toggleMenu()" aria-label="เปิดเมนู" aria-controls="side"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
 <button class="help-btn" onclick="openHelp()" title="วิธีใช้หน้านี้ (กด ?)" aria-label="วิธีใช้หน้านี้">?</button>
@@ -1581,7 +1587,7 @@ function flowSt(p){const no=p.projNo,c=calc(p),old=oldProj(p),L=(DB.loans||[]).f
   let mins=cu;try{mins=mins||holdsOf(p).some(h=>h.kind==='approve'&&(h.minutesReady||h.sent));}catch(e){}
   const cs=closeState42(p).k,nCR=(p.changeReqs||[]).length,_ci=p.closeInfo||{},_aa=_ci.askAt?new Date(typeof _ci.askAt==='number'?_ci.askAt:String(_ci.askAt)):null,askD=_aa&&!isNaN(_aa)?_aa.toISOString().slice(0,10):'',
     comp=ask&&tx(no).some(x=>x.cat==='comp'&&(+x.out||0)>0&&(!askD||String(x.date||'')>=askD)),xf=cl&&xferOf(no).amt>0;   // v42.42: ขั้นปิดโครงการเรียงตามลำดับ — ค่าตอบแทนนับเฉพาะหลังยื่นขอปิด · โอนคงเหลือนับเมื่อปิดแล้ว
-  const D={s01:ap,s02:ap,s03:ap,s04:ap,s05:!!p.coordinator,s06:ven,s07:mins,s08:ven&&mins,s09:cu,s10:cu,
+  const D={s01:ap,s02:ap,s03:ap,s04:ap,s05:!!p.coordinator,s06:ven&&stepDone(p,'bank'),s07:mins,s08:ven&&mins,s09:cu,s10:cu,
     s11:c.received>0,s12:c.borrowed>0,s13:L.some(r=>lcK(r)==='exp'),s14:L.some(r=>lcK(r)==='claim'),s15:c.borrowed>0&&c.loanOut<=0.005,s16:(c.utilPaid+c.subPaid)>0,
     s17:nCR>0,s18:nCR>0,s19:nCR>0&&!p.pendingCuerp,s20:['near','over','ask','done','term'].includes(cs),s21:ask,s22:cl,s23:comp,s24:xf};
   const r={};let cur=null;
@@ -1597,11 +1603,12 @@ function flowSt(p){const no=p.projNo,c=calc(p),old=oldProj(p),L=(DB.loans||[]).f
   return r;}
 const PP_SHORT={s03:'นำเข้าคณะกรรมการ บันทึกมติ',s16:'บันทึกขอเบิก 15%',s18:'บันทึกมติคำขอ',s23:'บันทึกขอเบิกค่าตอบแทน'},PP_PH={1:'เสนอและอนุมัติ',2:'เปิดโครงการ',3:'ดำเนินโครงการ',4:'ปิดโครงการ'};
 function projPathHtml(p){const S=flowSteps(),st=flowSt(p);const cur=S.find(x=>st[x.k].s==='now');   // v42.44: แบบเรียบ — สีวงกลมบอกสถานะ ไม่มีคำสถานะ · ชื่อคนทำเฉพาะขั้นปัจจุบัน
-  const col=n=>`<div class="pp-col"><div class="pp-ph"><span>ระยะที่ ${n}</span>${PP_PH[n]}</div>${S.filter(x=>x.ph===n).map(x=>{const t=st[x.k];return `<div class="pp-it pp-${t.s}" title="${esc(t.l)}"><span class="pp-no">${+x.no}</span><div><div class="pp-t">${esc(PP_SHORT[x.k]||x.t)}</div>${t.s==='now'?`<div class="pp-r">${esc(x.r)}</div>`:''}</div></div>`;}).join('')}</div>`;
+  const col=n=>`<div class="pp-col"><div class="pp-ph"><span>ระยะที่ ${n}</span>${PP_PH[n]}</div>${S.filter(x=>x.ph===n).map(x=>{const t=st[x.k];return `<div class="pp-it pp-${t.s}" title="${esc(t.l)}"><span class="pp-no">${+x.no}</span><div><div class="pp-t">${esc(x.k==='s06'&&!bankMain()?finTask():(PP_SHORT[x.k]||x.t))}</div>${t.s==='now'?`<div class="pp-r">${esc(x.r)}</div>`:''}</div></div>`;}).join('')}</div>`;
   const lg='<div class="pp-lg"><span><i class="g"></i>เสร็จแล้ว</span><span><i class="p"></i>ขั้นปัจจุบัน</span><span><i></i>ยังไม่ถึง</span><span><i class="d"></i>ถ้ามี</span></div>';
-  return `<details class="panel pp" ${ppOpen()?'open':''} ontoggle="ppTog(this)"><summary class="panel-h"><h2>เส้นทางของงาน</h2><span class="pp-cur">${cur?'ขั้นปัจจุบัน <b>'+(+cur.no)+' '+esc(PP_SHORT[cur.k]||cur.t)+'</b>':isClosed(p)?'ปิดโครงการแล้ว':'ไม่มีขั้นค้าง'}</span><span class="pp-tg no-print"></span></summary>${lg}<div class="pp-grid">${[1,2,3,4].map(col).join('')}</div><div class="pp-foot no-print"><button class="btn ghost sm" onclick="go('flow')">ดูผังงานระบบ</button></div></details>`;}
-function ppOpen(){try{return localStorage.getItem('culac_pp_open')!=='0';}catch(e){return true;}}
-function ppTog(el){try{localStorage.setItem('culac_pp_open',el.open?'1':'0');}catch(e){}}
+  return `<details class="panel pp" ${ppOpen(p.projNo)?'open':''} ontoggle="ppTog(this,'${esc(p.projNo)}')"><summary class="panel-h"><h2>เส้นทางของงาน</h2><span class="pp-cur">${cur?'ขั้นปัจจุบัน <b>'+(+cur.no)+' '+esc(cur.k==='s06'&&!bankMain()?finTask():(PP_SHORT[cur.k]||cur.t))+'</b>':isClosed(p)?'ปิดโครงการแล้ว':'ไม่มีขั้นค้าง'}</span><span class="pp-tg no-print"></span></summary>${lg}<div class="pp-grid">${[1,2,3,4].map(col).join('')}</div><div class="pp-foot no-print"><button class="btn ghost sm" onclick="go('flow')">ดูผังงานระบบ</button></div></details>`;}
+const PP_OPEN={};   // v42.54: เข้าหน้าโครงการ เส้นทางของงานเก็บไว้ก่อน กางแล้วจำไว้จนออกจากระบบ
+function ppOpen(no){return PP_OPEN[no]===true;}
+function ppTog(el,no){PP_OPEN[no]=!!el.open;}
 function feeBase42(p){const pr=propOfProj(p);if(pr&&pr.budget){const c=budCatSums(pr.budget);const rv=c.rev||(+p.estRevenue||0);const pc=v=>rv>0?' '+(Math.round(v/rv*1000)/10)+'%':'';
     return {util:c.cats.util||0,sub:c.cats.sub10||0,utilLbl:'ค่าสาธารณูปโภค ศสท.'+pc(c.cats.util||0),subLbl:'เงินอุดหนุน ศสท.'+pc(c.cats.sub10||0)};}
   return {util:(+p.estRevenue||0)*0.05,sub:(+p.estRevenue||0)*0.10,utilLbl:'ค่าสาธารณูปโภค ศสท. 5%',subLbl:'เงินอุดหนุน ศสท. 10%'};}
@@ -1782,6 +1789,7 @@ function projAction(p,what){
   return ()=>go('reg',no);
 }
 function runTask(i){const t=TASKS[i];if(!t)return;
+  if(t.view==='settings'){go('settings');return;}
   if(t.req){go('reg',t.arg);memoNew(t.arg,'loan',t.req);return;}
   if(t.view==='proposal'){go('proposal',t.arg);if(ROLE==='admin'&&/บันทึกมติ/.test(t.what))approveProp(t.arg);return;}
   const p=(DB.projects||[]).find(x=>x.projNo===t.arg);if(!p){go(t.view,t.arg);return;}
@@ -2357,21 +2365,22 @@ ${nextBanner(p)}
 <div class="rx-tabs no-print">${tab('ov','ภาพรวม')}${tab('fin','การเงิน',c.n)}${tab('info','ข้อมูลโครงการ')}${tab('hist','ประวัติ',_nh||null)}</div>
 <div class="rx-pane${REGTAB==='ov'?' on':''}" data-t="ov">
   ${projPathHtml(p)}
+${minPanel(p)}
   ${stepBox(p)}
-  ${minPanel(p)}
+  
 ${memoPanel(p)}
   ${(p.pendingCuerp&&(ROLE==='policy'||ROLE==='admin'))?`<div class="panel no-print" style="border-left:4px solid #b26a1a;background:#fdf6e9"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><div><div style="font-family:'Sarabun';font-weight:600;color:#8a5a10;font-size:14px">⏳ รอดำเนินการในระบบ CUERP</div><div style="font-size:12.5px;color:#7a5a12;margin-top:3px">อนุมัติแล้ว: ${[p.pendingCuerp.period?'ขยายเวลาโครงการ':'',p.pendingCuerp.budget?'ปรับงบประมาณ':'',p.pendingCuerp.disburse?'ขยายเวลาเบิกจ่าย':''].filter(Boolean).join(' + ')} — ใช้ข้อมูลด้านล่างดำเนินการในระบบ CUERP แล้วกดยืนยัน</div></div><button class="btn primary sm" onclick="confirmCuerp('${esc(p.projNo)}')">✓ ยืนยันทำใน CUERP แล้ว</button></div>
 <div class="cq-wrap">${cuerpWorkHtml(p)}</div></div>`:''}
   ${(p.pendingCuerp&&ROLE!=='policy'&&ROLE!=='admin')?`<div class="panel no-print" style="border-left:4px solid #b26a1a;background:#fdf6e9"><div style="font-size:13px;color:#7a5a12">⏳ อนุมัติการเปลี่ยนแปลงแล้ว — รอเจ้าหน้าที่แผนดำเนินการในระบบ CUERP</div></div>`:''}
   ${changeReqPanel(p)}
 <div class="panel">
-<div class="panel-h"><h2>ระยะเวลาโครงการ (อนุมัติ + การต่ออายุ)</h2>${(isHeadOf(p)||ROLE==='admin')&&p.status!=='ปิดแล้ว'?`<button class="btn ghost sm no-print" onclick="openChangeReq('${esc(p.projNo)}','ขยายเวลาโครงการ')">+ ขอขยายเวลาโครงการ</button>`:''}</div>
+<div class="panel-h"><h2>ระยะเวลาโครงการ (อนุมัติ + การต่ออายุ)</h2>${(isHeadOf(p)||ROLE==='admin')&&p.status!=='ปิดแล้ว'?`<button class="btn ghost sm no-print" onclick="go('rqmenu','${esc(p.projNo)}')">+ คำขอเปลี่ยนแปลง</button>`:''}</div>
 <div class="tl-box">${periodTimeline(p)}</div>
 </div>
 </div>
 <div class="rx-pane${REGTAB==='fin'?' on':''}" data-t="fin">
 <div class="panel">
-<div class="panel-h"><h2>สรุปการเงิน<span style="font-size:12px;color:var(--muted)">(สด)</span></h2>${(isHeadOf(p)||ROLE==='admin')&&p.status!=='ปิดแล้ว'?`<button class="btn ghost sm no-print" onclick="openChangeReq('${esc(p.projNo)}','ปรับงบประมาณ')">+ ขอปรับงบประมาณ</button>`:''}</div>
+<div class="panel-h"><h2>สรุปการเงิน<span style="font-size:12px;color:var(--muted)">(สด)</span></h2></div>
 ${legacyProj(p)&&(ROLE==='admin'||ROLE==='finance'||isHeadOf(p))?(()=>{const _lp=propOfProj(p);return `<div class="lg-regf no-print">${_lp?`<span class="lg-ok">✓ แบบฟอร์มงบ</span> <span class="lg-sub">${esc(_lp.legacySrc||'')}</span>`:`<span class="lg-no">ยังไม่มีแบบฟอร์มงบ</span> <span class="lg-sub">ใช้เป็นตัวเลข "เดิม" เวลาขอปรับงบ</span>`}${(ROLE==='admin'||_lp)?`<button class="btn ghost sm" onclick="lgBudget('${esc(p.projNo)}')">${_lp?(ROLE==='admin'?'ดู / แก้งบ':'ดูงบ'):'+ กรอกงบ'}</button>`:''}</div>`;})():''}
 <div class="fin-row"><span>ประมาณการรายรับ</span><span class="v">${fmt(p.estRevenue)}</span></div>
 <div class="fin-row"><span>รวมรับโอนแล้ว<span style="color:var(--muted);font-size:12px">(${(c.pct*100).toFixed(0)}%)</span></span><span class="v in">${fmt(c.received)}</span></div>
@@ -2697,10 +2706,10 @@ function openChangeReq(no,preset){
   if(String(p.status||'').indexOf('รอปิด')===0){toast('โครงการอยู่ระหว่างขอปิด ยื่นคำขอเปลี่ยนแปลงไม่ได้','bad');return;}
   const pr=(DB.proposals||[]).find(x=>x.id===p.fromProposal)||{budget:p.budget};
   revInit(pr||{});CRF={memo:null,extra:[]};
-  const pre=preset==='ปรับงบประมาณ'?'budget':preset?(RQK[preset]?preset:'period'):'';
+  const pre=preset==='ปรับงบประมาณ'?'budget':preset?(RQK[preset]?preset:'period'):'';const byAdm=ROLE==='admin'&&!isHeadOf(p);
   const ck=k=>`<label class="kp-c"><input type="checkbox" class="cr-k" value="${k}" ${k===pre?'checked':''} onchange="crPick(this)"><b>${esc(RQK[k].n)}</b><span>${esc(RQK[k].d)}</span></label>`;
   const oldCmt=(pr&&pr.committee)||p.committee||'';
-  openModal(`<div class="mh">ยื่นคำขอเปลี่ยนแปลงโครงการ — ${esc(p.projNo)}</div>
+  openModal(`<div class="mh">ยื่นคำขอเปลี่ยนแปลงโครงการ — ${esc(p.projNo)}${byAdm?'<div class="memo-sub">ยื่นแทนหัวหน้าโครงการ '+esc(personName(p.head))+'</div>':''}</div>
     <div class="kind-grp">ก. เปลี่ยนแปลงรายละเอียดโครงการ <span>เลือกได้หลายเรื่อง · ยื่นรวมในคำขอเดียวได้</span></div>
     <div class="kind-pick">${RQ_A.map(ck).join('')}</div>
     <div class="kind-grp">ข. ยุติหรือยกเลิกโครงการ <span>ยื่นทีละเรื่อง</span></div>
@@ -3729,7 +3738,7 @@ const HELP={
   steps:['กรอกเลขโครงการ ชื่อย่อ ชื่อเต็ม ผู้ให้ทุน ประมาณการรายรับ และช่วงเวลาที่อนุมัติ','ระบบไม่ให้บันทึกเลขโครงการซ้ำ และต้องมีประมาณการรายรับมากกว่า 0','ข้อมูล Vendor / บัญชี / CUERP / ใบแจ้งหนี้ ไม่ได้กรอกที่นี่ — ไปทำที่ <b>ทะเบียนโครงการ → สถานะการดำเนินการ</b> ตามคิวของแต่ละฝ่าย'],
   faq:[['ใครแก้ไขโครงการได้','การเงิน นโยบายและแผน หัวหน้าโครงการ และหัวหน้างาน · ผู้ประสานงานบันทึกรับ-จ่ายได้']]},
  reg:{t:'ทะเบียนโครงการ — ศูนย์กลางของแต่ละโครงการ',p:'พิมพ์เลขโครงการเพื่อดูทุกอย่างของโครงการนั้นในหน้าเดียว: สถานะ 4 ขั้นการเงิน ระยะเวลา สรุปการเงินสด รายการรับ-จ่าย ประวัติการเปลี่ยนแปลง และปุ่มพิมพ์รายงาน',
-  steps:['<span class="who">การเงิน</span> ขั้น ① เลข Vendor — กรอกแล้วกดบันทึก · ขั้น ② บัญชีธนาคาร ระบบใส่บัญชีกลางให้เอง ไม่ต้องกรอก','<span class="who">นโยบายและแผน</span> ขั้น ③ ขึ้นงบ CUERP — เปิดให้ทำเมื่อมีเลข Vendor แล้ว','<span class="who">หัวหน้างาน</span> ขั้น ④ ใบแจ้งหนี้ (ไม่บังคับ) — ทำได้เมื่อมีชุดงบ CUERP แล้ว','<span class="who">หัวหน้าโครงการ</span> ปุ่ม "กำหนดผู้เกี่ยวข้อง" (ผู้ประสานงาน ถ้ามี) · "+ ขอขยายเวลาโครงการ" ที่กล่องระยะเวลา · "+ ขอปรับงบประมาณ" ที่กล่องสรุปการเงิน · "ขอปิดโครงการ" ด้านล่าง','ปุ่ม <b>เส้นทางของงาน</b> แสดงลำดับเหตุการณ์ทั้งหมดพร้อมผู้ทำและเวลา · ปุ่ม <b>พิมพ์</b> ออกรายงานโครงการ/การเงินเป็น A4'],
+  steps:['<span class="who">การเงิน</span> ขั้น ① เลข Vendor — กรอกแล้วกดบันทึก · ขั้น ② บัญชีธนาคาร ระบบใส่บัญชีกลางให้เอง ไม่ต้องกรอก','<span class="who">นโยบายและแผน</span> ขั้น ③ ขึ้นงบ CUERP — เปิดให้ทำเมื่อมีเลข Vendor แล้ว','<span class="who">หัวหน้างาน</span> ขั้น ④ ใบแจ้งหนี้ (ไม่บังคับ) — ทำได้เมื่อมีชุดงบ CUERP แล้ว','<span class="who">หัวหน้าโครงการ</span> ปุ่ม "กำหนดผู้เกี่ยวข้อง" (ผู้ประสานงาน ถ้ามี) · ขอปรับงบประมาณ ขยายเวลา หรือเปลี่ยนแปลงอื่น ที่เมนู <b>คำขอเปลี่ยนแปลง</b> เลือกเลขที่โครงการ แล้วกดเรื่องที่จะขอ · "ขอปิดโครงการ" ด้านล่าง','ปุ่ม <b>เส้นทางของงาน</b> แสดงลำดับเหตุการณ์ทั้งหมดพร้อมผู้ทำและเวลา · ปุ่ม <b>พิมพ์</b> ออกรายงานโครงการ/การเงินเป็น A4'],
   faq:[['ทำไมช่อง CUERP กดไม่ได้','ต้องมีเลข Vendor ก่อน (ขั้น ①) — ดูกล่องสถานะว่าขั้นไหนยังว่าง'],['ค่าใหม่หลังขยายเวลาไม่เปลี่ยน','ระบบรอให้นโยบายและแผนกด "ดำเนินการใน CUERP แล้ว" ก่อน ค่าใหม่จึงมีผล เพื่อให้สองระบบตรงกัน']]},
  fin:{t:'บันทึกการเงิน (รับ-จ่าย)',p:'ผู้ประสานงานเป็นผู้บันทึกหลัก การเงินและหัวหน้าโครงการบันทึกแทนได้ ทุกรายการลงสมุดรับ-จ่ายของโครงการและสรุปยอดทันที',
   steps:['เลือกโครงการ (พิมพ์เลขหรือชื่อ) → เลือกประเภท: รับโอนจาก Sponsor / รายจ่ายดำเนินงาน (เลือกหมวดงบ) / ยืม-คืนเงินรองจ่าย / ชำระค่าสาธารณูปโภค / เงินอุดหนุน','กรอกวันที่ จำนวนเงิน รายละเอียด และเลขที่เอกสารอ้างอิง (ใบเสร็จ/ใบสำคัญ) แล้วกด <b>บันทึกรายการ</b>','ระบบจะถามยืนยันถ้าวันที่อยู่นอกช่วงโครงการ เป็นวันในอนาคต หรือรายจ่ายสะสมเกินประมาณการ','บันทึกทันทีที่เกิดรายการ ไม่รอสิ้นเดือน เพื่อให้ หน้าแรก และรายงานเป็นปัจจุบัน'],
@@ -3885,6 +3894,7 @@ function myTasks(){
     if(pr.headUser===me&&pr.status==='ส่งกลับแก้ไข')out.push({no:pr.projNo||'ส่งกลับ',name:pr.projName||'',what:'แก้ไขแบบเสนอตามข้อสังเกต แล้วกด "ยื่นใหม่"',sub:pr.returnNote?('ข้อสังเกต: '+String(pr.returnNote).slice(0,80)):'',age:daysSince(tlDate((pr.decisions&&pr.decisions.length)?new Date(pr.decisions[pr.decisions.length-1].at).toISOString():pr.submitDate)),view:'proposal',arg:pr.id});
     if(pr.headUser===me&&pr.status==='ร่าง')out.push({no:pr.projNo||'ร่าง',name:pr.projName||'(ยังไม่ตั้งชื่อ)',what:'ร่างข้อเสนอที่ยังไม่ได้ยื่นขออนุมัติ',sub:'กรอกให้ครบแล้วกด "ยื่นขออนุมัติ"',age:daysSince(tlDate(pr.createdAt)),view:'proposal',arg:pr.id});
   });
+  if(ROLE==='admin'&&!bankMain()&&(DB.projects||[]).some(p=>!isClosed(p)&&!oldProj(p)&&!String(p.bankAccount||'').trim()))out.push({no:'ตั้งค่า',name:'บัญชีธนาคารกลาง',what:'ตั้งบัญชีธนาคารกลางของโครงการบริการวิชาการ ที่หน้า ตั้งค่า',sub:'ยังไม่ได้ตั้ง โครงการใหม่จึงค้างขั้นเปิดบัญชีธนาคาร',age:null,view:'settings',arg:'',bad:true});   // v42.54
   // (2) โครงการในทะเบียน
   scopeProjects(DB.projects||[]).forEach(p=>{
     if(String(p.status||'').indexOf('ปิดแล้ว')===0)return;
@@ -6110,18 +6120,39 @@ function vClose42(){
 /* ---------- คำขอเปลี่ยนแปลง ---------- */
 function rqAll42(){const A=[];scopeProjects(DB.projects||[]).forEach(p=>{(p.changeReqs||[]).forEach((r,i)=>A.push({p,r,i}));});return A.sort((a,b)=>(b.r.at||0)-(a.r.at||0));}
 function rqPill42(s){return s==='รออนุมัติ'?st42('wait','รอนำเข้าที่ประชุม'):s==='รอดำเนินการใน CUERP'?st42('run','อนุมัติแล้ว · รอปรับใน CUERP'):s==='ไม่อนุมัติ'?st42('bad','ไม่อนุมัติ'):st42('ok',s||'เสร็จสมบูรณ์');}
+/* v42.55: ยื่นคำขอที่จุดเดียว — เลือกเลขที่โครงการ แล้วกดเรื่องที่จะขอ */
+let RQSEL='',RQQ='';
+function rqPickBox42(sel,arg){
+  if(!sel.length)return `<div class="empty" style="padding:12px">${isCoordAny42()?'เจ้าหน้าที่ประสานงานยื่นคำขอไม่ได้ ให้หัวหน้าโครงการเป็นผู้ยื่น · ติดตามคำขอได้จากรายการด้านล่าง':'ยื่นคำขอได้เฉพาะหัวหน้าโครงการ ในโครงการที่ยังไม่ปิด'}</div>`;
+  if(arg&&sel.some(p=>p.projNo===arg))RQSEL=arg;
+  if(!sel.some(p=>p.projNo===RQSEL))RQSEL=sel.length===1?sel[0].projNo:'';
+  const q=RQQ.trim().toLowerCase(),L=q?sel.filter(p=>[p.projNo,p.shortName,p.fullName,personName(p.head)].join(' ').toLowerCase().includes(q)):sel;
+  const opt=L.map(p=>`<option value="${esc(p.projNo)}"${p.projNo===RQSEL?' selected':''}>${esc(p.projNo)} · ${esc(p.shortName||p.fullName||'')}${ROLE==='admin'?' · '+esc(personName(p.head)):''}${rqOpenOf(p)?' (มีคำขอรอมติ)':''}</option>`).join('');
+  const p=sel.find(x=>x.projNo===RQSEL);
+  let body='';
+  if(p){const o=rqOpenOf(p),c=calc(p);
+    const card=k=>`<button type="button" class="rq-k" ${o?'disabled':''} onclick="openChangeReq('${esc(p.projNo)}','${k}')"><b>${esc(RQK[k].n)}</b><span>${esc(RQK[k].d)}</span></button>`;
+    body=`<div class="rq-sum"><div><span>หัวหน้าโครงการ</span><b>${esc(personName(p.head)||'-')}</b></div><div><span>ระยะเวลา</span><b>${esc(p.period||((p.startDate?fmtDate(p.startDate):'-')+' – '+(p.endDate?fmtDate(p.endDate):'-')))}</b></div><div><span>ประมาณการรายรับ</span><b>${fmt2((()=>{const pr=propOfProj(p);return pr&&pr.budget?(budCatSums(pr.budget).rev||+p.estRevenue||0):(+p.estRevenue||0);})())}</b></div><div><span>เงินคงเหลือ</span><b>${fmt2(c.cash)}</b></div></div>
+${o?`<div class="rq-wait">มีคำขอ "${esc(o.type)}" รอมติอยู่ ยื่นคำขอใหม่ได้หลังบันทึกมติคำขอนั้นแล้ว</div>`:''}
+<div class="rq-step"><b>2</b> เลือกเรื่องที่จะขอ <span>เรื่องในกลุ่ม ก. ติ๊กเพิ่มรวมในคำขอเดียวได้ในหน้าถัดไป</span></div>
+<div class="kind-grp">ก. เปลี่ยนแปลงรายละเอียดโครงการ</div><div class="rq-ks">${RQ_A.map(card).join('')}</div>
+<div class="kind-grp">ข. ยุติหรือยกเลิกโครงการ</div><div class="rq-ks">${RQ_B.map(card).join('')}</div>`;}
+  return `<div class="rq-step"><b>1</b> เลือกเลขที่โครงการ</div>
+<div class="rq-pick"><input id="rq42q" placeholder="พิมพ์ค้นหา เลขที่ ชื่อ หรือหัวหน้าโครงการ" value="${esc(RQQ)}" oninput="RQQ=this.value;rqRe42()">
+<select id="rq42p" onchange="RQSEL=this.value;render()"><option value="">— เลือกโครงการ (${L.length}) —</option>${opt}</select></div>
+${ROLE==='admin'?'<p class="rq-note">หัวหน้างานยื่นแทนหัวหน้าโครงการได้ ระบบบันทึกชื่อผู้ยื่นไว้ในคำขอ</p>':''}${body}`;}
+function rqRe42(){const box=document.getElementById('rq42box');if(!box)return;const a=document.activeElement&&document.activeElement.id;render();const q=document.getElementById('rq42q');if(q&&a==='rq42q'){q.focus();q.setSelectionRange(q.value.length,q.value.length);}}
+function isCoordAny42(){return (DB.projects||[]).some(p=>isCoordOf(p)&&!isClosed(p));}
 function vRqMenu42(arg){
   const mine=(DB.projects||[]).filter(p=>isOpen42(p)&&(isHeadOf(p)||ROLE==='admin'));
-  const own=mine.filter(p=>isHeadOf(p)&&!(p.ext&&p.ext.terminated)&&String(p.status||'').indexOf('รอปิด')!==0);const sel=own;
+  const own=mine.filter(p=>(isHeadOf(p)||ROLE==='admin')&&!(p.ext&&p.ext.terminated)&&String(p.status||'').indexOf('รอปิด')!==0);const sel=own.sort((a,b)=>String(a.projNo).localeCompare(String(b.projNo),'th',{numeric:true}));   // v42.55: หัวหน้างานยื่นแทนได้
   const A=rqAll42().filter(x=>ROLE==='admin'||isHeadOf(x.p)||isCoordOf(x.p));
   const T={wait:A.filter(x=>x.r.status==='รออนุมัติ'),cuerp:A.filter(x=>x.r.status==='รอดำเนินการใน CUERP'),done:A.filter(x=>x.r.status!=='รออนุมัติ'&&x.r.status!=='รอดำเนินการใน CUERP')};
   const L=T[T42.rq]||[];
   const rows=L.map(x=>`<tr><td>${pnm42(x.p)}</td><td><b>${esc(x.r.type)}</b><div style="font-size:12.5px;white-space:pre-line">${esc(x.r.detail||'')}</div>${crFileLinks(x.r)}</td><td class="nowrap">${x.r.at?fmtDate(new Date(x.r.at).toISOString().slice(0,10)):'-'}</td><td>${rqPill42(x.r.status)}${x.r.decision?`<div class="mt-h">มติครั้งที่ ${esc(x.r.decision.meetingNo||'-')}</div>`:''}</td><td class="nowrap">${ROLE==='admin'&&x.r.status==='รออนุมัติ'?`<button class="btn primary sm" onclick="openRenew('${esc(x.p.projNo)}',${x.i})">บันทึกมติ</button>`:''}<button class="btn ghost sm" onclick="doPrint(crReport('${esc(x.p.projNo)}',${x.i}))">พิมพ์คำขอ</button><button class="btn ghost sm" onclick="go('reg','${esc(x.p.projNo)}')">ดูโครงการ</button></td></tr>`);
-  const neu=sel.length?`<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:flex-end"><div class="fld" style="margin:0;min-width:320px;flex:1"><label>โครงการ</label><select id="rq42p">${sel.map(p=>`<option value="${esc(p.projNo)}">${esc(p.projNo)} · ${esc(p.shortName||p.fullName||'')}${rqOpenOf(p)?' (มีคำขอรอมติ)':''}</option>`).join('')}</select></div><button class="btn primary" onclick="openChangeReq(document.getElementById('rq42p').value)">+ ยื่นคำขอเปลี่ยนแปลง</button></div>
-   <p class="mt-h" style="margin:8px 0 0">ปรับงบประมาณ · เปลี่ยนแปลงระยะเวลา · เปลี่ยนชื่อ · เปลี่ยนรายละเอียด · เปลี่ยนคณะกรรมการ (ยื่นรวมกันได้) · ยุติโครงการ · ยกเลิกโครงการ — ยื่นทางระบบได้เลย ไม่ต้องลงนามในบันทึกข้อความ</p>`
-   :`<div class="empty" style="padding:12px">${ROLE==='admin'?'หัวหน้าโครงการเป็นผู้ยื่นคำขอ · หัวหน้างานบันทึกมติจากรายการด้านล่าง หรือจากวาระการประชุม':'ยื่นคำขอได้เฉพาะหัวหน้าโครงการ ในโครงการที่ยังไม่ปิด'}</div>`;
+  const neu=rqPickBox42(sel,arg);
   return head42('คำขอเปลี่ยนแปลง','ช่วงที่ 2 ระหว่างดำเนินโครงการ · ยื่นต่อคณะกรรมการบริหาร และติดตามผล · ขอปิดโครงการอยู่ที่เมนู "ปิดโครงการ"')+
-  `<div class="panel p42"><div class="panel-h"><h2>ยื่นคำขอใหม่</h2></div>${neu}</div>
+  `<div class="panel p42" id="rq42box"><div class="panel-h"><h2>ยื่นคำขอใหม่</h2></div>${neu}</div>
    <div class="panel p42"><div class="tabs42">${[['wait','รอพิจารณา'],['cuerp','รอปรับใน CUERP'],['done','เสร็จสิ้น']].map(t=>`<button class="${T42.rq===t[0]?'on':''}" onclick="T42.rq='${t[0]}';render()">${t[1]} (${T[t[0]].length})</button>`).join('')}</div>
    ${tbl42(['โครงการ','เรื่อง','ยื่นเมื่อ','สถานะ',''],rows)}</div>`;}
 
