@@ -879,7 +879,9 @@ input.money{text-align:right;font-family:'Sarabun';font-weight:500}
 /* v42.47 บันทึกข้อความ */
 .memo-empty{padding:14px 18px!important}
 .memo-btns{display:flex;gap:8px;flex-wrap:wrap}
-.req-list{padding:10px 18px 2px}.req-row{display:flex;align-items:center;gap:14px;border:1.5px solid #F3C6D8;background:#FFF5F9;border-radius:12px;padding:10px 14px;margin-bottom:8px}.req-main{flex:1;min-width:0;color:#1F3A5F;font-size:14px}.req-main b{color:#7B0D30}.req-sub{font-size:13px;margin-top:2px}.req-amt{font-size:18px;font-weight:800;color:#B5294A;white-space:nowrap}.req-act{display:flex;gap:6px}.req-st{display:inline-block;border-radius:99px;padding:1px 10px;font-size:12.5px;font-weight:700;margin-left:6px}.req-st.wait{background:#FFF1D6;color:#8A5200}.req-st.memo{background:#E3ECFA;color:#1F3A5F}.req-st.done{background:#E8F3EC;color:#1d6f42}.req-hint{font-size:13px;color:#1F3A5F;margin-top:4px}.memo-empty{color:#1F3A5F;font-size:14px;padding:4px 2px}
+.req-list{padding:10px 18px 2px}.req-row{display:flex;align-items:center;gap:14px;border:1.5px solid #F3C6D8;background:#FFF5F9;border-radius:12px;padding:10px 14px;margin-bottom:8px}.req-main{flex:1;min-width:0;color:#1F3A5F;font-size:14px}.req-main b{color:#7B0D30}.req-sub{font-size:13px;margin-top:2px}.req-amt{font-size:18px;font-weight:800;color:#B5294A;white-space:nowrap}.req-act{display:flex;gap:6px}.req-st{display:inline-block;border-radius:99px;padding:1px 10px;font-size:12.5px;font-weight:700;margin-left:6px}.req-st.wait{background:#FFF1D6;color:#8A5200}.req-st.memo{background:#E3ECFA;color:#1F3A5F}.req-st.done{background:#E8F3EC;color:#1d6f42}.req-hint{font-size:13px;color:#1F3A5F;margin-top:4px}
+.pp>summary{cursor:pointer;list-style:none}.pp>summary::-webkit-details-marker{display:none}.pp-tg{margin-left:14px;display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--line-d);border-radius:10px;padding:4px 12px;font-size:13px;font-weight:700;color:var(--pink-d);background:#fff;white-space:nowrap}.pp-tg::before{content:'กาง'}.pp[open] .pp-tg::before{content:'เก็บ'}.pp-tg::after{content:'';width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px)}.pp[open] .pp-tg::after{transform:rotate(-135deg) translateY(-2px)}@media print{.pp:not([open])>*:not(summary){display:block}}
+.min-panel .req-row{background:#F7FAFF;border-color:#D5E0F2}.min-files{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}.min-old{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:4px 0;font-size:13.5px}.min-old span{font-weight:700;color:#1F3A5F;margin-right:4px}.memo-empty{color:#1F3A5F;font-size:14px;padding:4px 2px}
 .memo-tbl td,.memo-tbl th{vertical-align:middle}
 .mem-tag{font-size:12px;font-weight:700;color:#1F3A5F;white-space:nowrap}
 .memo-sub{font-size:13.5px;font-weight:600;color:#1F3A5F;margin-top:2px}
@@ -935,7 +937,7 @@ input.money{text-align:right;font-family:'Sarabun';font-weight:500}
 <div class="nav-group">จัดการระบบ</div>
 <button data-v="settings"><svg class="ni" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>ตั้งค่า / สำรองข้อมูล</button>
 </nav>
-<div class="foot"><div id="clockBox" class="clock"></div><div id="roleBadge" style="margin-bottom:8px"></div><div id="syncBadge" style="margin-bottom:8px;font-size:12.5px"></div><span class="ver">v42.51</span></div>
+<div class="foot"><div id="clockBox" class="clock"></div><div id="roleBadge" style="margin-bottom:8px"></div><div id="syncBadge" style="margin-bottom:8px;font-size:12.5px"></div><span class="ver">v42.52</span></div>
 </aside>
 <button class="menu-toggle" onclick="toggleMenu()" aria-label="เปิดเมนู" aria-controls="side"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
 <button class="help-btn" onclick="openHelp()" title="วิธีใช้หน้านี้ (กด ?)" aria-label="วิธีใช้หน้านี้">?</button>
@@ -1597,7 +1599,9 @@ const PP_SHORT={s03:'นำเข้าคณะกรรมการ บัน�
 function projPathHtml(p){const S=flowSteps(),st=flowSt(p);const cur=S.find(x=>st[x.k].s==='now');   // v42.44: แบบเรียบ — สีวงกลมบอกสถานะ ไม่มีคำสถานะ · ชื่อคนทำเฉพาะขั้นปัจจุบัน
   const col=n=>`<div class="pp-col"><div class="pp-ph"><span>ระยะที่ ${n}</span>${PP_PH[n]}</div>${S.filter(x=>x.ph===n).map(x=>{const t=st[x.k];return `<div class="pp-it pp-${t.s}" title="${esc(t.l)}"><span class="pp-no">${+x.no}</span><div><div class="pp-t">${esc(PP_SHORT[x.k]||x.t)}</div>${t.s==='now'?`<div class="pp-r">${esc(x.r)}</div>`:''}</div></div>`;}).join('')}</div>`;
   const lg='<div class="pp-lg"><span><i class="g"></i>เสร็จแล้ว</span><span><i class="p"></i>ขั้นปัจจุบัน</span><span><i></i>ยังไม่ถึง</span><span><i class="d"></i>ถ้ามี</span></div>';
-  return `<details class="panel pp" open><summary class="panel-h"><h2>เส้นทางของงาน</h2><span class="pp-cur">${cur?'ขั้นปัจจุบัน <b>'+(+cur.no)+' '+esc(PP_SHORT[cur.k]||cur.t)+'</b>':isClosed(p)?'ปิดโครงการแล้ว':'ไม่มีขั้นค้าง'}</span></summary>${lg}<div class="pp-grid">${[1,2,3,4].map(col).join('')}</div><div class="pp-foot no-print"><button class="btn ghost sm" onclick="go('flow')">ดูผังงานระบบ</button></div></details>`;}
+  return `<details class="panel pp" ${ppOpen()?'open':''} ontoggle="ppTog(this)"><summary class="panel-h"><h2>เส้นทางของงาน</h2><span class="pp-cur">${cur?'ขั้นปัจจุบัน <b>'+(+cur.no)+' '+esc(PP_SHORT[cur.k]||cur.t)+'</b>':isClosed(p)?'ปิดโครงการแล้ว':'ไม่มีขั้นค้าง'}</span><span class="pp-tg no-print"></span></summary>${lg}<div class="pp-grid">${[1,2,3,4].map(col).join('')}</div><div class="pp-foot no-print"><button class="btn ghost sm" onclick="go('flow')">ดูผังงานระบบ</button></div></details>`;}
+function ppOpen(){try{return localStorage.getItem('culac_pp_open')!=='0';}catch(e){return true;}}
+function ppTog(el){try{localStorage.setItem('culac_pp_open',el.open?'1':'0');}catch(e){}}
 function feeBase42(p){const pr=propOfProj(p);if(pr&&pr.budget){const c=budCatSums(pr.budget);const rv=c.rev||(+p.estRevenue||0);const pc=v=>rv>0?' '+(Math.round(v/rv*1000)/10)+'%':'';
     return {util:c.cats.util||0,sub:c.cats.sub10||0,utilLbl:'ค่าสาธารณูปโภค ศสท.'+pc(c.cats.util||0),subLbl:'เงินอุดหนุน ศสท.'+pc(c.cats.sub10||0)};}
   return {util:(+p.estRevenue||0)*0.05,sub:(+p.estRevenue||0)*0.10,utilLbl:'ค่าสาธารณูปโภค ศสท. 5%',subLbl:'เงินอุดหนุน ศสท. 10%'};}
@@ -1725,8 +1729,7 @@ function auditRun(){const A=[],P=DB.projects||[],today=new Date().toISOString().
     const ad=days(p.approveDate);if(p.fromProposal&&!stepDone(p,'vendor')&&ad!=null&&ad>14)add('warn','ขั้นตอนหลังอนุมัติ',no,'อนุมัติมา '+ad+' วัน การเงินยังไม่บันทึกเลข Vendor');
     if(!stepDone(p,'bank')&&!String(p.bankAccount||'').trim())add('warn','ขั้นตอนหลังอนุมัติ',no,'ยังไม่มีบัญชีธนาคาร'+(bankMain()?'':' (ยังไม่ได้ตั้งบัญชีกลางที่หน้า ตั้งค่า)'));
     holdsOf(p).forEach(h=>{if(h.sent)return;
-      if(h.minutesReady&&stepDone(p,'vendor'))add('err','แจ้งแผนและการเงิน',no,'มีเลข Vendor และรายงานการประชุมแล้ว แต่ยังไม่ได้ส่งถึงแผน','hold');
-      else if(!h.minutesReady){const hd=days(h.at||p.approveDate);if(hd!=null&&hd>14)add('warn','แจ้งแผนและการเงิน',no,'ยังไม่ได้แนบรายงานการประชุม'+(h.meetingNo?' ครั้งที่ '+h.meetingNo:'')+' (ค้าง '+hd+' วัน)','hold');}});});
+      if(!h.minutesReady){const hd=days(h.at||p.approveDate);if(hd!=null&&hd>14)add('warn','แจ้งแผนและการเงิน',no,'ยังไม่ได้แนบรายงานการประชุม'+(h.meetingNo?' ครั้งที่ '+h.meetingNo:'')+' (ค้าง '+hd+' วัน)','hold');}});});
   const pm={};P.forEach(p=>pm[p.projNo]=p);const seen={};const TT=new Set(TXTYPES.map(x=>x.t));
   (DB.ledger||[]).forEach(x=>{if(isVoid(x))return;const p=pm[x.projNo],no=x.projNo;
     if(!p){add('err','รายการรับ-จ่าย',no,'รายการ '+fmtDate(x.date||'')+' '+txL(x.type)+' '+fmt2((+x.in||0)+(+x.out||0))+' ไม่มีโครงการนี้ในทะเบียน — ยกเลิกรายการหรือแก้เลขโครงการ','none');return;}
@@ -2355,7 +2358,8 @@ ${nextBanner(p)}
 <div class="rx-pane${REGTAB==='ov'?' on':''}" data-t="ov">
   ${projPathHtml(p)}
   ${stepBox(p)}
-  ${memoPanel(p)}
+  ${minPanel(p)}
+${memoPanel(p)}
   ${(p.pendingCuerp&&(ROLE==='policy'||ROLE==='admin'))?`<div class="panel no-print" style="border-left:4px solid #b26a1a;background:#fdf6e9"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><div><div style="font-family:'Sarabun';font-weight:600;color:#8a5a10;font-size:14px">⏳ รอดำเนินการในระบบ CUERP</div><div style="font-size:12.5px;color:#7a5a12;margin-top:3px">อนุมัติแล้ว: ${[p.pendingCuerp.period?'ขยายเวลาโครงการ':'',p.pendingCuerp.budget?'ปรับงบประมาณ':'',p.pendingCuerp.disburse?'ขยายเวลาเบิกจ่าย':''].filter(Boolean).join(' + ')} — ใช้ข้อมูลด้านล่างดำเนินการในระบบ CUERP แล้วกดยืนยัน</div></div><button class="btn primary sm" onclick="confirmCuerp('${esc(p.projNo)}')">✓ ยืนยันทำใน CUERP แล้ว</button></div>
 <div class="cq-wrap">${cuerpWorkHtml(p)}</div></div>`:''}
   ${(p.pendingCuerp&&ROLE!=='policy'&&ROLE!=='admin')?`<div class="panel no-print" style="border-left:4px solid #b26a1a;background:#fdf6e9"><div style="font-size:13px;color:#7a5a12">⏳ อนุมัติการเปลี่ยนแปลงแล้ว — รอเจ้าหน้าที่แผนดำเนินการในระบบ CUERP</div></div>`:''}
@@ -5772,6 +5776,19 @@ function hdUpload(inp){const f=inp.files&&inp.files[0];if(!f)return;inp.value=''
     catch(e){hdFilesRender();const m=String(e.message||e);hdSay('อัปโหลดไม่สำเร็จ: '+(/Failed to fetch|NetworkError|Load failed/i.test(m)?'เชื่อมต่อระบบกลางไม่ได้ (เครือข่าย)':/PDF, JPG|PDF, Word/.test(m)?'ระบบกลางยังเป็นรุ่นเก่า รับเฉพาะ PDF/JPG/PNG — ติดตั้ง Code_v14':m),1);}};
   rd.readAsDataURL(f);}
 /* mode: 'hold' = เรื่องที่รอแจ้ง (ของโครงการ/ของการประชุม) · 'free' = แจ้งเอง/แจ้งซ้ำ (เลือกผู้รับ แก้ข้อความได้) */
+/* v42.52: ดูย้อนหลังว่าแนบรายงานการประชุมแล้วหรือยัง + เปิดไฟล์ที่แนบ */
+function minIso(t){try{return new Date(+t).toISOString().slice(0,10);}catch(e){return '';}}
+function minAuto(p,h){return !h.sent&&!!h.minutesReady&&stepDone(p,'vendor');}   // แนบก่อน แล้วระบบส่งแผนเองตอนการเงินบันทึกเลข Vendor
+function minSt(h,p){if(h.sent)return {k:'done',t:'ส่งถึง '+holdRoles(h)+' แล้ว '+fmtDate(minIso(h.sent))};if(p&&minAuto(p,h)){const va=p.steps&&p.steps.vendor&&p.steps.vendor.at;return {k:'done',t:'ส่งถึง แผน แล้ว'+(va?' '+fmtDate(minIso(va)):'')+' (เมื่อได้เลข Vendor)'};}if(h.minutesReady)return {k:'memo',t:'แนบแล้ว รอการเงินบันทึกเลข Vendor'};return {k:'wait',t:'รอแนบรายงานการประชุม'};}
+function minFilesHtml(h){const L=/^https:\/\/[^\s"'<>]+$/.test(h.link||'')?`<a class="btn ghost sm" href="${esc(h.link)}" target="_blank" rel="noopener">เปิดลิงก์รายงานการประชุม</a>`:'';
+  return (h.files||[]).map(f=>`<button type="button" class="btn ghost sm" onclick="qfOpenId('${esc(f.id)}')">${esc(f.name||'ไฟล์แนบ')}</button>`).join('')+L;}
+function minPanel(p){const H=holdsOf(p);if(!H.length)return '';
+  const rows=H.map(h=>{const st=minSt(h,p),at=h.minutesReady||h.sent,by=h.sent?(h.sentBy||h.minBy||''):(h.minBy||''),fl=minFilesHtml(h);
+    return `<div class="req-row min-row"><div class="req-main"><div><b>${esc(HOLD_KIND[h.kind]||'รายงานการประชุม')}</b>${h.meetingNo?' ครั้งที่ '+esc(h.meetingNo):''} <span class="req-st ${st.k}">${esc(st.t)}</span></div>${at?`<div class="req-sub">แนบเมื่อ ${esc(fmtDate(minIso(at)))}${by?' โดย '+esc(by):''}${h.resent&&h.resent.length?' แจ้งซ้ำ '+h.resent.length+' ครั้ง':''}</div>`:''}${fl?`<div class="min-files no-print">${fl}</div>`:(at?'<div class="req-sub">ไม่มีไฟล์แนบ</div>':'')}</div></div>`;}).join('');
+  const act=ROLE==='admin'?(holdPend(p).length?`<button class="btn primary sm" onclick="holdDlg('${esc(p.projNo)}',0)">แนบรายงานการประชุม</button>`:`<button class="btn ghost sm" onclick="holdDlg('${esc(p.projNo)}',1)">แจ้งอีกครั้ง / แนบเพิ่ม</button>`):'';
+  return `<div class="panel min-panel"><div class="panel-h"><h2>รายงานการประชุม</h2>${act?`<div class="memo-btns no-print">${act}</div>`:''}</div><div class="req-list">${rows}</div></div>`;}
+function hdOldHtml(p){const F=[];holdsOf(p).forEach(h=>{const x=minFilesHtml(h);if(x)F.push(`<div class="min-old"><span>${esc(HOLD_KIND[h.kind]||'')}${h.meetingNo?' ครั้งที่ '+esc(h.meetingNo):''}</span>${x}</div>`);});
+  return F.length?`<div class="fld"><label>ไฟล์ที่แนบไว้แล้ว</label>${F.join('')}</div>`:'';}
 function holdDlg(no,again,meet){if(ROLE!=='admin')return;HDF=[];
   const P=meet?(DB.projects||[]).filter(p=>holdPend(p).some(h=>h.meetingNo===meet)):[DB.projects.find(x=>x.projNo===no)].filter(Boolean);if(!P.length)return;
   const pend=!again&&P.some(p=>holdPend(p).length);
@@ -5793,6 +5810,7 @@ function holdDlg(no,again,meet){if(ROLE!=='admin')return;HDF=[];
   HD={mode:'free',no:p.projNo,sug};
   openModal(`<div class="mh">แจ้งแผน/การเงิน — ${esc(p.projNo)}</div>
   <div class="mt-h" style="margin:-4px 0 10px">${esc(p.shortName||p.fullName||'')}${last?' · แจ้งล่าสุด '+esc(fmtDate(new Date(last.sent).toISOString().slice(0,10))):''}</div>
+  ${hdOldHtml(p)}
   <div class="fld"><label>แจ้งถึง <span class="req">*</span></label><div style="display:flex;gap:18px;padding-top:4px">
    <label style="font-weight:400;display:flex;gap:6px;align-items:center"><input type="checkbox" id="hd_pol" ${to.includes('policy')?'checked':''} style="width:18px;height:18px;min-height:0;margin:0"> เจ้าหน้าที่แผน</label>
    <label style="font-weight:400;display:flex;gap:6px;align-items:center"><input type="checkbox" id="hd_fin" ${to.includes('finance')?'checked':''} style="width:18px;height:18px;min-height:0;margin:0"> เจ้าหน้าที่การเงิน</label></div></div>
@@ -5852,7 +5870,7 @@ function hdSendProj(p,roles,meet,note,again,opt){let n=0;const no=/^[0-9A-Za-z\-
   return n;}
 function holdSendP(p,again,note,meetIn){const me=CURRENT_USER||{};const L=again?holdsOf(p).filter(h=>h.sent).slice(-1):holdPend(p);let n=0;
   L.forEach(h=>{const roles=[...new Set((h.items||[]).map(it=>it.to))];
-    if(!again&&h.kind==='approve'&&!stepDone(p,'vendor')){h.minutesReady=Date.now();h.meetingNo=h.meetingNo||meetIn||'';h.note=note||'';h.link=HDL||'';
+    if(!again&&h.kind==='approve'&&!stepDone(p,'vendor')){h.minutesReady=Date.now();h.minBy=me.name||me.email||'';h.meetingNo=h.meetingNo||meetIn||'';h.note=note||'';h.link=HDL||'';
       h.files=(h.files||[]).concat(HDF.map(f=>({id:f.id,name:f.name})),HD_PDOC[p.projNo]||[]);HD_WAITN++;return;}
     n+=hdSendProj(p,roles,h.meetingNo||meetIn||'',note,again);
     const F=HDF.map(f=>({id:f.id,name:f.name})).concat(HD_PDOC[p.projNo]||[]);if(F.length)h.files=(h.files||[]).concat(F);
@@ -5993,8 +6011,8 @@ function holdPanel42(m){if(ROLE!=='admin'||!m)return '';
   const P=[],S=[];(DB.projects||[]).forEach(p=>holdsOf(p).forEach(h=>{if(String(h.meetingNo||'')!==String(m.no||''))return;(h.sent?S:P).push({p,h});}));
   if(!P.length&&!S.length)return '';
   const tr=(x,act)=>`<tr><td>${pnm42(x.p)}</td><td>${esc(HOLD_KIND[x.h.kind]||'')}</td><td>${esc(holdRoles(x.h))}</td><td class="nowrap">${act}</td></tr>`;
-  return `<div class="panel p42"><div class="panel-h"><h2>แจ้งแผนและการเงิน (หลังรายงานการประชุมเสร็จ)</h2>${P.length?`<button class="btn primary sm" onclick="hmOpen('${esc(m.no)}')">รายงานการประชุมเสร็จแล้ว — แจ้งแผน/การเงิน (${P.length})</button>`:''}</div>
-  ${tbl42(['โครงการ','มติ','แจ้งถึง',''],P.map(x=>tr(x,st42('wait','รอแจ้ง'))).concat(S.map(x=>tr(x,st42('ok','แจ้งแล้ว '+fmtDate(new Date(x.h.sent).toISOString().slice(0,10)))+(x.h.resent&&x.h.resent.length?` <span class="mt-h">(ซ้ำ ${x.h.resent.length})</span>`:'')+` <button class="btn ghost sm" onclick="holdDlg('${esc(x.p.projNo)}',1)">แจ้งอีกครั้ง / แนบรายงาน</button>`))))}</div>`;}
+  return `<div class="panel p42"><div class="panel-h"><h2>แจ้งแผนและการเงิน (หลังรายงานการประชุมเสร็จ)</h2>${P.some(x=>!x.h.minutesReady)?`<button class="btn primary sm" onclick="hmOpen('${esc(m.no)}')">รายงานการประชุมเสร็จแล้ว — แจ้งแผน/การเงิน (${P.filter(x=>!x.h.minutesReady).length})</button>`:''}</div>
+  ${tbl42(['โครงการ','มติ','แจ้งถึง',''],P.map(x=>tr(x,minAuto(x.p,x.h)?st42('ok','แจ้งแล้ว (เมื่อได้เลข Vendor)'):x.h.minutesReady?st42('ok','แนบแล้ว รอเลข Vendor'):st42('wait','รอแนบรายงาน'))).concat(S.map(x=>tr(x,st42('ok','แจ้งแล้ว '+fmtDate(new Date(x.h.sent).toISOString().slice(0,10)))+(x.h.resent&&x.h.resent.length?` <span class="mt-h">(ซ้ำ ${x.h.resent.length})</span>`:'')+` <button class="btn ghost sm" onclick="holdDlg('${esc(x.p.projNo)}',1)">แจ้งอีกครั้ง / แนบรายงาน</button>`))))}</div>`;}
 function weekTag(){const d=new Date();const onejan=new Date(d.getFullYear(),0,1);return d.getFullYear()+'w'+Math.ceil((((d-onejan)/86400000)+onejan.getDay()+1)/7);}
 function checkStale(){ // v26: งานค้างเกิน 7 วัน → แจ้งผู้รับผิดชอบสัปดาห์ละครั้ง · เกินกำหนดสิ้นสุดและยังไม่ปิด → แจ้งหัวหน้าโครงการ+หัวหน้างาน
   try{
