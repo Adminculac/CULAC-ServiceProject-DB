@@ -9,7 +9,7 @@
 <title>CULAC — ระบบบริหารโครงการบริการวิชาการ</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --pink:#d95a8c; --pink-d:#b23a6a; --pink-l:#fce7ef; --pink-xl:#fff7fb;
@@ -887,6 +887,16 @@ input.money{text-align:right;font-family:'Sarabun';font-weight:500}
 .rq-wait{background:#FFF6E5;border:1px solid #F1D29A;color:#7A4B00;border-radius:10px;padding:9px 12px;font-weight:700;font-size:14px;margin-bottom:12px}
 .rq-ks{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:6px 0 14px}.rq-k{display:flex;flex-direction:column;gap:3px;text-align:left;border:1.5px solid var(--line-d);border-radius:12px;background:#fff;padding:12px 14px;cursor:pointer;font:inherit;color:#1F3A5F}.rq-k b{font-size:15px;color:var(--pink-d)}.rq-k span{font-size:12.5px}.rq-k:hover:not([disabled]){border-color:var(--pink);box-shadow:0 4px 12px rgba(194,69,122,.14)}.rq-k[disabled]{opacity:.45;cursor:not-allowed}
 @media(max-width:700px){.rq-pick{grid-template-columns:1fr}}
+.rx-nb{display:flex;align-items:center;gap:12px;background:#fff;border:1.5px solid #E7D3DC;border-radius:14px;padding:9px 12px;margin:0 0 14px}
+.rx-nbb{all:unset;cursor:pointer;white-space:nowrap;font-weight:700;font-size:15px;color:#1F3A5F;border:1.5px solid #1F3A5F;border-radius:11px;padding:8px 15px}.rx-nbb:hover{background:#EEF3FB}
+.rx-nb .rx-search{flex:1;max-width:none;margin:0}
+.rx-seg{display:flex;align-items:stretch;border:1.5px solid #1F3A5F;border-radius:11px;overflow:hidden;white-space:nowrap}.rx-seg button{all:unset;cursor:pointer;padding:8px 14px;font-weight:700;font-size:15px;color:#1F3A5F}.rx-seg button:hover{background:#EEF3FB}.rx-seg span{display:flex;align-items:center;padding:0 13px;border-left:1.5px solid #1F3A5F;border-right:1.5px solid #1F3A5F;background:#EEF3FB;font-weight:800;color:#1F3A5F}
+.pm{position:relative}.pm-b{display:inline-flex;align-items:center;gap:9px;border:1.5px solid var(--pink);background:#fff;color:var(--pink-d);border-radius:11px;padding:8px 15px;font:700 15px 'Sarabun',sans-serif;cursor:pointer}.pm-b i{width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-3px)}.pm.open .pm-b{background:#FDF0F5}
+.pm-d{display:none;position:absolute;right:0;top:calc(100% + 6px);min-width:290px;background:#fff;border:1.5px solid #E7D3DC;border-radius:12px;box-shadow:0 16px 34px rgba(31,42,68,.18);padding:6px;z-index:60}.pm.open .pm-d{display:block}
+.pm-g{font-size:12.5px;font-weight:800;color:var(--pink-d);padding:8px 12px 3px}.pm-d hr{border:0;border-top:1px solid #F0E1E8;margin:5px 6px}
+.pm-i{display:block;width:100%;text-align:left;border:0;background:none;padding:9px 12px;border-radius:8px;font:700 14.5px 'Sarabun',sans-serif;color:#1F2A44;cursor:pointer}.pm-i:hover,.pm-i:focus-visible{background:#FDF0F5;outline:none}.pm-i.del{color:#B3261E}
+.rx-hero .nb{margin:14px 0 0}
+@media(max-width:860px){.rx-nb{flex-wrap:wrap}.rx-nb .rx-search{flex-basis:100%;order:3}.pm-d{right:auto;left:0}}
 .min-panel .req-row{background:#F7FAFF;border-color:#D5E0F2}.min-files{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}.min-old{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:4px 0;font-size:13.5px}.min-old span{font-weight:700;color:#1F3A5F;margin-right:4px}.memo-empty{color:#1F3A5F;font-size:14px;padding:4px 2px}
 .memo-tbl td,.memo-tbl th{vertical-align:middle}
 .mem-tag{font-size:12px;font-weight:700;color:#1F3A5F;white-space:nowrap}
@@ -905,6 +915,148 @@ input.money{text-align:right;font-family:'Sarabun';font-weight:500}
 .bk-btns{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}.bk-sub{font-size:13px;color:#1F3A5F;margin:6px 0}.bk-err{color:#B42318;font-weight:700}
 .bk-tbl{max-width:520px;margin-top:6px}
 </style>
+<style id="th4257">
+/* v42.57 ธีมสีกรมทึบ (ไม่ไล่สี) + ชมพูโลโก้เป็นสีเน้น */
+:root{--pink:#E3589E;--pink-d:#C8417F;--pink-l:#FCE4EF;--pink-xl:#FFF7FB;--ink:#1B2B4B;--muted:#2A3B5C;--line:#E6EAF2;--line-d:#D9DFEA;--bg:#F6F8FC;--navy:#2E4F86;--navy-d:#0F2A5F}
+body{background:#F6F8FC!important;color:#1B2B4B}
+.side{width:256px!important;background:#2E4F86!important;color:#fff!important;box-shadow:none!important;padding-top:0!important}
+.brand{background:#fff;margin:0 -14px 10px!important;padding:20px 14px 16px!important;border-radius:0 0 24px 0;border-bottom:0!important;box-shadow:0 6px 16px rgba(15,35,80,.18);text-align:center}
+.brand-logo{filter:none!important;margin:0 auto;max-width:196px!important}
+.brand .sub{opacity:1!important;margin-top:10px!important;font-weight:400}
+.brand .sub b{display:block;font-size:14.5px;font-weight:800;color:#0F2A5F;line-height:1.4;white-space:nowrap}
+.brand .sub span{display:block;font-size:12.5px;font-weight:700;color:#1B2B4B;line-height:1.4;white-space:nowrap;margin-top:2px}
+.nav-group{color:#D6E2F7!important;opacity:1!important;border-top:0!important;font-weight:800!important;font-size:12.5px!important;letter-spacing:0!important}
+.nav button{color:#fff!important;font-weight:600;border-radius:12px}.nav button:hover{background:rgba(255,255,255,.14)!important}
+.nav button.on{background:#E3589E!important;color:#fff!important;box-shadow:0 6px 14px rgba(227,88,158,.35)!important}
+.nav-badge{background:#fff!important;color:#C8417F!important}
+.side .foot{color:#fff}.side .foot .ver{display:none}.ext-link{color:#fff!important}#roleBadge{display:none}
+h1,.head h1{color:#0F2A5F!important;font-weight:800!important}
+.head .desc{color:#1B2B4B!important}
+.panel{border:1px solid #E6EAF2!important;box-shadow:0 2px 10px rgba(27,43,75,.05)!important;border-radius:16px!important;background:#fff}
+.panel-h{background:#fff!important;border-bottom:1px solid #E6EAF2!important}
+.panel-h h2{color:#0F2A5F!important}.panel-h h2::before{background:#E3589E!important}
+.rx-hero{border:1px solid #E6EAF2!important;border-left:6px solid #E3589E!important;box-shadow:0 2px 10px rgba(27,43,75,.05)!important;background:#fff!important}
+.rx-no,.rx-name{color:#0F2A5F!important}
+.rx-st{background:#FCE4EF!important;color:#A8306B!important;border-color:#F5C6DC!important}
+.rx-tabs{border-bottom:1px solid #E6EAF2!important;gap:6px!important}
+.rx-tab{color:#1B2B4B!important;border-radius:12px 12px 0 0}.rx-tab.on{background:#E3589E!important;color:#fff!important}
+.rx-tab.on .rx-tn{background:#fff;color:#C8417F}
+.btn.primary{background:#E3589E!important;border-color:#E3589E!important;color:#fff!important;box-shadow:0 4px 12px rgba(227,88,158,.28)!important}
+.btn.ghost{background:#fff!important;border-color:#F0B9D3!important;color:#C8417F!important}
+.rx-nb{border:1px solid #E6EAF2!important}.rx-nbb,.rx-seg{border-color:#2E4F86!important}.rx-nbb,.rx-seg button,.rx-seg span{color:#0F2A5F!important}.rx-seg span{background:#EEF4FE!important;border-color:#2E4F86!important}
+.pm-b{border-color:#E3589E!important;color:#C8417F!important}
+.nb{background:#EEF4FE!important;border:1px solid #D5E2F7!important}.nb-l{color:#C8417F!important}
+.card{border:1px solid #E6EAF2!important;border-radius:16px!important;box-shadow:0 2px 10px rgba(27,43,75,.05)!important;background:#fff!important;color:#1B2B4B!important}
+.card.accent{border-left:5px solid #E3589E!important}.card .lbl,.card .unit,.card.accent .lbl,.card.accent .unit{color:#1B2B4B!important}
+.card .val{font-family:'Sarabun',sans-serif!important;font-weight:800!important;color:#0F2A5F}.card.ok .val{color:#1E7A4C!important}.card.warn .val{color:#7A4B00!important}
+.main th{background:#EAF0FA;color:#0F2A5F}
+.rl-tbl thead th{background:#EAF0FA!important;color:#0F2A5F!important;border-bottom:2px solid #2E4F86!important}
+.rl-tile .rl-n,.rl-no{color:#0F2A5F!important}.rl-tile.on{background:#EEF4FE!important;border-color:#2E4F86!important}.rl-tile.on .rl-n,.rl-tile.on .rl-l{color:#0F2A5F!important}
+.dash-more{border:1px solid #E6EAF2!important;border-radius:16px!important}
+/* โครงหน้า: แถบบน + เนื้อหา + ท้ายหน้า */
+.mainw{flex:1;min-width:0;display:flex;flex-direction:column;min-height:100vh}
+.mainw>.main{flex:1;width:100%}
+.topbar{position:sticky;top:0;z-index:30;height:64px;background:#fff;border-bottom:1px solid #E6EAF2;display:flex;align-items:center;gap:14px;padding:0 28px}
+.tb-t{font-size:17px;font-weight:800;color:#0F2A5F;white-space:nowrap}
+.tb-s{flex:1;max-width:520px;margin-left:auto;display:flex;align-items:center;gap:10px;border:1.5px solid #D9DFEA;border-radius:999px;padding:0 16px;height:40px;color:#0F2A5F;background:#fff;cursor:text}
+.tb-s:focus-within{border-color:#2E4F86;box-shadow:0 0 0 3px rgba(46,79,134,.12)}
+.tb-s input{border:0;outline:0;flex:1;font:inherit;font-size:14.5px;background:transparent;color:#1B2B4B;min-width:0}
+.tb-s input::placeholder{color:#3B4A66;opacity:1}
+.topbar .help-btn,.topbar .notif-btn{position:relative!important;inset:auto!important;width:40px!important;height:40px!important;box-shadow:none!important;border:1px solid #E6EAF2!important;flex:none;color:#0F2A5F}
+.tb-uw{position:relative;flex:none}
+.tb-u{display:flex;align-items:center;gap:10px;cursor:pointer;background:none;border:0;font:inherit;color:#1B2B4B;text-align:left;padding:4px 8px;border-radius:12px}
+.tb-u:hover{background:#F1F5FC}
+.tb-av{width:38px;height:38px;border-radius:50%;background:#2E4F86;color:#fff;display:flex;align-items:center;justify-content:center;flex:none}
+.tb-av svg{width:20px;height:20px}
+.tb-ut b{display:block;font-size:14.5px;line-height:1.3;color:#0F2A5F}.tb-ut small{display:block;font-size:12.5px;font-weight:600;color:#1B2B4B}
+.tb-m{position:absolute;right:0;top:calc(100% + 6px);background:#fff;border:1px solid #E6EAF2;border-radius:12px;box-shadow:0 10px 30px rgba(15,35,80,.16);min-width:210px;padding:6px;display:none;z-index:60}
+.tb-m.open{display:block}
+.tb-m button{display:block;width:100%;text-align:left;border:0;background:none;font:inherit;font-size:14.5px;font-weight:600;padding:9px 12px;border-radius:8px;color:#1B2B4B;cursor:pointer}
+.tb-m button:hover{background:#EEF4FE}.tb-m button.out{color:#A61B1B}
+.appfoot{display:flex;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;padding:14px 28px;border-top:1px solid #E6EAF2;background:#fff;font-size:13.5px;font-weight:600;color:#1B2B4B}
+.appfoot b{color:#C8417F}
+/* หน้าแรก */
+.h7svg{width:20px;height:20px;flex:none}
+.h7-hero{position:relative;min-height:128px;border-radius:18px;background:linear-gradient(100deg,#EEF4FE 0%,#F3F1FB 55%,#FDEFF6 100%);overflow:hidden;padding:22px 30px;border:1px solid #E1E8F5;margin:0 0 18px!important;display:flex;align-items:center}
+.h7-hero:before{content:"";position:absolute;left:0;top:22px;bottom:22px;width:6px;border-radius:0 6px 6px 0;background:#E3589E}
+.h7-ht{position:relative;z-index:1;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.h7-hero h1{font-size:30px!important;line-height:1.25;margin:0}
+.h7-hero p{font-size:16px;margin:0;color:#1B2B4B}
+.h7-hero .au-btn{margin-top:8px}
+.h7-an{position:absolute;right:0;bottom:0;top:0;aspect-ratio:var(--h7anr,3.2);max-width:58%;background-image:var(--h7an);background-repeat:no-repeat;background-position:right center;background-size:cover;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 30%);mask-image:linear-gradient(to right,transparent 0,#000 30%);pointer-events:none}
+.h7-k{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:18px}
+.h7-kp{background:#fff;border:1px solid #E6EAF2;border-radius:16px;padding:14px;display:flex;gap:12px;align-items:center;box-shadow:0 2px 10px rgba(27,43,75,.05);font:inherit;text-align:left;cursor:pointer;color:#1B2B4B}
+.h7-kp:hover{border-color:#B9C8E4}
+.h7-ki{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none}
+.h7-ki.p{background:#FCE4EF;color:#C8417F}.h7-ki.n{background:#E7EEFA;color:#2E4F86}.h7-ki.g{background:#E5F4EC;color:#1E7A4C}
+.h7-kl{display:block;font-size:13px;font-weight:700;line-height:1.35}.h7-kv{font-size:26px;font-weight:800;color:#0F2A5F;line-height:1.15}.h7-kv span{font-size:13px;font-weight:600;margin-left:6px;color:#1B2B4B}
+.h7-row{display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:18px;align-items:start;margin-bottom:18px}
+.h7-p{background:#fff;border:1px solid #E6EAF2;border-radius:18px;box-shadow:0 2px 10px rgba(27,43,75,.05);overflow:hidden}
+.h7-tabs{display:flex;gap:6px;padding:10px 12px 0;border-bottom:1px solid #E6EAF2;overflow-x:auto}
+.h7-tab{display:flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px 12px 0 0;font:inherit;font-weight:700;font-size:15px;border:0;background:none;color:#1B2B4B;cursor:pointer;white-space:nowrap}
+.h7-tab.on{background:#E3589E;color:#fff}
+.h7-tr{display:flex;align-items:center;gap:14px;padding:14px 20px;border-bottom:1px solid #EEF1F6}
+.h7-tr:last-child{border-bottom:0}.h7-tr.clk,.h7-nc.clk{cursor:pointer}.h7-tr.clk:hover,.h7-nc.clk:hover{background:#F7F9FD}
+.h7-ti{width:44px;height:44px;border-radius:12px;background:#FCE4EF;color:#C8417F;display:flex;align-items:center;justify-content:center;flex:none}
+.h7-ti.n{background:#E7EEFA;color:#2E4F86}
+.h7-tm{flex:1;min-width:0}
+.h7-tt{font-size:16px;font-weight:800;color:#0F2A5F;display:flex;gap:6px 10px;align-items:center;flex-wrap:wrap;line-height:1.4}
+.h7-ts{font-size:14px;margin-top:2px;line-height:1.45}.h7-ts b{color:#0F2A5F;margin-right:8px}
+.h7-pl{font-size:12.5px;font-weight:700;border-radius:999px;padding:2px 11px;white-space:nowrap;flex:none}
+.h7-pl.r{background:#FDE7E7;color:#A61B1B}.h7-pl.a{background:#FFF1D6;color:#7A4B00}.h7-pl.b,.h7-pl.n{background:#E7EEFA;color:#1F3A6B}.h7-pl.p{background:#FCE4EF;color:#A8306B}
+.h7-go{border:1.5px solid #E3589E;background:#fff;color:#C8417F;border-radius:10px;padding:7px 16px;font:inherit;font-weight:700;font-size:14px;white-space:nowrap;cursor:pointer;flex:none}
+.h7-go:hover{background:#E3589E;color:#fff}
+.h7-nx{flex:0 1 240px;font-size:13px;line-height:1.4}.h7-nx span{display:block;font-weight:800;color:#C8417F}.h7-nx b{font-size:13.5px}
+.h7-cv{font-size:24px;font-weight:700;color:#C8417F;line-height:1;flex:none}
+.h7-emp{padding:26px 20px;font-size:15px;font-weight:600;text-align:center}
+.h7-all{display:block;width:100%;border:0;border-top:1px solid #EEF1F6;background:#fff;padding:12px 18px;text-align:right;font:inherit;font-weight:700;font-size:14.5px;color:#C8417F;cursor:pointer}
+.h7-side{display:flex;flex-direction:column;gap:18px}
+.h7-qw{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.h7-qw.n2{grid-template-columns:repeat(2,1fr)}.h7-qw.n1{grid-template-columns:1fr}
+.h7-qa{background:#fff;border:1px solid #F2CFE0;border-radius:18px;padding:16px 10px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;box-shadow:0 4px 12px rgba(227,88,158,.10);font:inherit;cursor:pointer}
+.h7-qa:hover{border-color:#E3589E}
+.h7-qa b{font-size:15px;color:#C8417F;line-height:1.35}
+.h7-qi{width:50px;height:50px;border-radius:50%;background:#E3589E;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 14px rgba(227,88,158,.35)}
+.h7-qi .h7svg{width:24px;height:24px}
+.h7-ph{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid #E6EAF2;font-size:17px;font-weight:800;color:#0F2A5F}
+.h7-ph:before{content:"";width:5px;height:20px;border-radius:3px;background:#E3589E;flex:none}
+.h7-phs{margin-left:auto;font-size:13px;font-weight:700;color:#1F3A6B;background:#E7EEFA;border-radius:999px;padding:2px 12px;white-space:nowrap}
+.h7-nc{padding:14px 18px;border-bottom:1px solid #EEF1F6}
+.h7-nct{display:flex;align-items:center;gap:10px}.h7-nct b{font-size:19px;font-weight:800;color:#0F2A5F}
+.h7-nct .h7-cv{margin-left:auto}
+.h7-dl{font-size:13px;font-weight:800;border-radius:999px;padding:2px 12px;white-space:nowrap}.h7-dl.r{background:#FDE7E7;color:#A61B1B}.h7-dl.a{background:#FFF1D6;color:#7A4B00}
+.h7-ncn{font-size:15px;font-weight:700;margin:2px 0 10px;line-height:1.45}
+.h7-ncm{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px}.h7-ncm>div{display:flex;gap:8px;align-items:flex-start}
+.h7-ncm .h7svg{color:#2E4F86;width:18px;height:18px;margin-top:2px}.h7-ncm p{margin:0}.h7-ncm span{display:block;font-size:12.5px}.h7-ncm b{font-size:14px}
+.home-h.h7-hero h1{color:#0F2A5F}
+.h7-ql{font-size:14px;font-weight:800;color:#0F2A5F;margin:0 0 8px 2px;display:flex;align-items:center;gap:8px}.h7-ql:before{content:"";width:8px;height:8px;border-radius:50%;background:#E3589E;flex:none}
+.h7-qg .h7-qa{padding:13px 8px;gap:8px}.h7-qg .h7-qa b{font-size:14.5px}.h7-qg .h7-qi{width:44px;height:44px}.h7-qg .h7-qi .h7svg{width:22px;height:22px}
+.h7-qa.nv{border-color:#C9D6EC;box-shadow:0 4px 12px rgba(46,79,134,.10)}.h7-qa.nv:hover{border-color:#2E4F86}.h7-qa.nv b{color:#0F2A5F}.h7-qa.nv .h7-qi{background:#2E4F86;box-shadow:0 6px 14px rgba(46,79,134,.30)}
+.tb-ut small{white-space:nowrap}
+.fc-leg{display:flex;gap:8px 20px;flex-wrap:wrap;font-size:14px;font-weight:700;margin:0 0 6px;align-items:center;color:#1B2B4B}
+.fc-leg span{display:flex;align-items:center;gap:8px}
+.fc-k{width:32px;height:19px;border-radius:5px;border:1.8px solid #2E4F86;background:#fff;display:inline-block;flex:none}
+.fc-k.m{border:2.6px solid #E3589E;background:#FCE4EF}.fc-k.o{border-style:dashed}.fc-k.s{border-radius:10px;border:1.4px solid #5B3A9B;background:#F3EEFB}.fc-k.d{width:18px;height:18px;transform:rotate(45deg);border-radius:2px;margin:0 6px}
+.fc-hint{font-size:14px;margin:0 0 12px;color:#1B2B4B}
+.fc-ph{background:#fff;border:1px solid #E6EAF2;border-radius:16px;box-shadow:0 2px 10px rgba(27,43,75,.05);overflow:hidden;margin-bottom:18px}
+.fc-pt{padding:10px 16px;background:#EAF0FA;border-left:6px solid #E3589E;font-size:16px;font-weight:800;color:#0F2A5F}.fc-pt b{margin-right:12px}
+.fc-sc{overflow-x:auto}.fc-svg{display:block;width:100%;min-width:820px;height:auto}
+.fc-b{cursor:pointer}.fc-b:hover rect,.fc-b:hover polygon{filter:brightness(.96)}.fc-b.sel rect,.fc-b.sel polygon{stroke-width:3.6}
+.fc-det{display:flex;gap:14px;padding:14px 18px;border-top:1px solid #E6EAF2;background:#FFF7FB}
+.fc-dn{font-size:28px;font-weight:800;color:#C8417F;line-height:1.1}.fc-dr{font-size:13.5px;font-weight:800;color:#C8417F}.fc-dt{font-size:16.5px;font-weight:800;color:#0F2A5F;margin:1px 0 4px}.fc-dl{font-size:14.5px;line-height:1.6;color:#1B2B4B}
+.fc-dec{margin-top:6px}.fc-dec div{font-size:14.5px;line-height:1.6;color:#1B2B4B}.fc-dec b{color:#0F2A5F;margin-right:8px}
+#printArea .fc-pt{padding:6px 12px;margin:8px 0 6px;font-size:15px}#printArea .fc-svg{min-width:0;width:100%}#printArea .fc-tb{margin:4px 0 0;font-size:12.5px;width:100%}#printArea .fc-tb td,#printArea .fc-tb th{padding:2px 6px!important;line-height:1.32!important}#printArea .fc-pp{margin:0 0 10px}#printArea .fc-w76 .fc-svg{width:70%;margin:0 auto}.fc-how{font-size:13.5px;line-height:1.65;margin:4px 0 10px;color:#1B2B4B}.fc-hh{font-weight:800;color:#0F2A5F;font-size:14.5px}.fc-th{font-size:16px;font-weight:800;color:#0F2A5F;margin:2px 0 6px}.fc-tp{background:#EAF0FA;color:#0F2A5F}#printArea .fc-leg{font-size:13px;margin:6px 0 2px}
+@media(max-width:1180px){.h7-row{grid-template-columns:1fr}.h7-k{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:860px){
+  .side{width:256px!important}
+  .topbar{height:58px;padding:0 66px 0 14px;gap:8px}.tb-t,.tb-ut{display:none}.tb-s{max-width:none;margin-left:0}
+  .topbar .help-btn{display:none!important}
+  .menu-toggle{top:7px!important;background:#2E4F86!important}
+  .h7-k{grid-template-columns:repeat(2,1fr)}.h7-hero{padding:18px 20px}.h7-hero h1{font-size:24px!important}.h7-an{opacity:.45}
+  .h7-tr{flex-wrap:wrap;padding:12px 14px}.h7-tm{flex-basis:calc(100% - 60px)}.h7-nx{flex-basis:100%}
+  .appfoot{padding:12px 16px}
+}
+@media print{.topbar,.appfoot{display:none!important}.mainw{display:block!important;min-height:0!important}}
+</style>
 </head>
 <body>
 <a href="#main" class="skip">ข้ามไปเนื้อหาหลัก</a>
@@ -914,14 +1066,13 @@ input.money{text-align:right;font-family:'Sarabun';font-weight:500}
 <aside class="side" id="side">
 <div class="brand">
 <img class="brand-logo" id="brandLogo" alt="CULAC — Chulalongkorn University Laboratory Animal Center">
-<div class="sub">ระบบบริหารโครงการบริการวิชาการ<br>ศูนย์สัตว์ทดลอง จุฬาลงกรณ์มหาวิทยาลัย</div>
+<div class="sub"><b>ระบบบริหารโครงการบริการวิชาการ</b><span>ศูนย์สัตว์ทดลอง จุฬาลงกรณ์มหาวิทยาลัย</span></div>
 </div>
 <nav class="nav" id="nav" aria-label="เมนูหลัก">
 <div class="nav-group first">ภาพรวม</div>
 <button data-v="dash" class="on"><svg class="ni" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>หน้าแรก</button>
 <button data-v="report"><svg class="ni" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg>รายงาน<span class="nav-badge" id="nb_report"></span></button>
 <button data-v="reg"><svg class="ni" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M9 12h6M9 16h6"/></svg>ทะเบียนโครงการ</button>
-<button data-v="flow"><svg class="ni" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="5" rx="1"/><rect x="14" y="10" width="7" height="5" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/><path d="M10 5.5h3a2 2 0 0 1 2 2V10M14 12.5h-3a2 2 0 0 0-2 2V16"/></svg>ผังงานระบบ</button>
 <div class="nav-group">งานโครงการ</div>
 <button data-v="proposal"><svg class="ni" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>เขียนโครงการ (ขออนุมัติ)</button>
 <button data-v="rqmenu"><svg class="ni" viewBox="0 0 24 24"><path d="M4 7h11"/><path d="M12 4l3 3-3 3"/><path d="M20 17H9"/><path d="M12 14l-3 3 3 3"/></svg>คำขอเปลี่ยนแปลง<span class="nav-badge" id="nb_rqmenu"></span></button>
@@ -942,13 +1093,14 @@ input.money{text-align:right;font-family:'Sarabun';font-weight:500}
 <button onclick="openInvoice()" class="ext-link" data-url="invoiceUrl"><svg class="ni" viewBox="0 0 24 24"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg> ระบบ Invoice</button>
 <div class="nav-group">จัดการระบบ</div>
 <button data-v="settings"><svg class="ni" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>ตั้งค่า / สำรองข้อมูล</button>
+<div class="nav-group">ช่วยเหลือ</div>
+<button data-v="flow"><svg class="ni" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="5" rx="1"/><rect x="14" y="10" width="7" height="5" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/><path d="M10 5.5h3a2 2 0 0 1 2 2V10M14 12.5h-3a2 2 0 0 0-2 2V16"/></svg>ผังงานระบบ</button>
 </nav>
-<div class="foot"><div id="clockBox" class="clock"></div><div id="roleBadge" style="margin-bottom:8px"></div><div id="syncBadge" style="margin-bottom:8px;font-size:12.5px"></div><span class="ver">v42.55</span></div>
+<div class="foot"><div id="clockBox" class="clock"></div><div id="roleBadge" style="margin-bottom:8px"></div><div id="syncBadge" style="margin-bottom:8px;font-size:12.5px"></div><span class="ver">v42.59</span></div>
 </aside>
 <button class="menu-toggle" onclick="toggleMenu()" aria-label="เปิดเมนู" aria-controls="side"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
-<button class="help-btn" onclick="openHelp()" title="วิธีใช้หน้านี้ (กด ?)" aria-label="วิธีใช้หน้านี้">?</button>
-<button class="notif-btn" onclick="openNotifs()" title="การแจ้งเตือน" aria-label="การแจ้งเตือน"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#b23a6a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span id="notifDot"></span></button>
-<main class="main" id="main" tabindex="-1"></main>
+<div class="mainw"><header class="topbar no-print" id="topbar"><div class="tb-t">ระบบบริหารโครงการบริการวิชาการ</div><label class="tb-s"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="tbSearch" autocomplete="off" placeholder="ค้นหาเลขที่โครงการ ชื่อโครงการ หรือหัวหน้าโครงการ" onkeydown="if(event.key==='Enter')tbSearch(this.value)"></label><button class="help-btn" onclick="openHelp()" title="วิธีใช้หน้านี้ (กด ?)" aria-label="วิธีใช้หน้านี้">?</button>
+<button class="notif-btn" onclick="openNotifs()" title="การแจ้งเตือน" aria-label="การแจ้งเตือน"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#0F2A5F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span id="notifDot"></span></button><div class="tb-uw"><button class="tb-u" id="tbUser" type="button" onclick="tbMenu(event)"></button><div class="tb-m" id="tbMenu"></div></div></header><main class="main" id="main" tabindex="-1"></main><footer class="appfoot no-print"><span><b>ระบบบริหารโครงการบริการวิชาการ</b> v42.59 วันที่ 14 ธ.ค. 2569</span><span>ศูนย์สัตว์ทดลอง จุฬาลงกรณ์มหาวิทยาลัย (CULAC)</span></footer></div>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="modal-scrim" id="modalScrim" onclick="closeModal()"></div>
@@ -1236,15 +1388,15 @@ function isVetOf(p){return !!(p&&CURRENT_USER&&personMatch(p.vet,CURRENT_USER));
 function projRolesOf(u){const out=[];(DB.projects||[]).forEach(p=>{if(String(p.status||'').indexOf('ปิดแล้ว')===0)return;if(personMatch(p.head,u))out.push({no:p.projNo,role:'หัวหน้าโครงการ'});if(personMatch(p.coordinator,u))out.push({no:p.projNo,role:'ผู้ประสานงาน'});});return out;}
 const NAV={
   admin:['dash','report','flow','proposal','reg','rqmenu','close','agenda','meetings','cuerpnew','cuerpupd','fin','bank','loan','settings'],   // v42.8: ตัดแบบฟอร์มโครงการเดิม
-  finance:['dash','report','flow','proposal','reg','cuerpnew','fin','bank','loan'],
+  finance:['dash','report','flow','proposal','reg','cuerpnew','fin','bank'],   // v42.59: เงินยืมรองจ่ายขึ้นเมื่อได้รับมอบหมายเป็นหัวหน้าโครงการ/ผู้ประสานงาน
   policy:['dash','report','flow','proposal','reg','cuerpnew','cuerpupd'],
-  exec:['dash','report','flow','reg','meetings'],   // v42.8: ผู้บริหารดูอย่างเดียว
+  exec:['dash','report','flow','proposal','reg','meetings'],   // v42.58: ผู้บริหารเสนอโครงการและเป็นหัวหน้าโครงการได้ (งานอื่นดูอย่างเดียว)
   staff:['dash','flow','proposal','reg','rqmenu','close','fin','bank','loan']     // เจ้าหน้าที่ทั่วไป: เห็นเฉพาะโครงการที่ตนมีบทบาท (หัวหน้า/ผู้ประสานงาน/สัตวแพทย์)
 };
 function can(cap){
   if(ROLE==='admin')return true;
   switch(cap){
-    case 'record': return ROLE==='finance'||ROLE==='staff'||(ROLE==='policy'&&policyRec());   // v42: แผนที่เป็นผู้ประสานงาน/หัวหน้าโครงการ   // เมนูบันทึกรับ-จ่าย · สิทธิ์จริงตรวจรายโครงการด้วย canRecord(p)
+    case 'record': return ROLE==='finance'||ROLE==='staff'||policyRec();   // v42.58: ทุกตำแหน่งที่เป็นหัวหน้าโครงการ/ผู้ประสานงาน   // v42: แผนที่เป็นผู้ประสานงาน/หัวหน้าโครงการ   // เมนูบันทึกรับ-จ่าย · สิทธิ์จริงตรวจรายโครงการด้วย canRecord(p)
     case 'amend': return false;                              // ขยายเวลา/แก้ไข = ผู้พัฒนาเท่านั้น
     case 'editProject': return false;   // v42.8: แก้ข้อมูลโครงการได้เฉพาะหัวหน้างาน (การเงิน/แผนแก้เฉพาะงานของตนในเมนูของตน)
     case 'proposal': return true;                            // ทุกคนเขียนโครงการของตนได้ (รวมสัตวแพทย์)
@@ -1254,8 +1406,11 @@ function can(cap){
   }
 }
 function policyRec(){return (DB.projects||[]).some(p=>!isClosed(p)&&(isHeadOf(p)||isCoordOf(p)));}
-function navAllow(){let a=(NAV[ROLE]||['dash']).slice();if(ROLE==='staff'&&!policyRec())a=a.filter(v=>!['rqmenu','close','fin','bank','loan'].includes(v));   // v42.1: เจ้าหน้าที่ที่ยังไม่มีโครงการ ไม่เห็นเมนูงานโครงการ
-if(ROLE==='policy'&&policyRec())['rqmenu','close','fin','bank','loan'].forEach(v=>{if(!a.includes(v))a.push(v);});return a;}
+function navAllow(){let a=(NAV[ROLE]||['dash']).slice();if(ROLE==='admin')return a;   // v42.59: สิทธิ์เมนูงานโครงการมาจากบทบาทในโครงการ ไม่ใช่ตำแหน่ง
+  const m=h7Mine(),add=v=>{if(!a.includes(v))a.push(v);};
+  a=a.filter(v=>!['rqmenu','close'].includes(v));if(m.h)['rqmenu','close'].forEach(add);          // คำขอเปลี่ยนแปลง/ปิดโครงการ: เฉพาะหัวหน้าโครงการ
+  if(ROLE==='staff'&&!(m.h||m.c))a=a.filter(v=>!['fin','bank','loan'].includes(v));               // เจ้าหน้าที่ที่ยังไม่มีโครงการ
+  if(m.h||m.c)['fin','bank','loan'].forEach(add);return a;}
 function canEditSec(n){ return true; }                     // ฟอร์มเปิดโครงการ = ข้อมูลโครงการทั่วไป (CUERP/บัญชี ย้ายไปทะเบียนแล้ว)
 function splitPerson(v){v=(''+(v||'')).trim();const i=v.indexOf(' — ');if(i>=0)return {name:v.slice(0,i).trim(),email:v.slice(i+3).trim()};if(/@/.test(v))return {name:'',email:v};return {name:v,email:''};}
 function personName(v){const p=splitPerson(v);return p.name||p.email||'';}
@@ -1271,6 +1426,7 @@ function canView(no){const p=DB.projects.find(x=>x.projNo===no);if(!p)return fal
 function fmt(n){n=Math.round(n||0);return n.toLocaleString('en-US');}
 function fmt2(n){return (Number(n)||0).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
 const THMON=['ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.'];
+function isoL(d){if(isNaN(d))throw new RangeError('Invalid time value');return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}   // v42.57: วันที่ตามเวลาเครื่อง
 function todayISO(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
 function fmtDate(s){if(!s)return '';s=''+s;const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s);if(m){const y=(+m[1]+543)%100;return (+m[3])+' '+THMON[+m[2]-1]+' '+String(y).padStart(2,'0');}return s;}
 function esc(s){return (s==null?'':''+s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
@@ -1405,7 +1561,7 @@ function reqCancel(id){const r=(DB.loans||[]).find(x=>x.id===id&&x.kind==='req')
   DB.loans=DB.loans.filter(x=>x.id!==id);logAct('ยกเลิกการแจ้งให้ยืมเงิน '+r.projNo+' '+fmt2(r.amount)+' บาท');save();
   reqMail(p.coordinator,coordEmailOf(p),'ยกเลิกการแจ้งให้ยืมเงินรองจ่าย '+r.projNo,'หัวหน้าโครงการยกเลิกการแจ้งให้ยืมเงิน '+fmt2(r.amount)+' บาท',r.projNo);render();}
 function reqRows(p){const can=lcCan(p),hd=isHeadOf(p);return reqList(p.projNo).map(r=>{const st=reqSt(r),sub=[r.need?'ต้องการภายใน '+fmtDate(r.need):'',r.note||''].filter(Boolean).join(' — ');
-  return `<div class="req-row"><div class="req-main"><div><b>แจ้งให้ยืมเงิน</b> ${esc(fmtDate(new Date(+r.at||0).toISOString().slice(0,10)))} ถึง ${esc(r.to||'')} <span class="req-st ${st.k}">${st.t}</span></div>${sub?`<div class="req-sub">${esc(sub)}</div>`:''}</div><div class="req-amt tnum">${fmt2(r.amount)}</div><div class="req-act no-print">${st.k==='wait'&&can&&!isClosed(p)?`<button class="btn primary sm" onclick="memoNew('${esc(p.projNo)}','loan','${esc(r.id)}')">ทำบันทึกขอยืมเงิน</button>`:''}${st.k==='wait'&&hd?`<button class="btn ghost sm" onclick="reqCancel('${esc(r.id)}')">ยกเลิก</button>`:''}</div></div>`;}).join('');}
+  return `<div class="req-row"><div class="req-main"><div><b>แจ้งให้ยืมเงิน</b> ${esc(fmtDate(isoL(new Date(+r.at||0))))} ถึง ${esc(r.to||'')} <span class="req-st ${st.k}">${st.t}</span></div>${sub?`<div class="req-sub">${esc(sub)}</div>`:''}</div><div class="req-amt tnum">${fmt2(r.amount)}</div><div class="req-act no-print">${st.k==='wait'&&can&&!isClosed(p)?`<button class="btn primary sm" onclick="memoNew('${esc(p.projNo)}','loan','${esc(r.id)}')">ทำบันทึกขอยืมเงิน</button>`:''}${st.k==='wait'&&hd?`<button class="btn ghost sm" onclick="reqCancel('${esc(r.id)}')">ยกเลิก</button>`:''}</div></div>`;}).join('');}
 function memoPanel(p,only){if(!p)return '';const can=lcCan(p),K=only?[only]:['loan','fee','comp'],M=memoList(p.projNo).filter(m=>K.indexOf(m.mk)>=0);
   const RQ=K.indexOf('loan')>=0?reqRows(p):'';
   if(!can&&!M.length&&!RQ)return '';
@@ -1423,7 +1579,7 @@ function memoNew(no,k,rq){const p=DB.projects.find(x=>x.projNo===no);if(!p||!lcC
   const hd=personName(p.head),pf=memoPref(),same=x=>personName((DB.projects.find(q=>q.projNo===x.projNo)||{}).head)===hd;
   const bk=k==='fee'?memoLast(x=>x.mk==='fee'&&x.acct):(memoLast(x=>x.mk===k&&x.acct&&same(x))||memoLast(x=>x.mk!=='fee'&&x.acct&&same(x)));
   const pl=k==='loan'?memoLast(x=>x.mk==='loan'&&same(x)&&x.payee):null,pp=k==='loan'?memoLast(x=>x.mk==='loan'&&x.projNo===no&&x.purpose):null;
-  MEMO_ED={_new:1,id:'mm'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),kind:'memo',mk:k,projNo:no,docNo:'',date:new Date().toISOString().slice(0,10),pron:memoPron(p.head),
+  MEMO_ED={_new:1,id:'mm'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),kind:'memo',mk:k,projNo:no,docNo:'',date:isoL(new Date()),pron:memoPron(p.head),
     payee:k==='comp'?hd:(pl?pl.payee:''),purpose:pp?pp.purpose:'',bank:bk?bk.bank:'',branch:bk?bk.branch:'',acct:bk?bk.acct:'',amount:'',adm:pf.adm,dir:pf.dir,unit:pf.unit,tel:pf.tel};
   if(k==='fee'){const d=memoFeeDue(p,null),r=memoRates(p);MEMO_ED.util=d.util;MEMO_ED.sub=d.sub;MEMO_ED.utilR=r.u;MEMO_ED.subR=r.s;}
   if(k==='loan'){const RO=reqOpen(no),r=rq?RO.find(x=>x.id===rq):(RO.length===1?RO[0]:null);if(r){MEMO_ED.reqId=r.id;MEMO_ED.amount=r.amount;}}   // v42.50
@@ -1573,19 +1729,90 @@ function flowSteps(){const out=[];FLOW.forEach(ph=>ph.g.forEach(x=>{if(x.par)x.i
 function flowCard(x,st){const c=FLR[x.r]||'#8A1538';
   return `<div class="flc${st?' fls-'+st.s:''}" style="--c:${c}"><div class="flc-no">${x.no}</div><div class="flc-b"><div class="flc-r">${esc(x.r)}</div><div class="flc-t">${x.dec?'◆ ':''}${esc(x.t)}</div>${(x.d||[]).map(d=>`<div class="flc-d">${esc(d)}</div>`).join('')}${x.dec?`<div class="flc-dec">${x.dec.map(o=>`<div><b>${esc(o[0])}</b>${esc(o[1])}</div>`).join('')}</div>`:''}${st?`<div class="flc-st">${esc(st.l)}</div>`:''}</div></div>`;}
 const FL_AR='<div class="fl-ar"><svg width="18" height="18" viewBox="0 0 18 20"><path d="M9 1v15M2 10l7 8 7-8" fill="none" stroke="#B5294A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>';
-function flowHtml(){const S=flowSteps(),by={};S.forEach(x=>by[x.k]=x);
-  const leg=Object.keys(FLR).filter(r=>r!==FLR_P).map(r=>`<span class="fl-lg"><i style="background:${FLR[r]}"></i>${esc(r)}</span>`).join('')+'<span class="fl-lg"><b>◆</b>จุดตัดสินใจ</span>';
-  const ph=FLOW.map((P,pi)=>{let h='',prev=false;P.g.forEach(x=>{if(x.sub&&!x.k&&!x.par){h+=`<div class="fl-sub">${esc(x.sub)}</div>`;prev=false;return;}
-      if(prev)h+=FL_AR;prev=true;
-      h+=x.par?`<div class="fl-parl">${esc(x.par)}</div><div class="fl-par">${x.items.map(y=>flowCard(by[y.k])).join('')}</div>`:flowCard(by[x.k]);});
-    return `<section class="fl-ph${pi?' fl-brk':''}"><div class="fl-pt"><span class="fl-pill">ระยะที่ ${P.n}</span><span class="fl-pn">${esc(P.name)}</span></div>${P.sub?`<div class="fl-ps">${esc(P.sub)}</div>`:''}${h}</section>`;}).join('');
-  return `<div class="fl-wrap" data-title="ผังงานระบบบริหารโครงการบริการวิชาการ"><div class="fl-top"><img src="${LOGO}" class="fl-logo"><div><div class="fl-h1">ผังงานระบบบริหารโครงการบริการวิชาการ</div><div class="fl-h2">ตั้งแต่เสนอโครงการจนถึงปิดโครงการ</div></div></div><div class="fl-leg">${leg}</div>${ph}</div>`;}
-function vFlow(){return `<div class="head"><div><h1>ผังงานระบบ</h1><div class="desc">ขั้นตอนการทำงานทั้งระบบ ตั้งแต่เสนอโครงการจนถึงปิดโครงการ</div></div><div class="no-print"><button class="btn primary sm" onclick="doPrint(flowHtml(),'ผังงานระบบบริหารโครงการบริการวิชาการ')">พิมพ์ผังงาน</button></div></div><div class="panel">${flowHtml()}</div>`;}
+/* ===== v42.59: ผังงานแบบ flowchart แบ่งช่องตามผู้รับผิดชอบ (เลขขั้นคงเดิม 01–24) ===== */
+let FLOW_SEL='',FLOW_ALL=false;
+const FC_LN=['หัวหน้าโครงการ','ผู้ประสานงาน','หัวหน้างาน','การเงิน','นโยบายและแผน'],FC_X=[118,354,590,826,1062];
+const FC_WHO={s01:[0],s03:[2],s05:[0],s06:[3],s07:[2],s09:[4],s11:[0,1,3],s12:[0,1],s13:[0,1],s14:[0,1],s15:[0,1],s16:[1],s17:[0],s18:[2],s19:[4],s21:[0],s22:[2],s23:[1],s24:[3]};
+function fcMine(){const m=h7Mine(),a=[];if(m.h)a.push(0);if(m.c)a.push(1);if(ROLE==='admin')a.push(2);if(ROLE==='finance')a.push(3);if(ROLE==='policy')a.push(4);return a;}
+function fcRole(k){const w=FC_WHO[k];if(!w)return 'ระบบทำให้เอง';if(k==='s11')return 'การเงิน ผู้ประสานงาน หรือหัวหน้าโครงการ';return w.map(i=>FC_LN[i]).join(' หรือ ');}
+function fcSvg(H,build,opt){opt=opt||{};const NV='#2E4F86',ND='#0F2A5F',PK='#E3589E',PD='#C8417F',PL='#FCE4EF',PU='#5B3A9B';
+  const o=[],my=(opt.print||FLOW_ALL)?[]:fcMine(),no={};flowSteps().forEach(x=>{no[x.k]=x.no;});
+  const isMy=k=>(FC_WHO[k]||[]).some(i=>my.includes(i));
+  const T=(x,y,lines,size,wt,fill,lh)=>{if(typeof lines==='string')lines=[lines];lh=lh||19;const y0=y-(lines.length-1)*lh/2;o.push(`<text x="${x}" y="${y0}" font-size="${size||14.5}" font-weight="${wt||700}" fill="${fill||ND}" text-anchor="middle" dominant-baseline="middle">`+lines.map((l,i)=>`<tspan x="${x}" dy="${i?lh:0}">${esc(l)}</tspan>`).join('')+'</text>');};
+  const open=k=>opt.print?'<g>':`<g class="fc-b${FLOW_SEL===k?' sel':''}" onclick="fcSel('${k}')">`;
+  const g={T:T,
+   box(k,cx,cy,lines,p){p=p||{};const w=p.w||200,h=p.h||66,m=isMy(k);o.push(open(k)+`<rect x="${cx-w/2}" y="${cy-h/2}" width="${w}" height="${h}" rx="10" fill="${m?PL:'#fff'}" stroke="${m?PK:NV}" stroke-width="${m?2.6:1.8}"${p.opt?' stroke-dasharray="7 5"':''}/><text x="${cx-w/2+12}" y="${cy-h/2+21}" font-size="15" font-weight="800" fill="${m?PD:NV}">${no[k]||''}</text>`);T(cx+8,cy+4,lines,14.5,700);o.push('</g>');},
+   dia(k,cx,cy,lines,p){p=p||{};const w=p.w||216,h=p.h||120,m=isMy(k);o.push(open(k)+`<polygon points="${cx},${cy-h/2} ${cx+w/2},${cy} ${cx},${cy+h/2} ${cx-w/2},${cy}" fill="${m?PL:'#fff'}" stroke="${m?PK:NV}" stroke-width="${m?2.6:1.8}"/><text x="${cx}" y="${cy-22}" font-size="15" font-weight="800" fill="${m?PD:NV}" text-anchor="middle">${no[k]||''}</text>`);T(cx,cy+6,lines,14,700);o.push('</g>');},
+   pill(k,cx,cy,t,w){w=w||230;o.push(open(k)+`<rect x="${cx-w/2}" y="${cy-15}" width="${w}" height="30" rx="15" fill="#F3EEFB" stroke="${PU}" stroke-width="1.4"/>`);T(cx,cy+1,(no[k]||'')+'  '+t,13,700,PU);o.push('</g>');},
+   oval(cx,cy,t,w){w=w||110;o.push(`<rect x="${cx-w/2}" y="${cy-19}" width="${w}" height="38" rx="19" fill="${ND}"/>`);T(cx,cy+1,t,14.5,800,'#fff');},
+   conn(cx,cy,t,w){w=w||280;o.push(`<rect x="${cx-w/2}" y="${cy-21}" width="${w}" height="42" rx="21" fill="#fff" stroke="${PK}" stroke-width="2.2"/>`);T(cx,cy+1,t,14.5,800,PD);},
+   note(cx,cy,lines,w,h){w=w||200;h=h||58;o.push(`<rect x="${cx-w/2}" y="${cy-h/2}" width="${w}" height="${h}" rx="10" fill="#fff" stroke="${NV}" stroke-width="1.4" stroke-dasharray="3 4"/>`);T(cx,cy+1,lines,13.5,700);},
+   line(pts,p){p=p||{};o.push(`<path d="M${pts.map(q=>q[0]+','+q[1]).join(' L')}" fill="none" stroke="${NV}" stroke-width="1.8"${p.noArrow?'':' marker-end="url(#fcar)"'}${p.dash?' stroke-dasharray="6 5"':''}/>`);},
+   lab(x,y,t,fill){const w=t.replace(/[\u0E31\u0E34-\u0E3A\u0E47-\u0E4E]/g,'').length*7.6+14;o.push(`<rect x="${x-w/2}" y="${y-11}" width="${w}" height="22" rx="5" fill="#fff"/>`);T(x,y+1,t,13,800,fill||ND);},
+   cap(x,y,t){o.push(`<text x="${x}" y="${y}" font-size="13.5" font-weight="800" fill="${PD}">${esc(t)}</text>`);}};
+  let bg='';my.forEach(i=>{bg+=`<rect x="${i*236}" y="0" width="236" height="${H}" fill="#FFF7FB"/>`;});
+  for(let i=1;i<5;i++)bg+=`<line x1="${i*236}" y1="0" x2="${i*236}" y2="${H}" stroke="#C9D6EC" stroke-width="1.2"/>`;
+  bg+='<rect x="0" y="0" width="1180" height="44" fill="#fff"/>';my.forEach(i=>{bg+=`<rect x="${i*236}" y="0" width="236" height="44" fill="${PL}"/>`;});
+  bg+=`<line x1="0" y1="44" x2="1180" y2="44" stroke="${NV}" stroke-width="2"/>`;o.push(bg);
+  FC_LN.forEach((n,i)=>T(FC_X[i],23,n,15.5,800,my.includes(i)?PD:ND));
+  build(g);
+  return `<svg class="fc-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 ${H}" font-family="Sarabun, sans-serif"><defs><marker id="fcar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1,1 L9,5 L1,9 z" fill="${NV}"/></marker></defs>${o.join('')}</svg>`;}
+const FC_PH=[
+ {n:1,name:'เสนอและอนุมัติโครงการ',H:312,keys:['s01','s02','s03'],b:g=>{
+   g.oval(118,84,'เริ่ม');g.line([[118,103],[118,133]]);g.box('s01',118,168,['เขียนแบบ','เสนอโครงการ']);
+   g.line([[218,168],[480,168]]);g.pill('s02',350,168,'ระบบแจ้งหัวหน้างาน',196);
+   g.dia('s03',590,168,['นำเข้าคณะกรรมการ','บันทึกมติ']);
+   g.line([[590,108],[590,66],[190,66],[190,133]]);g.lab(390,66,'ส่งกลับแก้ไข','#C8417F');
+   g.line([[698,168],[770,168]]);g.lab(734,152,'ไม่อนุมัติ');g.oval(826,168,'จบ');
+   g.line([[590,228],[590,262]]);g.lab(590,243,'อนุมัติ','#1E7A4C');g.conn(590,284,'ไประยะที่ 2  เปิดโครงการ',260);}},
+ {n:2,name:'เปิดโครงการ',H:444,keys:['s04','s05','s06','s07','s08','s09','s10'],b:g=>{
+   g.pill('s04',590,74,'ระบบส่งอีเมลแจ้งอนุมัติ',240);g.line([[590,89],[590,122]],{noArrow:1});g.line([[118,122],[826,122]],{noArrow:1});g.lab(354,122,'ทำพร้อมกัน');
+   [118,590,826].forEach(x=>g.line([[x,122],[x,157]]));
+   g.box('s05',118,192,['เลือกเจ้าหน้าที่','ประสานงาน (ถ้ามี)'],{opt:1});g.box('s07',590,192,['แนบรายงาน','การประชุม']);g.box('s06',826,192,['ขอเลข Vendor']);
+   g.line([[590,225],[590,264]],{noArrow:1});g.line([[826,225],[826,264]],{noArrow:1});g.line([[590,264],[1062,264],[1062,297]]);g.pill('s08',944,264,'ระบบแจ้งแผน',170);
+   g.box('s09',1062,332,['ขอชุดงบประมาณ','ใน CUERP']);
+   g.line([[1062,365],[1062,404],[382,404]]);g.pill('s10',720,404,'ระบบแจ้งชุดงบพร้อม',210);g.conn(236,404,'ไประยะที่ 3  ดำเนินโครงการ',288);}},
+ {n:3,name:'ดำเนินโครงการ: รับเงินและรายจ่าย',H:644,keys:['s11','s12','s13','s14','s15'],b:g=>{
+   g.box('s11',236,84,['บันทึกการรับเงิน'],{w:300});g.line([[386,84],[726,84]],{noArrow:1,dash:1});g.lab(556,84,'หรือ');g.box('s11',826,84,['บันทึกการรับเงิน']);
+   g.line([[236,117],[236,147]]);g.box('s12',236,180,['ยืมเงินรองจ่าย'],{w:300});
+   g.line([[236,213],[236,243]]);g.box('s13',236,276,['บันทึกรายจ่าย'],{w:300});
+   g.line([[236,309],[236,339]]);g.box('s14',236,372,['ทำใบเบิก'],{w:300});
+   g.line([[236,405],[236,430]]);g.dia('s15',236,490,['ส่งใช้และ','คืนเงินยืม'],{w:240});
+   g.line([[356,490],[450,490],[450,276],[388,276]]);g.lab(450,383,'ส่งใช้เอกสาร');
+   g.line([[236,550],[236,584]]);g.lab(236,565,'คืนครั้งสุดท้าย');g.conn(236,606,'โอนเงินที่เหลือคืนบัญชีโครงการ',300);}},
+ {n:3,name:'ระหว่างดำเนินโครงการ: ขอเบิก 15% และขอเปลี่ยนแปลง',H:404,keys:['s16','s17','s18','s19'],b:g=>{
+   g.cap(14,68,'ขอเบิก 15% ระหว่างโครงการ');g.box('s16',354,104,['ทำบันทึกขอเบิก','ค่าสาธารณูปโภคและ','เงินอุดหนุน 15%'],{h:86});
+   g.line([[454,104],[724,104]]);g.note(826,104,['การเงินตัดงบ','ใน CUERP']);
+   g.line([[0,170],[1180,170]],{noArrow:1,dash:1});
+   g.cap(14,194,'ขอเปลี่ยนแปลง (ถ้ามี)');g.box('s17',118,254,['ยื่นคำขอ','เปลี่ยนแปลง'],{opt:1});
+   g.line([[218,254],[480,254]]);g.dia('s18',590,254,['บันทึกมติ','คณะกรรมการ']);
+   g.line([[698,254],[960,254]]);g.lab(829,238,'อนุมัติ','#1E7A4C');g.box('s19',1062,254,['ปรับใน CUERP','ตามมติ'],{opt:1});
+   g.line([[590,314],[590,362]],{noArrow:1});g.lab(590,334,'ไม่อนุมัติ');
+   g.line([[1062,287],[1062,362],[506,362]]);g.conn(354,362,'ระบบแจ้งผลถึงหัวหน้าโครงการ',300);}},
+ {n:4,name:'ปิดโครงการ',H:404,keys:['s20','s21','s22','s23','s24'],b:g=>{
+   g.pill('s20',118,74,'ระบบเตือนก่อนสิ้นสุด 60 วัน',230);g.line([[118,89],[118,123]]);g.box('s21',118,158,['ยื่นขอปิดโครงการ']);
+   g.line([[218,158],[488,158]]);g.box('s22',590,158,['บันทึกมติ','ปิดโครงการ']);
+   g.line([[590,191],[590,222],[354,222],[354,243]]);g.box('s23',354,278,['ทำบันทึกขอเบิก','ค่าตอบแทน']);
+   g.line([[454,278],[724,278]]);g.box('s24',826,278,['โอนเงินคงเหลือ','เป็นรายรับศูนย์']);
+   g.line([[826,311],[826,341]]);g.oval(826,362,'ปิดโครงการ',150);}}];
+function fcSel(k){FLOW_SEL=(FLOW_SEL===k?'':k);const y=window.scrollY;go('flow');window.scrollTo(0,y);}
+function fcDet(x){if(!x)return '';return `<div class="fc-det"><div class="fc-dn">${x.no}</div><div><div class="fc-dr">${esc(fcRole(x.k))}</div><div class="fc-dt">${esc(x.t)}</div>${(x.d||[]).map(d=>`<div class="fc-dl">${esc(d)}</div>`).join('')}${x.dec?`<div class="fc-dec">${x.dec.map(d=>`<div><b>${esc(d[0])}</b>${esc(d[1])}</div>`).join('')}</div>`:''}</div></div>`;}
+function fcLeg(my){return `<div class="fc-leg">${my?'<span><i class="fc-k m"></i>งานของคุณ</span><span><i class="fc-k"></i>งานของบทบาทอื่น</span>':'<span><i class="fc-k"></i>ขั้นตอน</span>'}<span><i class="fc-k o"></i>ถ้ามี</span><span><i class="fc-k d"></i>จุดตัดสินใจ</span><span><i class="fc-k s"></i>ระบบทำให้เอง</span></div>`;}
+function flowHtml(){const by={};flowSteps().forEach(x=>{by[x.k]=x;});   // ฉบับพิมพ์ A4 แนวนอน: ผังแต่ละระยะไม่ถูกตัดกลางหน้า ตามด้วยตารางขั้นตอน
+  const secs=FC_PH.map((P,i)=>`<div class="pp-keep fc-pp${i>2?' fc-w76':''}"><div class="fc-pt"><b>ระยะที่ ${P.n}</b>${esc(P.name)}</div>${fcSvg(P.H,P.b,{print:1})}</div>`).join('');
+  const rows=FC_PH.map(P=>P.keys.map(k=>{const x=by[k];return `<tr><td>${P.n}</td><td>${x.no}</td><td>${esc(fcRole(k))}</td><td><b>${esc(x.t)}</b></td><td>${(x.d||[]).map(esc).join('<br>')}${x.dec?'<br>'+x.dec.map(d=>'<b>'+esc(d[0])+'</b> '+esc(d[1])).join('<br>'):''}</td></tr>`;}).join('')).join('');
+  return `<div class="rpt fl-wrap" data-orient="landscape" data-title="ผังงานระบบบริหารโครงการบริการวิชาการ"><div class="fl-top"><img src="${LOGO}" class="fl-logo"><div><div class="fl-h1">ผังงานระบบบริหารโครงการบริการวิชาการ</div><div class="fl-h2">ตั้งแต่เสนอโครงการจนถึงปิดโครงการ</div></div></div>${fcLeg(false)}
+<div class="pp-keep fc-how"><div class="fc-hh">วิธีอ่านผัง</div><div>แต่ละช่องคือผู้รับผิดชอบ กล่องอยู่ช่องของใคร คนนั้นเป็นผู้ทำ</div><div>เลขในกล่องคือเลขขั้น 01 ถึง 24 ตรงกับ "ขั้น … จาก 24" ในหน้าโครงการ</div><div>กล่องเส้นประคือขั้นที่ทำเมื่อมี ไม่บังคับ</div><div>ป้ายสีม่วงคือสิ่งที่ระบบทำให้เอง เช่น ส่งอีเมลแจ้งผู้เกี่ยวข้อง</div></div>
+${secs}<div class="rpt-h3 fc-th">ตารางขั้นตอนทั้ง 24 ขั้น</div><table class="rpt-tbl fc-tb"><tr><th style="width:6%">ระยะ</th><th style="width:6%">ขั้น</th><th style="width:24%">ผู้รับผิดชอบ</th><th style="width:26%">งาน</th><th>รายละเอียด</th></tr>${rows}</table></div>`;}
+function vFlow(){const by={};flowSteps().forEach(x=>{by[x.k]=x;});const has=fcMine().length>0,my=has&&!FLOW_ALL;
+  return `<div class="head"><div><h1>ผังงานระบบ</h1><div class="desc">ตั้งแต่เสนอโครงการจนถึงปิดโครงการ</div></div><div class="no-print" style="display:flex;gap:8px;flex-wrap:wrap">${has?`<button class="btn ghost sm" onclick="FLOW_ALL=!FLOW_ALL;go('flow')">${FLOW_ALL?'เน้นงานของฉัน':'แสดงทุกบทบาท'}</button>`:''}<button class="btn primary sm" onclick="doPrint(flowHtml(),'ผังงานระบบบริหารโครงการบริการวิชาการ')">พิมพ์ผังงาน</button></div></div>
+${fcLeg(my)}<div class="fc-hint">กดที่กล่องเพื่อดูรายละเอียดของขั้นนั้น</div>
+${FC_PH.map(P=>`<section class="fc-ph"><div class="fc-pt"><b>ระยะที่ ${P.n}</b>${esc(P.name)}</div><div class="fc-sc">${fcSvg(P.H,P.b)}</div>${P.keys.includes(FLOW_SEL)?fcDet(by[FLOW_SEL]):''}</section>`).join('')}`;}
 /* สถานะของแต่ละขั้น ในโครงการหนึ่ง: done เสร็จแล้ว · now ขั้นปัจจุบัน · todo ยังไม่ถึง · opt ถ้ามี · na ก่อนเข้าระบบ */
 function flowSt(p){const no=p.projNo,c=calc(p),old=oldProj(p),L=(DB.loans||[]).filter(r=>r.projNo===no),cl=isClosed(p),ask=cl||String(p.status||'').indexOf('รอปิด')===0;
   const ap=!!(p.approveDate||p.meetingNo||p.fromProposal),ven=stepDone(p,'vendor'),cu=stepDone(p,'cuerp');
   let mins=cu;try{mins=mins||holdsOf(p).some(h=>h.kind==='approve'&&(h.minutesReady||h.sent));}catch(e){}
-  const cs=closeState42(p).k,nCR=(p.changeReqs||[]).length,_ci=p.closeInfo||{},_aa=_ci.askAt?new Date(typeof _ci.askAt==='number'?_ci.askAt:String(_ci.askAt)):null,askD=_aa&&!isNaN(_aa)?_aa.toISOString().slice(0,10):'',
+  const cs=closeState42(p).k,nCR=(p.changeReqs||[]).length,_ci=p.closeInfo||{},_aa=_ci.askAt?new Date(typeof _ci.askAt==='number'?_ci.askAt:String(_ci.askAt)):null,askD=_aa&&!isNaN(_aa)?isoL(_aa):'',
     comp=ask&&tx(no).some(x=>x.cat==='comp'&&(+x.out||0)>0&&(!askD||String(x.date||'')>=askD)),xf=cl&&xferOf(no).amt>0;   // v42.42: ขั้นปิดโครงการเรียงตามลำดับ — ค่าตอบแทนนับเฉพาะหลังยื่นขอปิด · โอนคงเหลือนับเมื่อปิดแล้ว
   const D={s01:ap,s02:ap,s03:ap,s04:ap,s05:!!p.coordinator,s06:ven&&stepDone(p,'bank'),s07:mins,s08:ven&&mins,s09:cu,s10:cu,
     s11:c.received>0,s12:c.borrowed>0,s13:L.some(r=>lcK(r)==='exp'),s14:L.some(r=>lcK(r)==='claim'),s15:c.borrowed>0&&c.loanOut<=0.005,s16:(c.utilPaid+c.subPaid)>0,
@@ -1621,7 +1848,7 @@ document.getElementById('nav').addEventListener('click',e=>{
   document.querySelectorAll('#nav button').forEach(x=>x.classList.toggle('on',x===b));
   VIEW=b.dataset.v;
   if(VIEW==='open'){EDIT_NO=null;PENDING_PDF=undefined;}       /* นำทางมาเอง= เพิ่มใหม่ */
-  if(VIEW==='fin')FIN_EDIT=null;
+  if(VIEW==='fin'){FIN_EDIT=null;FIN_TYPE='';}
   render();if(window.innerWidth<=860)toggleMenu();
 });
 function toggleMenu(){document.getElementById('side').classList.toggle('open');document.getElementById('scrim').classList.toggle('show');}
@@ -1630,7 +1857,7 @@ function go(v,arg){if(v!==VIEW){const t=document.getElementById('toast');if(t&&/
 function render(arg){
   const m=document.getElementById('main');
   if(VIEW==='ledger')VIEW='fin';   // v42.1: ไม่มีหน้าสมุดรับ-จ่าย (ต้องเปลี่ยนก่อนตรวจสิทธิ์)
-  if(ROLE){ if(VIEW==='settings'&&!can('admin'))VIEW='dash'; if(VIEW==='fin'&&!can('record'))VIEW='dash'; if(VIEW==='open'&&!can('editProject'))VIEW='dash';if(VIEW==='legacy'||(VIEW==='proposal'&&ROLE==='exec'))VIEW='dash'; if(VIEW==='open'&&!EDIT_NO)VIEW='dash';if(VIEW==='ledger')VIEW='fin';if(['report','rqmenu','close','agenda','meetings','cuerpnew','cuerpupd'].includes(VIEW)&&!navAllow().includes(VIEW))VIEW='dash'; /* v42: ไม่มีเปิดโครงการใหม่ · ไม่มีหน้าสมุดรับ-จ่าย */ if((VIEW==='bank'||VIEW==='loan'||VIEW==='fin'||VIEW==='proposal'||VIEW==='legacy')&&!navAllow().includes(VIEW))VIEW='dash'; }
+  if(ROLE){ if(VIEW==='settings'&&!can('admin'))VIEW='dash'; if(VIEW==='fin'&&!can('record'))VIEW='dash'; if(VIEW==='open'&&!can('editProject'))VIEW='dash';if(VIEW==='legacy')VIEW='dash'; if(VIEW==='open'&&!EDIT_NO)VIEW='dash';if(VIEW==='ledger')VIEW='fin';if(['report','rqmenu','close','agenda','meetings','cuerpnew','cuerpupd'].includes(VIEW)&&!navAllow().includes(VIEW))VIEW='dash'; /* v42: ไม่มีเปิดโครงการใหม่ · ไม่มีหน้าสมุดรับ-จ่าย */ if((VIEW==='bank'||VIEW==='loan'||VIEW==='fin'||VIEW==='proposal'||VIEW==='legacy')&&!navAllow().includes(VIEW))VIEW='dash'; }
   if(VIEW==='dash')m.innerHTML=vDash();
   else if(VIEW==='open')m.innerHTML=vOpen();
   else if(VIEW==='fin')m.innerHTML=vFin();
@@ -1714,12 +1941,11 @@ ${dashWatch(P)}`;
 /* ===== v38: หน้าแรก = งานที่ต้องทำตอนนี้ ===== */
 let DASH_MORE=null, TASKS=[];
 function vDash(){
-  if(ROLE==='exec')return vDashStats(true);
-  const open=(DASH_MORE==null)?(ROLE==='admin'):DASH_MORE;
+  const open=(DASH_MORE==null)?(ROLE==='admin'||ROLE==='exec'):DASH_MORE;
   return homeView()+`<details class="dash-more" ${open?'open':''} ontoggle="DASH_MORE=this.open"><summary>${ROLE==='staff'?'โครงการของฉัน และภาพรวม':'ภาพรวมและตารางโครงการทั้งหมด'}</summary><div class="dash-more-b">${vDashStats(false)}</div></details>`;
 }
 /* ===== v42.15: ตรวจความผิดปกติของข้อมูลทั้งระบบ (หัวหน้างาน) ===== */
-function auditRun(){const A=[],P=DB.projects||[],today=new Date().toISOString().slice(0,10);
+function auditRun(){const A=[],P=DB.projects||[],today=isoL(new Date());
   const add=(lv,grp,no,msg,act)=>A.push({lv,grp,no:no||'',msg,act:act||(no?'reg':'')});
   const days=d=>{if(!d)return null;const t=new Date(d).getTime();return isNaN(t)?null:Math.floor((Date.now()-t)/864e5);};
   const nos={};P.forEach(p=>{nos[p.projNo]=(nos[p.projNo]||0)+1;});
@@ -1759,20 +1985,79 @@ function auditOpen(){if(ROLE!=='admin')return;AUDIT=auditRun();const A=AUDIT,ne=
   const body=A.length?grp.map(g=>`<div class="au-g">${esc(g)}</div>`+A.map((x,i)=>[x,i]).filter(([x])=>x.grp===g).sort((a,b)=>(a[0].lv==='err'?0:1)-(b[0].lv==='err'?0:1)).map(([x,i])=>`<div class="au-r"><span class="au-l ${x.lv}">${x.lv==='err'?'ผิดพลาด':'ควรตรวจ'}</span><div class="au-m">${x.no?`<b>${esc(x.no)}</b> · `:''}${esc(x.msg)}</div>${x.act&&x.act!=='none'?`<button class="btn ghost sm" onclick="auditGo(${i})">${x.act==='sync'?'ส่งขึ้นระบบ':'ไปแก้'}</button>`:''}</div>`).join('')).join('')
     :'<div class="au-ok">✓ ไม่พบความผิดปกติ</div>';
   openModal(`<h3>ตรวจความผิดปกติ</h3><div class="au-s">ตรวจ ${(DB.projects||[]).length} โครงการ · ${(DB.ledger||[]).length} รายการรับ-จ่าย · ${new Date().toLocaleString('th-TH')}${A.length?` — <b class="au-e">ผิดพลาด ${ne}</b> · <b class="au-w">ควรตรวจ ${nw}</b>`:''}</div><div class="au-list">${body}</div><div class="modal-foot" style="display:flex;justify-content:flex-end;gap:8px;margin-top:12px"><button class="btn ghost" onclick="auditOpen()">ตรวจอีกครั้ง</button><button class="btn primary" onclick="closeModal()">ปิด</button></div>`,{wide:true});}
+/* ===== v42.57: แถบบน (ค้นหา กระดิ่ง ผู้ใช้) + หน้าแรกใหม่ ===== */
+const H7P={doc:'<path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h6"/>',folder:'<path d="M3 7h6l2 2h10v10H3z"/>',play:'<circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/>',swap:'<path d="M4 8h13l-3-3M20 16H7l3 3"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',check:'<path d="M5 12l5 5L20 7"/>',bell:'<path d="M6 16V11a6 6 0 0112 0v5l2 2H4z"/><path d="M10 20a2 2 0 004 0"/>',plus:'<path d="M12 5v14M5 12h14"/>',flag:'<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',bank:'<path d="M3 10l9-6 9 6M5 10v8M10 10v8M14 10v8M19 10v8M3 20h18"/>',cash:'<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/>',coin:'<circle cx="12" cy="12" r="9"/><path d="M15 9.5a3 2.5 0 00-3-1.5c-1.7 0-3 .9-3 2s1.3 2 3 2 3 .9 3 2-1.3 2-3 2a3 2.5 0 01-3-1.5M12 6v12"/>',card:'<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/>',refresh:'<path d="M21 12a9 9 0 11-3-6.7"/><path d="M21 4v5h-5"/>',chart:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',reg:'<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M9 10h6M9 14h6"/>',search:'<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/>'};
+function h7i(k){return '<svg class="h7svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'+(H7P[k]||'')+'</svg>';}
+function topRender(){const u=document.getElementById('tbUser'),m=document.getElementById('tbMenu');if(!u||!m)return;
+  if(!CURRENT_USER){u.innerHTML='';m.innerHTML='';return;}
+  let rl=ROLE_TH[ROLE]||ROLE||'';const _m=h7Mine();   // v42.58
+  if(ROLE==='staff'){if(_m.h&&_m.c)rl='หัวหน้าโครงการ และผู้ประสานงาน';else if(_m.h)rl='หัวหน้าโครงการ';else if(_m.c)rl='ผู้ประสานงาน';}
+  else if(_m.h)rl+=' และหัวหน้าโครงการ';else if(_m.c)rl+=' และผู้ประสานงาน';
+  u.innerHTML='<span class="tb-av">'+h7i('user')+'</span><span class="tb-ut"><b>'+esc(CURRENT_USER.name||CURRENT_USER.email)+'</b><small>'+esc(rl)+'</small></span>';
+  m.innerHTML=(ROLE==='exec'?'<button type="button" onclick="tbMenuClose();openLogView()">ประวัติการใช้งาน</button>':'')+'<button type="button" onclick="tbMenuClose();openPassChange(false)">เปลี่ยนรหัสผ่าน</button><button type="button" class="out" onclick="tbMenuClose();logout()">ออกจากระบบ</button>';}
+function tbMenu(e){if(e)e.stopPropagation();const m=document.getElementById('tbMenu');if(m)m.classList.toggle('open');}
+function tbMenuClose(){const m=document.getElementById('tbMenu');if(m)m.classList.remove('open');}
+document.addEventListener('click',e=>{if(!e.target.closest||!e.target.closest('.tb-uw'))tbMenuClose();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')tbMenuClose();});
+function tbSearch(v){v=String(v||'').trim();const P=scopeProjects(DB.projects||[]);const ex=v&&P.find(p=>String(p.projNo).toLowerCase()===v.toLowerCase());
+  REGSEL=null;if(ex){go('reg',ex.projNo);}else{REGQ=v;go('reg');}const e=document.getElementById('tbSearch');if(e){e.value='';e.blur();}}
+/* หน้าแรก */
+let HOME_TAB='task',H7AN=false;
+function projEndOf(p){return p.endDate||((p.terms&&p.terms.length&&p.terms[p.terms.length-1].end)||'')||p.approvedEnd||'';}   // วันเดียวกับที่หน้าโครงการและทะเบียนแสดง
+function h7Due(p){const f=ROLE==='finance'&&p.disburseDate;return {d:f?p.disburseDate:projEndOf(p),lbl:f?'เบิกจ่ายได้ถึง':'วันสิ้นสุด'};}
+function h7Days(d){if(!d)return null;const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(String(d));if(!m)return null;const t=new Date(+m[1],+m[2]-1,+m[3]);const n=new Date();n.setHours(0,0,0,0);return Math.round((t-n)/864e5);}
+function h7Near(P){return P.filter(p=>!isClosed(p)&&(ROLE==='finance'||String(p.status||'').indexOf('รอปิด')!==0)).map(p=>{const u=h7Due(p);return {p:p,d:u.d,lbl:u.lbl,n:h7Days(u.d)};}).filter(o=>o.n!=null&&o.n<=60).sort((a,b)=>a.n-b.n);}
+function h7Pill(n){if(n<0)return ['r','เลยกำหนด '+(-n)+' วัน'];if(n===0)return ['r','ครบกำหนดวันนี้'];return [n<=30?'r':'a','เหลือ '+n+' วัน'];}
+function h7First(u){let n=String((u&&(u.name||u.email))||'').trim();if(/@/.test(n))return n.split('@')[0];
+  let k=0;while(k++<6){const r=n.replace(/^(น\.สพ\.|สพ\.ญ\.|สพ\.ญ|ทพ\.|ทพญ\.|นพ\.|พญ\.|ภก\.|ภญ\.|ศ\.|รศ\.|ผศ\.|อ\.|ดร\.|นางสาว|นาง|นาย|น\.ส\.|ว่าที่ร\.ต\.)\s*/,'');if(r===n)break;n=r;}
+  return n.split(/\s+/)[0]||n;}
+function h7Scroll(){const e=document.getElementById('h7near');if(e)e.scrollIntoView({behavior:'smooth',block:'center'});}
+function h7Tab(t){HOME_TAB=t;document.querySelectorAll('.h7-tab').forEach(b=>b.classList.toggle('on',b.dataset.t===t));const b=document.getElementById('h7body');if(b)b.innerHTML=h7Body(t);}
+function h7Body(t){
+  if(t==='proj'){const _m=h7Mine(),_own=ROLE!=='staff'&&(_m.h||_m.c);const A=scopeProjects(DB.projects||[]).filter(p=>!isClosed(p)&&(!_own||isHeadOf(p)||isCoordOf(p))).map(p=>({p:p,n:h7Days(projEndOf(p))})).sort((a,b)=>(a.n==null?1e9:a.n)-(b.n==null?1e9:b.n));
+    if(!A.length)return '<div class="h7-emp">ยังไม่มีโครงการที่กำลังดำเนินการ</div>';
+    return A.slice(0,8).map(o=>{const p=o.p;let nx=null;try{nx=nextStepHint(p);}catch(e){}
+      return `<div class="h7-tr clk" onclick="go('reg','${esc(p.projNo)}')"><div class="h7-ti n">${h7i('folder')}</div><div class="h7-tm"><div class="h7-tt">${esc(p.projNo)}<span class="h7-pl n">${esc((RX_LAB[regStatusKey(p)]||[p.status||''])[0])}</span></div><div class="h7-ts">${esc(p.shortName||p.fullName||'')}</div></div>${nx&&nx.what?`<div class="h7-nx"><span>ขั้นต่อไป${nx.who?' ('+esc(nx.who)+')':''}</span><b>${esc(nx.what)}</b></div>`:''}<span class="h7-cv">›</span></div>`;}).join('')
+      +(A.length>8?`<button class="h7-all" onclick="go('reg')">ดูอีก ${A.length-8} โครงการในทะเบียนโครงการ ›</button>`:(_own?`<button class="h7-all" onclick="go('reg')">ดูทุกโครงการในทะเบียนโครงการ ›</button>`:''));}
+  if(t==='nf'){const L=myNotifs().slice().sort((a,b)=>(b.ts||0)-(a.ts||0)).slice(0,6);
+    if(!L.length)return '<div class="h7-emp">ยังไม่มีการแจ้งเตือน</div>';
+    return L.map(n=>`<div class="h7-tr clk" onclick="nfGo('${esc(n.id)}','${esc(n.projNo||'')}')"><div class="h7-ti${n.read?' n':''}">${h7i('bell')}</div><div class="h7-tm"><div class="h7-tt">${esc(n.title)}${n.read?'':'<span class="h7-pl p">ใหม่</span>'}</div><div class="h7-ts">${n.projNo?'<b>'+esc(n.projNo)+'</b>':''}${n.ts?new Date(n.ts).toLocaleString('th-TH',{day:'numeric',month:'short',year:'2-digit',hour:'2-digit',minute:'2-digit'}):''}</div></div><span class="h7-cv">›</span></div>`).join('')
+      +'<button class="h7-all" onclick="openNotifs()">ดูการแจ้งเตือนทั้งหมด ›</button>';}
+  const T=TASKS||[];
+  if(!T.length)return '<div class="h7-emp">ตอนนี้ไม่มีงานที่ต้องทำ เมื่อถึงคิวคุณ งานจะขึ้นที่นี่และแจ้งที่กระดิ่ง</div>';
+  return T.map((t,i)=>{const c=(t.bad||(t.age>=14))?'r':(t.age>=7?'a':'b');const age=(t.age==null||t.age<0)?'งานใหม่':(t.age===0?'วันนี้':'ค้าง '+t.age+' วัน');
+    return `<div class="h7-tr"><div class="h7-ti">${h7i('doc')}</div><div class="h7-tm"><div class="h7-tt">${esc(t.what)}</div><div class="h7-ts">${t.no?'<b>'+esc(t.no)+'</b>':''}${esc(t.name||'')}</div></div><span class="h7-pl ${c}">${age}</span><button class="h7-go tk-go" onclick="runTask(${i})">ทำเลย</button></div>`;}).join('');}
+function h7Mine(){let h=false,c=false;(DB.projects||[]).forEach(p=>{if(isClosed(p))return;if(isHeadOf(p))h=true;if(isCoordOf(p))c=true;});return {h:h,c:c};}   // v42.58: บทบาทในโครงการ แยกจากตำแหน่ง
+function h7Tiles(){const a=navAllow(),m=h7Mine(),used={},G=[];
+  const T={recv:['cash','บันทึกรับเงิน',"FIN_TYPE='รับโอนจาก Sponsor';go('fin');setTimeout(finDir,60)",'fin'],int:['coin','บันทึกดอกเบี้ยรับ',"FIN_TYPE='ดอกเบี้ยรับ';go('fin');setTimeout(finDir,60)",'fin'],bank:['bank','ทะเบียนบัญชีธนาคาร',"go('bank')",'bank'],loan:['card','เงินยืมรองจ่าย',"go('loan')",'loan'],
+    cn:['card','บันทึกรหัสและบัญชี',"go('cuerpnew')",'cuerpnew'],cu:['refresh','ปรับใน CUERP ตามมติ',"go('cuerpupd')",'cuerpupd'],reg:['reg','ทะเบียนโครงการ',"go('reg')",'reg'],rep:['chart','รายงาน',"go('report')",'report'],meet:['cal','ปฏิทินประชุม',"go('meetings')",'meetings'],ag:['doc','วาระการประชุม',"go('agenda')",'agenda'],
+    rq:['swap','คำขอเปลี่ยนแปลง',"go('rqmenu')",'rqmenu'],rqh:['swap','ยื่นคำขอเปลี่ยนแปลง',"go('rqmenu')",'rqmenu'],prop:['plus','เสนอโครงการใหม่',"go('proposal','new')",'proposal'],close:['flag','ขอปิดโครงการ',"go('close')",'close']};
+  const grp=(title,keys,cls)=>{const L=keys.map(k=>T[k]).filter(t=>t&&a.includes(t[3])&&!used[t[2]]);if(!L.length)return;L.forEach(t=>{used[t[2]]=1;});
+    G.push(`<div class="h7-qg"><div class="h7-ql">${title}</div><div class="h7-qw n${L.length}">${L.map(t=>`<button class="h7-qa${cls}" onclick="${t[2]}"><span class="h7-qi">${h7i(t[0])}</span><b>${t[1]}</b></button>`).join('')}</div></div>`);};
+  const JOB={finance:['recv','int','bank'],policy:['cn','cu','reg'],exec:['rep','meet','reg'],admin:['ag','rq','meet']}[ROLE];
+  if(JOB)grp('งานประจำของฉัน',JOB,'');
+  if(m.h)grp('โครงการที่ฉันเป็นหัวหน้า',['prop','rqh','close'],' nv');
+  if(m.c)grp('โครงการที่ฉันประสานงาน',['recv','loan','bank'],' nv');
+  if(!JOB&&!m.h&&!m.c)grp('เริ่มต้นใช้งาน',['prop','reg'],'');
+  return G.join('');}
+function h7NearBox(near){const L=near.slice(0,5);
+  const rows=L.length?L.map(o=>{const p=o.p,pl=h7Pill(o.n);let bal='';try{bal=fmt2(calc(p).cash);}catch(e){}
+    return `<div class="h7-nc clk" onclick="go('reg','${esc(p.projNo)}')"><div class="h7-nct"><b>${esc(p.projNo)}</b><span class="h7-dl ${pl[0]}">${pl[1]}</span><span class="h7-cv">›</span></div><div class="h7-ncn">${esc(p.shortName||p.fullName||'')}</div><div class="h7-ncm"><div>${h7i('cal')}<p><span>${o.lbl}</span><b>${fmtDate(o.d)}</b></p></div><div>${h7i('bank')}<p><span>เงินคงเหลือ</span><b>${bal} บาท</b></p></div></div></div>`;}).join('')
+    :`<div class="h7-emp">ไม่มีโครงการที่${ROLE==='finance'?'ครบกำหนด':'สิ้นสุด'}ภายใน 60 วัน</div>`;
+  return `<div class="h7-p" id="h7near"><div class="h7-ph">โครงการใกล้ครบกำหนด<span class="h7-phs">ภายใน 60 วัน</span></div>${rows}${near.length>5?`<button class="h7-all" onclick="go('reg')">ดูอีก ${near.length-5} โครงการในทะเบียนโครงการ ›</button>`:''}</div>`;}
 function homeView(){
-  const T=myTasks();TASKS=T;
-  const nm=(CURRENT_USER&&(CURRENT_USER.name||CURRENT_USER.email))||'';
-  const q=[];
-  if((ROLE==='staff'||ROLE==='admin')&&(NAV[ROLE]||[]).includes('proposal'))q.push(`<button class="qa" onclick="go('proposal','new')"><b>＋</b>เขียนข้อเสนอโครงการใหม่</button>`);
-  if(can('record')&&(ROLE!=='staff'||(DB.projects||[]).some(p=>canRecord(p)&&!isClosed(p))))q.push(`<button class="qa" onclick="go('fin')"><b>฿</b>บันทึกรับ-จ่าย</button>`);
-  q.push(`<button class="qa" onclick="go('reg')"><b>⌕</b>ค้นหา / ดูโครงการ</button>`);
+  const T=myTasks();TASKS=T;try{topRender();}catch(e){}
+  if(!H7AN){const e=document.querySelector('.lk-an');if(e&&e.getAttribute('src')){H7AN=true;document.documentElement.style.setProperty('--h7an','url("'+e.getAttribute('src')+'")');if(e.naturalWidth&&e.naturalHeight)document.documentElement.style.setProperty('--h7anr',(e.naturalWidth/e.naturalHeight).toFixed(3));}}
+  const P=scopeProjects(DB.projects||[]),A=P.filter(p=>!isClosed(p)),near=h7Near(P),allow=navAllow();
+  const pend=A.filter(p=>(p.changeReqs||[]).some(r=>r.status==='รออนุมัติ')).length;
   let auBtn='';if(ROLE==='admin'){let _a=[];try{_a=auditRun();}catch(e){}const _e=_a.filter(x=>x.lv==='err').length;auBtn=`<button class="btn ${_e?'primary':'ghost'} au-btn" onclick="auditOpen()">✓ ตรวจความผิดปกติ${_a.length?` <span class="au-n ${_e?'err':'warn'}">${_a.length}</span>`:''}</button>`;}   // v42.15
-  const cards=T.map((t,i)=>{const cls=t.bad||(t.age>=14)?'bad':(t.age>=7?'warn':'');
-    const age=(t.age==null||t.age<0)?'':(t.age===0?'วันนี้':'ค้าง '+t.age+' วัน');
-    return `<div class="tk ${cls}"><div class="tk-m"><div class="tk-w">${esc(t.what)}</div><div class="tk-s"><b>${esc(t.no)}</b> · ${esc(t.name)}</div></div>${age?`<div class="tk-a">${age}</div>`:''}<button class="btn primary tk-go" onclick="runTask(${i})">ทำเลย →</button></div>`;}).join('');
-  return `<div class="home-h" style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap"><div><h1>สวัสดี ${esc(nm)}</h1><div class="desc">${esc(ROLE_TH[ROLE]||'')}</div></div>${auBtn}</div>
-<div class="home-sec"><h2>งานที่ต้องทำตอนนี้ ${T.length?`<span class="cnt">${T.length}</span>`:''}</h2>
-${T.length?cards:'<div class="tk-empty">✓ ตอนนี้ไม่มีงานที่ต้องทำ — เมื่อถึงคิวคุณ งานจะขึ้นที่นี่ และแจ้งที่กระดิ่ง</div>'}</div>`;
+  const K=[['folder',ROLE==='staff'?'โครงการของฉัน':'โครงการทั้งหมด',P.length,'โครงการ','p',"go('reg')"],['play','กำลังดำเนินการ',A.length,'โครงการ','n',"go('reg')"],['swap','คำขอรอมติ',pend,'รายการ','p',allow.includes('rqmenu')?"go('rqmenu')":"go('reg')"],['clock','ใกล้ครบกำหนด',near.length,'โครงการ','n','h7Scroll()'],['check','ปิดแล้ว',P.length-A.length,'โครงการ','g',"go('reg')"]];
+  const kh=K.map(k=>`<button type="button" class="h7-kp" onclick="${k[5]}"><span class="h7-ki ${k[4]}">${h7i(k[0])}</span><span><span class="h7-kl">${k[1]}</span><span class="h7-kv" style="display:block">${k[2]}<span>${k[3]}</span></span></span></button>`).join('');
+  if(!['task','proj','nf'].includes(HOME_TAB))HOME_TAB='task';
+  const tabs=[['task','doc','งานที่ต้องทำ ('+T.length+')'],['proj','folder',(ROLE==='staff'||h7Mine().h||h7Mine().c)?'โครงการของฉัน':'โครงการที่ดำเนินการ'],['nf','bell','แจ้งเตือนล่าสุด']].map(t=>`<button type="button" class="h7-tab${HOME_TAB===t[0]?' on':''}" data-t="${t[0]}" onclick="h7Tab('${t[0]}')">${h7i(t[1])}${t[2]}</button>`).join('');
+  return `<div class="home-h h7-hero"><div class="h7-ht"><h1>สวัสดี ${esc(h7First(CURRENT_USER))}</h1><p>${T.length?'มีงานรอคุณ '+T.length+' งาน':'ตอนนี้ไม่มีงานรอคุณ'}</p>${auBtn}</div><div class="h7-an"></div></div>
+<div class="h7-k">${kh}</div>
+<div class="h7-row"><div class="h7-p"><div class="h7-tabs">${tabs}</div><div id="h7body">${h7Body(HOME_TAB)}</div></div><div class="h7-side">${h7Tiles()}${h7NearBox(near)}</div></div>`;
 }
 function projAction(p,what){
   const no=p.projNo;what=String(what||'');
@@ -1800,8 +2085,8 @@ function myTurn(p,ns){if(!ns)return false;const wr=WHO_ROLE[ns.who];return wr===
 function nextBanner(p){
   const ns=nextStepHint(p);
   if(!ns)return isClosed(p)?`<div class="nb done no-print"><div><div class="nb-l">สถานะ</div><div class="nb-t">โครงการปิดเรียบร้อยแล้ว</div></div></div>`:`<div class="nb done no-print"><div><div class="nb-l">สถานะ</div><div class="nb-t">ไม่มีงานค้าง · อยู่ระหว่างดำเนินการ</div></div></div>`;
-  const mine=myTurn(p,ns);
-  return `<div class="nb ${mine?'mine':''} no-print"><div><div class="nb-l">${mine?'ถึงคิวคุณ':'ขั้นต่อไป'}</div><div class="nb-t">${mine?'':'<b>'+esc(ns.who)+'</b> — '}${esc(ns.what)}</div></div>${mine?`<button class="btn primary" onclick="runProj('${esc(p.projNo)}')">ทำเลย →</button>`:''}</div>`;
+  const mine=myTurn(p,ns);let sn='';try{const st=flowSt(p),cur=flowSteps().find(x=>st[x.k].s==='now');if(cur)sn='ขั้น '+(+cur.no)+' จาก 24 · ';}catch(e){}
+  return `<div class="nb ${mine?'mine':''} no-print"><div><div class="nb-l">${mine?'ถึงคิวคุณ':'ขั้นต่อไป'} · ${sn}${esc(ns.who)}</div><div class="nb-t">${esc(ns.what)}</div></div>${mine?`<button class="btn primary" onclick="runProj('${esc(p.projNo)}')">ไปทำขั้นนี้ ›</button>`:''}</div>`;
 }
 /* โครงการที่ต้องติดตาม: เกินกำหนดสิ้นสุด / ไม่มีความเคลื่อนไหวเกิน 30 วัน */
 function dashWatch(P){
@@ -1967,7 +2252,7 @@ function vFin(){
 <div class="fsec"><div class="fsec-t">รายการทางการเงิน</div>
 <div class="grid2">
 <div class="fld full" id="f-fProj"><label>โครงการ<span class="req">*</span></label>${acBox('fProj',pre,'fin','ค้นหา: เลขที่ · ชื่อ · หัวหน้าโครงการ')}<div class="err-msg">กรุณาเลือกโครงการ</div></div>
-<div class="fld"><label>ประเภทรายการ<span class="req">*</span></label><select id="fType" onchange="finDir()">${TXTYPES.map(t=>`<option value="${t.t}" ${e&&e.type===t.t?'selected':''}>${esc(txL(t.t))}</option>`).join('')}</select></div>
+<div class="fld"><label>ประเภทรายการ<span class="req">*</span></label><select id="fType" onchange="finDir()">${TXTYPES.map(t=>`<option value="${t.t}" ${(e?e.type===t.t:FIN_TYPE===t.t)?'selected':''}>${esc(txL(t.t))}</option>`).join('')}</select></div>
 <div class="fld"><label>วันที่<span class="req">*</span></label><input type="date" id="fDate" value="${e?esc(e.date):todayISO()}"></div>
 <div class="fld" id="f-fAmt"><label>จำนวนเงิน (บาท)<span class="req">*</span><span class="hint" id="dirHint"></span></label><input id="fAmt" class="money" inputmode="numeric" placeholder="0" value="${amt}"><div class="err-msg">กรุณากรอกจำนวนเงิน</div></div>
 <div class="fld" id="fCatWrap" style="display:none"><label>หมวดงบประมาณ<span class="req">*</span><span class="hint">ตามหมวดงบในแบบเสนอโครงการ</span></label><select id="fCat">${BUD_CATS.map(c=>`<option value="${c[0]}" ${e&&e.cat===c[0]?'selected':''}>${c[1]}</option>`).join('')}</select></div>
@@ -2002,7 +2287,7 @@ function saveTx(){
   { // v24: ตรวจความสมเหตุสมผลของวันที่และวงเงิน (เตือนให้ยืนยัน ไม่ปิดกั้น)
     const pv=DB.projects.find(x=>x.projNo===projNo);const dv=document.getElementById('fDate').value||'';
     if(dv&&isNaN(new Date(dv).getTime())){toast('รูปแบบวันที่ไม่ถูกต้อง','bad');return;}
-    const today=new Date().toISOString().slice(0,10);
+    const today=isoL(new Date());
     if(dv&&dv>today&&!confirm('วันที่รายการเป็นวันในอนาคต ('+fmtDate(dv)+') ยืนยันบันทึกหรือไม่?'))return;
     if(pv&&dv){const ps=pv.approvedStart||pv.startDate||'',pe=((pv.terms&&pv.terms.length&&pv.terms[pv.terms.length-1].end)||'')||pv.approvedEnd||pv.endDate||'';
       if((ps&&dv<ps)||(pe&&dv>pe)){if(!confirm('วันที่รายการอยู่นอกช่วงเวลาโครงการ ('+fmtDate(ps)+' – '+fmtDate(pe)+') ยืนยันบันทึกหรือไม่?'))return;}}
@@ -2020,7 +2305,7 @@ function saveTx(){
     if(!detail)detail=cn;
   }
   const rec={projNo,shortName:p?p.shortName:'',
-    date:document.getElementById('fDate').value||new Date().toISOString().slice(0,10),
+    date:document.getElementById('fDate').value||isoL(new Date()),
     type,cat,detail,docNo:(document.getElementById('fDoc').value||'').trim(),receiptNo:type==='รับโอนจาก Sponsor'?((document.getElementById('fRc')||{}).value||'').trim():'',
     in:dir==='in'?Math.round(amt*100)/100:0,out:dir==='out'?Math.round(amt*100)/100:0};
   if(FIN_EDIT){const i=DB.ledger.findIndex(x=>x.id===FIN_EDIT);rec.id=FIN_EDIT;DB.ledger[i]=rec;FIN_EDIT=null;logAct('แก้ไขการเงิน '+rec.projNo+' ('+rec.type+')');save();toast('บันทึกการแก้ไขแล้ว','ok');}
@@ -2080,7 +2365,7 @@ function nextStepHint(p){
   if(!stepDone(p,'bank'))return {who:'การเงิน',what:'เปิดบัญชีธนาคารและบันทึกในระบบ'};
   {const ha=holdPend(p).find(h=>h.kind==='approve');if(ha&&!(st.cuerp&&st.cuerp.done))return {who:'หัวหน้างาน',what:'แนบรายงานการประชุม'+(ha.meetingNo?' ครั้งที่ '+ha.meetingNo:'')+' แล้วกดแจ้งแผนและการเงิน (การเงินได้ Vendor แล้ว)'};}
   if(!(st.cuerp&&st.cuerp.done))return {who:'นโยบายและแผน',what:'ขอชุดงบประมาณและขึ้นงบใน CUERP'};   /* v42.13: ใบแจ้งหนี้ไม่บังคับ */
-  return {who:'ผู้ประสานงาน',what:'บันทึกรับ-จ่ายตามหมวดงบประมาณระหว่างดำเนินโครงการ'};
+  return {who:'ผู้ประสานงาน',what:'บันทึกรับ-จ่ายตามหมวดงบประมาณระหว่างดำเนินโครงการ',idle:true};   // v42.59: งานประจำระหว่างโครงการ ไม่นับเป็นงานค้าง
 }
 function openTimeline(no){
   const p=DB.projects.find(x=>x.projNo===no);if(!p)return;
@@ -2111,7 +2396,7 @@ function timelineBox(p){
     rows+='<div class="tl-i">'
       +'<div class="tl-dot" style="background:'+c+'"></div>'
       +'<div class="tl-c">'
-      +'<div class="tl-h"><b>'+e.title+'</b><span class="tl-d">'+fmtDate(new Date(e.at).toISOString().slice(0,10))+'</span></div>'
+      +'<div class="tl-h"><b>'+e.title+'</b><span class="tl-d">'+fmtDate(isoL(new Date(e.at)))+'</span></div>'
       +'<div class="tl-w">'+e.who+(e.detail?' · '+e.detail:'')+'</div>'
       +(gap!=null&&gap>0?'<div class="tl-g">ห่างจากขั้นก่อนหน้า '+gap+' วัน</div>':'')
       +'</div></div>';
@@ -2251,6 +2536,39 @@ let REGTAB='ov';
 const RX_LAB={pending:['ระหว่างขออนุมัติ','pend'],active:['อยู่ระหว่างดำเนินการ','act'],closing:['ระหว่างขอปิด','clo'],closed:['ปิดแล้ว','done']};
 function rxDays(p){if(!p||!p.endDate)return null;const e=new Date(p.endDate+'T00:00:00'),t=new Date();t.setHours(0,0,0,0);if(isNaN(e))return null;return Math.round((e-t)/86400000);}
 function regTab(t){REGTAB=t;document.querySelectorAll('#main .rx-pane').forEach(e=>e.classList.toggle('on',e.dataset.t===t));document.querySelectorAll('#main .rx-tab').forEach(e=>e.classList.toggle('on',e.dataset.t===t));}
+/* v42.56: หน้าโครงการ — แถบเดินทางแถบเดียว + เมนูจัดการโครงการตามหน้าที่ */
+function projSeg(p){if(!p||!canView(p.projNo))return '';let L=regOrder();let i=L.findIndex(x=>x.projNo===p.projNo);if(i<0){L=(scopeProjects(DB.projects||[])||[]).slice().sort((a,b)=>String(b.projNo||'').localeCompare(String(a.projNo||'')));i=L.findIndex(x=>x.projNo===p.projNo);}
+  if(i<0||L.length<2)return '';const pv=L[(i-1+L.length)%L.length],nx=L[(i+1)%L.length];
+  return `<div class="rx-seg"><button onclick="go('reg','${esc(pv.projNo)}');window.scrollTo(0,0)" title="${esc(pv.projNo)} · ${esc(pv.shortName||pv.fullName||'')}">‹ ก่อนหน้า</button><span>${i+1} / ${L.length}</span><button onclick="go('reg','${esc(nx.projNo)}');window.scrollTo(0,0)" title="${esc(nx.projNo)} · ${esc(nx.shortName||nx.fullName||'')}">ถัดไป ›</button></div>`;}
+let FIN_TYPE='';
+function projMenuItems(p){const no=esc(p.projNo),A=ROLE==='admin',H=A||isHeadOf(p),cl=isClosed(p),st=String(p.status||''),G=[];
+  const it=(t,f,x)=>`<button type="button" class="pm-i${x?' '+x:''}" onclick="pmClose();${f}">${t}</button>`;
+  const g1=[];if(A)g1.push(it('แก้ไขข้อมูลโครงการ',`editProject('${no}')`));if(H&&!cl)g1.push(it('กำหนดผู้เกี่ยวข้อง',`assignCoord('${no}')`));
+  if(H&&!cl&&st.indexOf('รอปิด')!==0&&!(p.ext&&p.ext.terminated))g1.push(it('ยื่นคำขอเปลี่ยนแปลง',`go('rqmenu','${no}')`));
+  if(A&&!(p.changeReqs||[]).some(r=>r.status==='รออนุมัติ'))g1.push(it('บันทึกมติ (โครงการเดิม)',`openRenew('${no}')`));
+  if(g1.length)G.push(['แก้ไขข้อมูล',g1]);
+  const g2=[],F=ROLE==='finance'||A;
+  if(canRecord(p)&&(!cl||F))g2.push(it('บันทึกรับเงิน',`FIN_PROJ='${no}';FIN_TYPE='รับโอนจาก Sponsor';go('fin');setTimeout(finDir,60)`));
+  if(F)g2.push(it('บันทึกดอกเบี้ยรับ',`FIN_PROJ='${no}';FIN_TYPE='ดอกเบี้ยรับ';go('fin');setTimeout(finDir,60)`));
+  if(F||isHeadOf(p)||isCoordOf(p))g2.push(it('ทะเบียนบัญชีธนาคาร',`go('bank','${no}')`));
+  if(ROLE==='finance'&&!cl)g2.push(it('บันทึกอนุมัติขยายเวลาเบิกจ่าย',`openDisb('${no}')`));
+  if(g2.length)G.push(['การเงิน',g2]);
+  const g3=[];if(p.pdfUrl||p.pdfData)g3.push(it('ไฟล์แนบ',`viewPdf('${no}')`));
+  {const _pr=p.fromProposal&&(DB.proposals||[]).find(x=>x.id===p.fromProposal);if(_pr&&_pr.quoteFileId)g3.push(it('ใบเสนอราคา',`qfOpenId('${esc(_pr.quoteFileId)}')`));else if(safeUrl(p.quoteUrl))g3.push(it('ใบเสนอราคา',`window.open('${esc(safeUrl(p.quoteUrl))}','_blank','noopener')`));}
+  g3.push(it('พิมพ์ข้อมูลโครงการ','window.print()'));g3.push(it('งบรายรับ-รายจ่าย',`doPrint(incExpReport('${no}'),ptitle('${no}','งบรายรับ-รายจ่าย'))`));
+  if(H)g3.push(it('รายงานผลการดำเนินงาน',`doPrint(resultReport('${no}'),ptitle('${no}','รายงานผลการดำเนินงาน'))`));
+  if(H&&st==='ปิดแล้ว')g3.push(it('รายงานปิดโครงการ',`doPrint(closeReport('${no}'),ptitle('${no}','รายงานปิดโครงการ'))`));
+  G.push(['เอกสารและพิมพ์',g3]);
+  const g4=[];if(H&&st==='ยังไม่ปิดโครงการ')g4.push(it('ขอปิดโครงการ',`askClose('${no}')`));
+  if(H&&st==='รอปิด (เสนอ คก.)'){g4.push(it('แก้ผลการดำเนินงาน',`askClose('${no}')`));if(A)g4.push(it('ปิดโครงการ (หลังคณะกรรมการอนุมัติ)',`closeProject('${no}')`));}
+  if(A&&st==='ปิดแล้ว')g4.push(it('เปิดโครงการอีกครั้ง',`reopenProject('${no}')`));
+  if(A)g4.push(it('ลบโครงการ',`delProject('${no}')`,'del'));
+  if(g4.length)G.push(['ปิดโครงการ',g4]);
+  return G;}
+function projMenu(p){const G=projMenuItems(p);return `<div class="pm no-print"><button type="button" class="pm-b" onclick="event.stopPropagation();this.parentNode.classList.toggle('open')">จัดการโครงการ <i></i></button><div class="pm-d">${G.map(g=>`<div class="pm-g">${g[0]}</div>${g[1].join('')}`).join('<hr>')}</div></div>`;}
+function pmClose(){document.querySelectorAll('.pm.open').forEach(x=>x.classList.remove('open'));}
+document.addEventListener('click',e=>{if(!e.target.closest||!e.target.closest('.pm'))pmClose();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')pmClose();});
 function projPrev(p){let L=regOrder();let i=L.findIndex(x=>x.projNo===p.projNo);if(i<0||L.length<2)return '';const pv=L[(i-1+L.length)%L.length];
   return `<button class="btn ghost sm" onclick="go('reg','${esc(pv.projNo)}');window.scrollTo(0,0)" title="${esc(pv.projNo)}">← ก่อนหน้า</button>`;}
 function regList(){
@@ -2314,7 +2632,7 @@ ${p?`<div class="no-print" style="min-width:300px;max-width:400px;width:100%">${
   return sel+regList();
 }
 function vRegDetail(p){
-  const sel=`<div class="rx-bc no-print"><button class="rx-back" onclick="REGSEL=null;render()"><span class="rx-arr">‹</span>ทะเบียนโครงการ</button><div class="rx-search">${acBox('regSel',REGSEL,'reg','ค้นหาโครงการอื่น: เลขที่ · ชื่อ · หัวหน้าโครงการ')}</div></div>`;
+  const sel=`<div class="rx-nb no-print"><button class="rx-nbb" onclick="REGSEL=null;render()">‹ กลับไปทะเบียนโครงการ</button><div class="rx-search">${acBox('regSel',REGSEL,'reg','ค้นหาโครงการอื่น — เลขที่ ชื่อ หรือหัวหน้าโครงการ')}</div>${projSeg(p)}</div>`;
   if(!canView(p.projNo))return sel+`<div class="panel"><div class="empty"><div class="big"></div>คุณไม่มีสิทธิ์เข้าถึงโครงการนี้<br><span style="font-size:13px">หัวหน้าโครงการ/ผู้ประสานงานเห็นได้เฉพาะโครงการของตน</span></div></div>`;
   const c=calc(p);
   const ri=(k,v)=>`<div class="ri"><span class="k">${k}</span><span class="v">${esc(v)||'—'}</span></div>`;
@@ -2338,7 +2656,7 @@ function vRegDetail(p){
 </div>
 <div class="rx-hero rx-${_k}">
 <div class="rx-top"><div class="rx-id"><span class="rx-no">${esc(p.projNo)}</span><span class="rx-st">${_lab[0]}</span></div>
-<div class="rx-nav no-print">${projPrev(p)}${projNav(p)}</div></div>
+${projMenu(p)}</div>
 <h2 class="rx-name">${esc(p.fullName||p.shortName)}</h2>
 <div class="rx-meta">
 <div><span>หัวหน้าโครงการ</span><b>${esc(personName(p.head)||p.head)||'—'}</b></div>
@@ -2346,13 +2664,7 @@ function vRegDetail(p){
 <div><span>ผู้สนับสนุน</span><b>${esc(p.sponsor)||'—'}</b></div>
 <div><span>ระยะเวลาโครงการ</span><b>${p.startDate?fmtDate(p.startDate):'—'} – ${p.endDate?fmtDate(p.endDate):'—'}</b></div>
 </div>
-<div class="rx-tools no-print">${ROLE==='admin'?`<button class="btn ghost sm" onclick="editProject('${esc(p.projNo)}')">แก้ไข</button>`:''}
-        ${(ROLE==='admin'||isHeadOf(p))?`<button class="btn ghost sm" onclick="assignCoord('${esc(p.projNo)}')">กำหนดผู้เกี่ยวข้อง</button>`:''}
-        ${(p.pdfUrl||p.pdfData)?`<button class="btn ghost sm" onclick="viewPdf('${esc(p.projNo)}')">ไฟล์แนบ</button>`:''}
-        ${(()=>{const _pr=p.fromProposal&&(DB.proposals||[]).find(x=>x.id===p.fromProposal);if(_pr&&_pr.quoteFileId)return `<button class="btn ghost sm" onclick="qfOpenId('${esc(_pr.quoteFileId)}')">ใบเสนอราคา</button>`;return safeUrl(p.quoteUrl)?`<a class="btn ghost sm" href="${esc(safeUrl(p.quoteUrl))}" target="_blank" rel="noopener">ใบเสนอราคา</a>`:'';})()}
-
-<button class="btn ghost sm" onclick="doPrint(incExpReport('${esc(p.projNo)}'),ptitle('${esc(p.projNo)}','งบรายรับ-รายจ่าย'))">งบรายรับ-รายจ่าย</button>
-<button class="btn ghost sm" onclick="window.print()">พิมพ์</button></div>
+${nextBanner(p)}
 </div>
 <div class="rx-kpi">
 ${tile('ประมาณการรายรับ',fmt(p.estRevenue),'บาท')}
@@ -2361,7 +2673,6 @@ ${tile('จ่ายแล้ว',fmt(c.expense),'รายจ่ายทุก
 ${tile('เงินคงเหลือ',fmt(c.cash),c.xfer?'โอนเป็นรายรับศูนย์แล้ว '+fmt(c.xfer):'ตามรายการรับ-จ่าย',c.cash<0?'neg':'net')}
 ${tile('วันสิ้นสุดโครงการ',p.endDate?fmtDate(p.endDate):'—',_dl==null||isClosed(p)?'':(_dl<0?`<span class="rx-d bad">เกินกำหนด ${-_dl} วัน</span>`:`<span class="rx-d ${_dl<=60?'warn':''}">เหลือ ${_dl} วัน</span>`))}
 </div>
-${nextBanner(p)}
 <div class="rx-tabs no-print">${tab('ov','ภาพรวม')}${tab('fin','การเงิน',c.n)}${tab('info','ข้อมูลโครงการ')}${tab('hist','ประวัติ',_nh||null)}</div>
 <div class="rx-pane${REGTAB==='ov'?' on':''}" data-t="ov">
   ${projPathHtml(p)}
@@ -2404,7 +2715,7 @@ ${c.xfer?`<div class="fin-row"><span>โอนเป็นรายรับศ�
 <div class="reg-grid g3">
         ${ri('ชื่อโครงการ (เต็ม)',p.fullName)}${ri('ชื่อย่อ (เอกสาร)',p.docShort||p.shortName)}${ri('หัวหน้าโครงการ',p.head)}
         ${ri('ผู้ประสานงาน',personName(p.coordinator))}${ri('วันที่อนุมัติ',fmtDate(p.approveDate))}
-        ${ri('ครั้งที่ประชุม',p.meetingNo)}${ri('วันที่สิ้นสุดโครงการ',fmtDate(p.endDate))}${ri('วันที่สุดท้ายเบิกจ่าย',fmtDate(p.disburseDate)+(p.disburseDate&&p.disburseDate<new Date().toISOString().slice(0,10)?' เลยกำหนด':''))}
+        ${ri('ครั้งที่ประชุม',p.meetingNo)}${ri('วันที่สิ้นสุดโครงการ',fmtDate(p.endDate))}${ri('วันที่สุดท้ายเบิกจ่าย',fmtDate(p.disburseDate)+(p.disburseDate&&p.disburseDate<isoL(new Date())?' เลยกำหนด':''))}
         ${ri('ระยะเวลา',p.period)}
 </div>
 <div class="reg-sub">ชุดงบประมาณ (CUERP)</div>
@@ -2449,8 +2760,7 @@ ${bgPanel(p,false)}
     const ci=p.closeInfo||{};const rets=Array.isArray(ci.returns)?ci.returns:[];const lr=rets[rets.length-1];let ban='';   // v41
     if(lr&&p.status==='ยังไม่ปิดโครงการ')ban=`<div class="dec-ban ret no-print" style="margin-top:12px"><div class="dec-ban-t">↩ คณะกรรมการส่งกลับคำขอปิดโครงการให้แก้ไข</div><div class="dec-ban-s">มติคณะกรรมการบริหาร ครั้งที่ ${esc(lr.meetingNo||'-')} วันที่ ${esc(fmtDate(lr.date))}</div><div class="dec-ban-n"><b>ข้อสังเกต:</b> ${esc(lr.note||'').replace(/\n/g,'<br>')}</div>${minLinks(lr.files)}${H?'<div class="dec-ban-h">แก้ไขแล้วกด <b>"ขอปิดโครงการ"</b> อีกครั้ง</div>':''}</div>`;
     if(p.status==='ปิดแล้ว'&&(ci.files||[]).length)ban=`<div class="no-print" style="margin-top:10px">${minLinks(ci.files)}</div>`;
-    if(!L.length&&!R.length)return ban;
-    return ban+`<div class="pact no-print"><div class="pact-l">${L.join('')}</div><div class="pact-r">${R.join('')}</div></div>`;})()}
+    return ban;})()}
 `;
 }
 /* v38.5: เลื่อนไปโครงการก่อนหน้า/ถัดไป ตามลำดับในหน้ารวม (ตัวกรองและคำค้นเดียวกัน) */
@@ -2821,7 +3131,7 @@ function doDisb(no){
   if(p.disburseDate&&d===p.disburseDate){toast('วันที่ใหม่ต้องไม่ตรงกับวันที่เดิม','bad');return;}
   const oldD=p.disburseDate||'';
   p.renewals=p.renewals||[];
-  p.renewals.push({date:ad||new Date().toISOString().slice(0,10),meetingNo:'',note:'ขยายเวลาเบิกจ่าย · หนังสือเลขที่ '+memo,
+  p.renewals.push({date:ad||isoL(new Date()),meetingNo:'',note:'ขยายเวลาเบิกจ่าย · หนังสือเลขที่ '+memo,
     changePeriod:false,changeBudget:false,changeDisburse:true,oldPeriod:p.period||'',newPeriod:p.period||'',
     oldRevenue:+p.estRevenue||0,newRevenue:+p.estRevenue||0,oldExpense:+p.estExpense||0,newExpense:+p.estExpense||0,
     oldDisburse:oldD,newDisburse:d,disbApproveDate:ad,disbMemoNo:memo,period:p.period||'',by:(CURRENT_USER&&CURRENT_USER.name)||''});
@@ -2842,7 +3152,7 @@ function changeReqPanel(p){
     :'<span class="badge" style="background:#e9f6ee;color:#2f7d54;border:1px solid #b7dfc6">เสร็จสมบูรณ์</span>';
   const rows=L.map((r,i)=>`<tr>
     <td style="text-align:center">${i+1}</td>
-    <td style="white-space:nowrap">${r.at?fmtDate(new Date(r.at).toISOString().slice(0,10)):'-'}</td>
+    <td style="white-space:nowrap">${r.at?fmtDate(isoL(new Date(r.at))):'-'}</td>
     <td><b>${esc(r.type)}</b><div style="font-size:12.5px;margin-top:2px;white-space:pre-line">${esc(r.detail||'')}</div>${crFileLinks(r)}${r.reason?`<div style="font-size:12px;color:var(--muted);margin-top:2px">เหตุผล: ${esc(r.reason)}</div>`:''}</td>
     <td>${esc(r.by||'')}</td>
     <td>${st(r.status)}${r.decision?`<div style="font-size:12px;margin-top:3px">มติครั้งที่ ${esc(r.decision.meetingNo||'-')} · ${r.decision.date?fmtDate(r.decision.date):'-'}</div>${(r.status==='ไม่อนุมัติ'&&r.decision.note)?`<div style="font-size:12px;margin-top:2px;color:#8a1616">เหตุผล: ${esc(r.decision.note)}</div>`:''}${minLinks(r.decision.files)}`:''}</td>
@@ -2915,7 +3225,7 @@ function openReqDecision(p,prop,hasBud,ri){
   if(K.includes('cancel'))vals+=`<div class="cr-h">ยกเลิกโครงการ</div><p style="font-size:13px;margin:0">อนุมัติแล้ว โครงการจะปิดในสถานะ "ยกเลิกโครงการ"</p>`;
   openModal(`<div class="mh">บันทึกมติคณะกรรมการ — ${esc(r.type)} · ${esc(p.projNo)}</div>
 <div class="fsec" style="padding:12px 14px"><div class="fsec-t" style="font-size:13px">1. คำขอจากหัวหน้าโครงการ</div>
-<div class="grid2"><div class="fld"><label>ผู้ขอ</label><input value="${esc(r.by||'')}" disabled ${ro}></div><div class="fld"><label>วันที่ยื่นคำขอ</label><input value="${r.at?fmtDate(new Date(r.at).toISOString().slice(0,10)):'-'}" disabled ${ro}></div></div>
+<div class="grid2"><div class="fld"><label>ผู้ขอ</label><input value="${esc(r.by||'')}" disabled ${ro}></div><div class="fld"><label>วันที่ยื่นคำขอ</label><input value="${r.at?fmtDate(isoL(new Date(r.at))):'-'}" disabled ${ro}></div></div>
 <div class="fld"><label>รายละเอียดที่ขอ</label><textarea rows="3" disabled ${ro}>${esc(r.detail||'')}</textarea></div>
 <div class="fld" style="margin:0"><label>เหตุผลประกอบ</label><textarea rows="2" disabled ${ro}>${esc(r.reason||'-')}</textarea></div>${crFileLinks(r)}
 </div>
@@ -3187,7 +3497,7 @@ const LC_RULES=`1) พระราชบัญญัติการจัดซ�
 const LC_SIGN_KEY='culac_lc_signers_v1';
 function lcK(r){return (r&&r.kind)||'claim';}
 function lcRows(no){return (DB.loans||[]).filter(x=>x.projNo===no&&lcK(x)==='claim').sort((a,b)=>(+a.seq||0)-(+b.seq||0));}
-function lcCan(p){return !!p&&ROLE!=='exec'&&(ROLE==='admin'||ROLE==='finance'||isHeadOf(p)||isCoordOf(p));}
+function lcCan(p){return !!p&&(ROLE==='admin'||isHeadOf(p)||isCoordOf(p));}   // v42.59: การเงินทำเงินยืมได้เมื่อเป็นหัวหน้าโครงการ/ผู้ประสานงานของโครงการนั้น
 function lcBudget(p){return {vendorId:p.vendorId||'',businessType:p.businessType||'',businessName:p.businessName||'',costCenter:p.costCenter||'',costName:p.costName||'',fund:p.fund||'',fundName:p.fundName||'',dutyZone:p.dutyZone||'',zoneName:p.zoneName||'',projName:p.fullName||p.shortName||'',head:personName(p.head)||''};}
 function lcBudgetOk(b){return !!(b&&b.costCenter&&b.fund&&b.dutyZone);}
 function lcSignPref(){try{return JSON.parse(localStorage.getItem(LC_SIGN_KEY)||'{}')||{};}catch(e){return {};}}
@@ -3264,7 +3574,7 @@ function lcOpenProj(no){LOANSEL=no;LC_LOAN=null;LC_TAB='exp';LC_PICK={};LC_PICKC
 function lcProjStat(p){const LL=lcLoans(p.projNo);let out=0,open=0,toClaim=0,toSend=0;
   LL.forEach(l=>{if(lcLoanClosed(l))return;open++;out+=(+l.out||0)-lcLoanCleared(l);toClaim+=lcExps(l).filter(x=>!x.claimId).length;toSend+=lcOfLoan(l).filter(c=>!lcRetOf(c)).length;});
   return {n:LL.length,open,out,toClaim,toSend};}
-function lcHome(){DB.loans=DB.loans||[];const wide=ROLE==='admin'||ROLE==='finance';
+function lcHome(){DB.loans=DB.loans||[];const wide=ROLE==='admin';
   let P=DB.projects.filter(p=>canView(p.projNo)&&lcCan(p)).map(p=>({p,st:lcProjStat(p)}));
   const total=P.length;if(wide&&!LC_ALL)P=P.filter(x=>x.st.n>0);
   const q=LC_Q.trim().toLowerCase();if(q)P=P.filter(x=>[x.p.projNo,x.p.fullName,x.p.shortName,personName(x.p.head)].join(' ').toLowerCase().includes(q));
@@ -3316,7 +3626,7 @@ ${rows||'<tr><td colspan="12">— ไม่มีเงินยืม —</td><
 function lcPickAll(on){const l=lcLoanOf(LC_LOAN);if(!l)return;lcExps(l).filter(x=>!x.claimId).forEach(x=>{LC_PICK[x.id]=on;});render();}
 function lcXOpen(id){const l=lcLoanOf(LC_LOAN);const p=l&&DB.projects.find(x=>x.projNo===l.projNo);if(!l||!lcCan(p))return;if(lcLoanClosed(l)){toast('เงินยืมนี้คืนครบแล้ว','bad');return;}
   const x=id?(DB.loans||[]).find(r=>r.id===id):null;if(x&&x.claimId){toast('รายการนี้อยู่ในใบเบิกแล้ว — เอาออกจากใบเบิกก่อนจึงแก้ได้','bad');return;}
-  LC_X=x?JSON.parse(JSON.stringify(x)):{id:lcNewId('LX'),kind:'exp',projNo:l.projNo,loanId:l.id,gl:'',desc:'',billNo:'',date:new Date().toISOString().slice(0,10),amount:'',vendor:'',claimId:'',_new:1};LC_EDIT=null;render();}
+  LC_X=x?JSON.parse(JSON.stringify(x)):{id:lcNewId('LX'),kind:'exp',projNo:l.projNo,loanId:l.id,gl:'',desc:'',billNo:'',date:isoL(new Date()),amount:'',vendor:'',claimId:'',_new:1};LC_EDIT=null;render();}
 function lcGlSel(p,e){const P=bgPool(p);const inT=P?[...new Set(P.L.filter(l=>l.gl).map(l=>l.gl))]:[];
   const nm=g=>GLN(g)||((P&&P.L.find(l=>l.gl===g))||{}).label||'';const o=g=>`<option value="${esc(g)}" ${e.gl===g?'selected':''}>${esc(g)}  ${esc(nm(g))}</option>`;
   const rest=GL_LIST.map(x=>x.c).filter(g=>!inT.includes(g));
@@ -3358,7 +3668,7 @@ function lcXDel(id){const x=(DB.loans||[]).find(r=>r.id===id);if(!x||lcK(x)!=='e
 function lcMake(){const l=lcLoanOf(LC_LOAN);const p=l&&DB.projects.find(x=>x.projNo===l.projNo);if(!l||!lcCan(p))return;
   const ids=lcExps(l).filter(x=>!x.claimId&&LC_PICK[x.id]).map(x=>x.id);if(!ids.length){toast('เลือกรายจ่ายอย่างน้อย 1 รายการ','bad');return;}
   const sp=lcSignPref(),seq=lcRows(p.projNo).reduce((m,x)=>Math.max(m,+x.seq||0),0)+1;
-  LC_EDIT={id:lcNewId('LC'),projNo:p.projNo,seq,no:p.projNo+'-'+seq,date:new Date().toISOString().slice(0,10),borrower:sp.borrower||'',debtNo:l.docNo||'',loanId:l.id,expIds:ids,keep:[],
+  LC_EDIT={id:lcNewId('LC'),projNo:p.projNo,seq,no:p.projNo+'-'+seq,date:isoL(new Date()),borrower:sp.borrower||'',debtNo:l.docNo||'',loanId:l.id,expIds:ids,keep:[],
     signers:{proc:sp.proc||'',recv:sp.recv||'',head:sp.head||'',dir:sp.dir||''},rules:'',budget:lcBudget(p),_new:1};LC_X=null;render();}
 function lcOpen(id){const r=(DB.loans||[]).find(x=>x.id===id&&lcK(x)==='claim');if(!r)return;const p=DB.projects.find(x=>x.projNo===r.projNo);if(!lcCan(p))return;
   if(lcRetOf(r)){toast('ใบเบิกนี้อยู่ในใบคืนเงินยืมแล้ว แก้ไม่ได้','bad');return;}
@@ -3411,7 +3721,7 @@ function lcRetOpen(type){const l=lcLoanOf(LC_LOAN);const p=l&&DB.projects.find(x
     ids=free.map(c=>c.id);const left=(+l.out||0)-lcLoanCleared(l)-free.reduce((s0,c)=>s0+lcTotal(c),0);
     if(left<0.005){toast('ใช้พอดีกับเงินยืม ไม่มีเงินต้องโอนคืน — ใช้ ส่งใช้เอกสาร แทน','bad');return;}}
   const seq=lcRets(l).reduce((m,x)=>Math.max(m,+x.seq||0),0)+1,sp=lcSignPref();
-  LC_RET={id:lcNewId('LR'),kind:'ret',type,projNo:l.projNo,loanId:l.id,seq,no:(l.docNo||p.projNo)+'-R'+String(seq).padStart(3,'0'),date:new Date().toISOString().slice(0,10),claimIds:ids,
+  LC_RET={id:lcNewId('LR'),kind:'ret',type,projNo:l.projNo,loanId:l.id,seq,no:(l.docNo||p.projNo)+'-R'+String(seq).padStart(3,'0'),date:isoL(new Date()),claimIds:ids,
     borrower:(lcOfLoan(l).find(c=>c.borrower)||{}).borrower||sp.borrower||'',signers:{fin:sp.fin||'',adm:sp.adm||'',dir:sp.dir||''}};LC_EDIT=null;render();}
 function lcRetCalc(t,l){const C=lcOfLoan(l).filter(c=>t.claimIds.includes(c.id));const a=lcR2(l.out),now=lcR2(C.reduce((s0,c)=>s0+lcTotal(c),0));
   const before=lcR2(lcOfLoan(l).filter(c=>{const r=lcRetOf(c);return r&&r.id!==t.id;}).reduce((s0,c)=>s0+lcTotal(c),0));const cum=lcR2(before+now);return {C,a,now,cum,diff:lcR2(a-cum)};}
@@ -3660,12 +3970,12 @@ function coordNotify(p,again){
   const _st=!stepDone(p,'vendor')?'การเงินขอเลข Vendor':!stepDone(p,'cuerp')?'แผนขอชุดงบประมาณ':'บันทึกการรับเงินและรายจ่าย';   // v42.40
   const _cm=email?{email:email,subj:subj,body:ebody,facts:[['หัวหน้าโครงการ',personName(p.head)||p.head||'-'],['ขณะนี้โครงการอยู่ที่',_st]],todoTitle:'สิ่งที่เจ้าหน้าที่ประสานงานต้องทำ',todo:['บันทึกการเงินของโครงการแทนหัวหน้าโครงการ\n'+(stepDone(p,'cuerp')?'ชุดงบประมาณพร้อมแล้ว เริ่มบันทึกได้เลย':'เริ่มได้เมื่อชุดงบประมาณพร้อม ระบบแจ้งทางอีเมล')+'\nทำตามขั้นที่ 03 ถึง 05 ในเส้นทางของงาน'],path:apPath(0),pathTitle:'เส้นทางของงาน',intro:''}:null;
   notify(c,'โครงการเลขที่ '+(p.projNo||'')+(again?' แจ้งเตือนอีกครั้ง — ท่านเป็นผู้ประสานงาน':' ได้รับมอบหมายเป็นผู้ประสานงาน'),'ท่านได้รับมอบหมายเป็นผู้ประสานงานโครงการ เลขที่ '+(p.projNo||'')+' "'+(p.fullName||'')+'"',p.projNo||'',_cm);
-  if(DB.meta.notifs[0])DB.meta.notifs[0].tag='coordmail:'+p.projNo+':'+new Date().toISOString().slice(0,10);
+  if(DB.meta.notifs[0])DB.meta.notifs[0].tag='coordmail:'+p.projNo+':'+isoL(new Date());
   return !!email;}
 function resendCoord(no){
   const p=DB.projects.find(x=>x.projNo===no);if(!p||!p.coordinator)return;
   if(ROLE!=='admin'&&!isHeadOf(p)){toast('ทำได้เฉพาะหัวหน้าโครงการของโครงการนี้','bad');return;}
-  const today=new Date().toISOString().slice(0,10);
+  const today=isoL(new Date());
   if((DB.meta.notifs||[]).some(x=>x.tag==='coordmail:'+no+':'+today)){toast('วันนี้ส่งแจ้งเตือนผู้ประสานงานโครงการนี้แล้ว ส่งได้อีกครั้งพรุ่งนี้','bad');return;}
   const ok=coordNotify(p,true);
   logAct('ส่งแจ้งเตือนผู้ประสานงานอีกครั้ง โครงการ '+no+' ('+personName(p.coordinator)+')');
@@ -3705,7 +4015,8 @@ function notify(to,title,body,projNo,mail){if(HOLD&&(to==='policy'||(to==='finan
 if(mail){try{Object.assign(mail,mailMeta(title,projNo));}catch(e){}}if(mail&&!mail.facts&&(to==='policy'||to==='finance')){try{const pj=(DB.projects||[]).find(x=>x.projNo===projNo);if(pj&&typeof hdCompose==='function'){const _f=HDF,_d=HD_PDOC,_l=HDL;HDF=[];HD_PDOC={};HDL='';const c=hdCompose(pj,to,'','',false);HDF=_f;HD_PDOC=_d;HDL=_l;Object.assign(mail,{facts:c.facts,todo:c.todo,after:'',intro:'',todoTitle:c.todoTitle,path:c.path,pathTitle:c.pathTitle});}}catch(e){}}   /* v42.12: อีเมลอัตโนมัติถึงแผน/การเงินจัดวางแบบเดียวกัน */DB.meta.notifs=DB.meta.notifs||[];DB.meta.notifs.unshift({id:'n'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),to:(to||''),title:title,body:body||'',projNo:projNo||'',ts:Date.now(),read:false,mail:mail||null,by:((CURRENT_USER&&CURRENT_USER.email)||'')});if((DB.meta.notifs.length)>300)DB.meta.notifs=DB.meta.notifs.slice(0,300);}
 function myKeys(){const u=CURRENT_USER||{};return [u.email,ROLE,u.coordName,u.vetName,u.headName,u.name].filter(Boolean).map(x=>(''+x).toLowerCase());}
 function nfByAdmin(n){const e=String(n&&n.by||'').toLowerCase();return !!e&&((DB.meta.users||[]).some(u=>String(u.email||'').toLowerCase()===e&&u.role==='admin')||(CURRENT_USER&&ROLE==='admin'&&String(CURRENT_USER.email||'').toLowerCase()===e));}
-function myNotifs(){const k=myKeys();return (DB.meta.notifs||[]).filter(n=>{const to=(''+n.to).toLowerCase();if(to==='all'||to==='*')return true;if(k.includes(to))return true;const pp=splitPerson(n.to);return (pp.name&&k.includes(pp.name.toLowerCase()))||(pp.email&&k.includes(pp.email.toLowerCase()));});}
+function myNotifs(){const k=myKeys();return (DB.meta.notifs||[]).filter(n=>{if(ROLE!=='admin'&&n.tag&&String(n.tag).indexOf('backup:')===0)return false;   // v42.59
+const to=(''+n.to).toLowerCase();if(to==='all'||to==='*')return true;if(k.includes(to))return true;const pp=splitPerson(n.to);return (pp.name&&k.includes(pp.name.toLowerCase()))||(pp.email&&k.includes(pp.email.toLowerCase()));});}
 function unreadN(){return myNotifs().filter(n=>!n.read).length;}
 let LAST_UNREAD=null;
 function updNotifBell(){const b=document.getElementById('notifDot');if(!b)return;const c=unreadN();
@@ -3887,7 +4198,7 @@ function lastActivityAt(p){try{const E=projTimeline(p);let t=E.length?E[E.length
 function daysSince(t){return t?Math.floor((Date.now()-t)/86400000):null;}
 function myTasks(){
   const out=[];if(!ROLE)return out;const me=(CURRENT_USER&&CURRENT_USER.email)||'';
-  const todayISO=new Date().toISOString().slice(0,10);
+  const todayISO=isoL(new Date());
   // (1) ข้อเสนอโครงการ
   (DB.proposals||[]).forEach(pr=>{
     if(ROLE==='admin'&&pr.status==='ยื่นขออนุมัติ')out.push({no:pr.projNo||'ข้อเสนอ',name:pr.projName||'',what:'พิจารณาแบบเสนอ แล้วบันทึกมติ (อนุมัติ / ส่งกลับแก้ไข / ไม่อนุมัติ)'+((+pr.round||0)>1?' · ยื่นครั้งที่ '+(+pr.round):''),sub:'ยื่นโดย '+(pr.headName||pr.headUser||''),age:daysSince(tlDate(pr.submitDate)),view:'proposal',arg:pr.id});
@@ -3902,7 +4213,7 @@ function myTasks(){
     const ns=nextStepHint(p);const age=daysSince(lastActivityAt(p));
     const legacy=(legacyProj(p)&&!(p.steps&&Object.values(p.steps).some(x=>x&&x.done&&!x.src)));   // v42: โครงการเดิม (รวมที่มีแบบฟอร์มย่อ/ข้อมูลนำเข้า) ไม่ไล่ขั้นตอนย้อนหลัง   // โครงการเดิมก่อนใช้ระบบ: ไม่ไล่ขั้นตอนย้อนหลัง
     const wr=ns?WHO_ROLE[ns.who]:'';
-    const mine=!legacy&&ns&&(wr===ROLE||(wr==='head'&&isHeadOf(p))||(wr==='coord'&&(isCoordOf(p)||(isHeadOf(p)&&!p.coordinator))));
+    const mine=!legacy&&ns&&!ns.idle&&(wr===ROLE||(wr==='head'&&isHeadOf(p))||(wr==='coord'&&(isCoordOf(p)||(isHeadOf(p)&&!p.coordinator))));
     if(mine)out.push({no:p.projNo,name:p.shortName||p.fullName||'',what:ns.what,sub:'ขั้นถัดไปของโครงการ',age:age,view:'reg',arg:p.projNo});
     const end=p.endDate||'';
     if(end&&end<todayISO&&(isHeadOf(p)||ROLE==='admin')&&String(p.status||'').indexOf('รอปิด')!==0&&!(ns&&WHO_ROLE[ns.who]===ROLE&&/ปิด/.test(ns.what)))
@@ -4252,7 +4563,7 @@ function tlFiscalFill(target){
 function tlAdd(){const prev=TL.terms.length?TL.terms[TL.terms.length-1].end:TL.approved.end;const st=prev?addDays(prev,1):'';TL.terms.push({approveDate:'',meetingNo:'',start:st,end:'',disburse:''});renderTL();}
 function tlDel(i){TL.terms.splice(i,1);renderTL();}
 function renderTL(){const b=document.getElementById('tlBox');if(b)b.innerHTML=tlTable();}
-function addDays(iso,n){const d=new Date(iso+'T00:00:00');d.setDate(d.getDate()+n);return d.toISOString().slice(0,10);}
+function addDays(iso,n){const d=new Date(iso+'T00:00:00');d.setDate(d.getDate()+n);return isoL(d);}
 function tlDateRow(base,iso){const disb=iso.end?addMonths(iso.end,3):'';
   return `<div class="tl-dates">
 <div class="tl-dfield"><span class="tl-date-lbl">วันที่เริ่ม</span>${dmy(base+'s',iso.start,"tlSync()")}</div>
@@ -4655,7 +4966,7 @@ function manualUpTo(no,asOf){return tx(no).filter(x=>x.docNo!==CUM_DOC&&(!asOf||
 function impActMode(e){if(!e.proj||!e.act)return 'none';const cu=cumOf(e.proj.projNo),a=e.act.asOf||'';
   if(cu.asOf&&a&&a<cu.asOf)return 'older';if(cu.asOf&&a===cu.asOf&&Math.abs(cu.rev-e.act.rev)<0.005&&Math.abs(cu.exp-e.act.exp)<0.005)return 'same';
   if(manualUpTo(e.proj.projNo,a).length)return 'manual';return cu.rows.length?'replace':'new';}
-function cumApply(p,act){const no=p.projNo,asOf=act.asOf||new Date().toISOString().slice(0,10);const me=CURRENT_USER||{};
+function cumApply(p,act){const no=p.projNo,asOf=act.asOf||isoL(new Date());const me=CURRENT_USER||{};
   const gone=manualUpTo(no,asOf);
   if(gone.length){gone.forEach(x=>{x.void={at:Date.now(),by:me.name||me.email||'',note:'ยอดสะสมตาม CUERP ณ '+fmtDate(asOf)+' รวมรายการนี้แล้ว'};});logAct('ยกเลิกรายการกรอกเองที่ CUERP รวมไว้แล้ว '+no+' ('+gone.length+' รายการ): '+gone.map(x=>(x.date||'')+' '+txL(x.type)+' '+fmt2((+x.in||0)+(+x.out||0))).join(' | ').slice(0,700));}
   DB.ledger=DB.ledger.filter(x=>!(x.projNo===no&&x.docNo===CUM_DOC));
@@ -5123,7 +5434,7 @@ function approveRevision(id,idx){
   if(ROLE!=='admin'){toast('อนุมัติได้เฉพาะผู้พัฒนา (หัวหน้างาน)','bad');return;}
   const pr=(DB.proposals||[]).find(x=>x.id===id);if(!pr)return;
   const rv=(pr.budgetRevisions||[])[idx];if(!rv||rv.status==='อนุมัติแล้ว')return;
-  const today=new Date().toISOString().slice(0,10);
+  const today=isoL(new Date());
   openModal(`<div class="mh">✓ อนุมัติการปรับปรุงโครงการ</div>
 <div class="call warn" style="background:#fdf4e6;border-left:4px solid #b9781a;border-radius:10px;padding:11px 14px;margin-bottom:14px;font-size:13px;color:#8a5a12">อนุมัติได้<b>เฉพาะเมื่อผ่านมติที่ประชุมคณะกรรมการบริหารแล้วเท่านั้น</b>— กรุณาพิมพ์เอกสารเปรียบเทียบเสนอที่ประชุมและได้รับอนุมัติก่อน</div>
 <div class="grid2">
@@ -5408,7 +5719,7 @@ function exportLog(){
     +'<table><tr><th>ลำดับ</th><th>วันเวลา</th><th>ผู้ทำรายการ</th><th>ตำแหน่ง</th><th>การกระทำ</th></tr>'+rows+'</table>'
     +'<p style="font-family:Sarabun;font-size:9pt;color:#000">ส่งออกเมื่อ '+new Date().toLocaleString('th-TH')+' · จำนวน '+log.length+' รายการ · สำหรับการตรวจสอบภายใน/สตง.</p></body></html>';
   const b=new Blob(['\ufeff'+html],{type:'application/vnd.ms-excel;charset=utf-8'});
-  const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='culac_activitylog_'+new Date().toISOString().slice(0,10)+'.xls';document.body.appendChild(a);a.click();a.remove();
+  const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='culac_activitylog_'+isoL(new Date())+'.xls';document.body.appendChild(a);a.click();a.remove();
   toast('ส่งออก Activity Log แล้ว','ok');
 }
 function exportUsers(){
@@ -5419,10 +5730,10 @@ function exportUsers(){
     +'<table><tr><th>ลำดับ</th><th>อีเมล (Login)</th><th>ชื่อ-นามสกุล</th><th>ตำแหน่งในระบบ</th><th>บทบาทในโครงการ (อัตโนมัติ)</th></tr>'+rows+'</table>'
     +'<p style="font-family:Sarabun;font-size:9pt;color:#000">ส่งออกเมื่อ '+new Date().toLocaleString('th-TH')+' · ไม่รวมรหัสผ่านเพื่อความปลอดภัย</p></body></html>';
   const b=new Blob(['\ufeff'+html],{type:'application/vnd.ms-excel;charset=utf-8'});
-  const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='culac_users_'+new Date().toISOString().slice(0,10)+'.xls';document.body.appendChild(a);a.click();a.remove();
+  const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='culac_users_'+isoL(new Date())+'.xls';document.body.appendChild(a);a.click();a.remove();
   toast('ส่งออกรายชื่อผู้ใช้แล้ว','ok');
 }
-function exportJSON(){DB.meta.lastExport=new Date().toISOString();save();const b=new Blob([JSON.stringify(DB,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='culac_tracking_'+new Date().toISOString().slice(0,10)+'.json';a.click();toast('ส่งออกแล้ว','ok');}
+function exportJSON(){DB.meta.lastExport=new Date().toISOString();save();const b=new Blob([JSON.stringify(DB,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='culac_tracking_'+isoL(new Date())+'.json';a.click();toast('ส่งออกแล้ว','ok');}
 function importJSON(e){const f=e.target.files[0];if(!f)return;
   if(!confirm('การนำเข้าจะทับข้อมูลปัจจุบันทั้งหมด (โครงการ/สมุด/แบบเสนอ)\nแนะนำให้กด "ส่งออก JSON" สำรองก่อน\n\nต้องการนำเข้าต่อหรือไม่?')){e.target.value='';return;}
   const r=new FileReader();r.onload=()=>{try{const d=JSON.parse(r.result);if(!d.projects||!d.ledger)throw new Error('โครงสร้างไม่ถูกต้อง');const _g=DB.meta&&DB.meta.gasUrl,_s=DB.meta&&DB.meta.secret;d.meta=d.meta||{};d.meta.gasUrl=_g||'';if(_s)d.meta.secret=_s;if(!Array.isArray(d.meta.users)||!d.meta.users.length)d.meta.users=DB.meta.users;normUsers(d.meta.users);d.projects.forEach(normProj);DB=d;{const me=CURRENT_USER&&(DB.meta.users||[]).find(x=>(x.email||'').toLowerCase()===(CURRENT_USER.email||'').toLowerCase());if(me){CURRENT_USER=me;ROLE=normRole(me.role);}}SYNC_SNAP=blankSnap();SYNC_SNAP.__pulled=true;persistSnap();logAct('นำเข้าข้อมูลจากไฟล์สำรอง');save();applyRole();render();if(cloudCfg()){clearTimeout(PUSH_T);cloudPush(true);}toast('นำเข้าข้อมูลแล้ว'+(cloudCfg()?' · กำลังส่งขึ้น Google Sheet':''),'ok');}catch(err){toast('นำเข้าไม่สำเร็จ: '+err.message,'bad');}};r.readAsText(f);e.target.value='';}
@@ -5728,10 +6039,10 @@ function checkReminders(){
     // (ข) เตือนสำรองข้อมูล — ถึงทุกคน (ถ้าไม่ได้ส่งออกเกิน 7 วัน)
     const last=DB.meta.lastExport?new Date(DB.meta.lastExport):null;
     const days=last?((Date.now()-last)/86400000):999;
-    if(days>=7){
+    if(days>=7&&ROLE==='admin'){   // v42.59: เตือนเฉพาะหัวหน้างาน
       if(!(DB.meta.notifs||[]).some(n=>n.tag&&n.tag.indexOf('backup:')===0&&!n.read)){
-        notify('all','ควรสำรองข้อมูล (Backup)','ยังไม่ได้สำรองข้อมูล'+(last?(' มา '+Math.floor(days)+' วัน'):' (ยังไม่เคยสำรอง)')+' — แนะนำให้ผู้พัฒนาส่งออก JSON เก็บไว้ (ตั้งค่า → สำรองข้อมูล)','');
-        if(DB.meta.notifs[0])DB.meta.notifs[0].tag='backup:'+new Date().toISOString().slice(0,10);
+        notify('admin','ควรสำรองข้อมูล (Backup)','ยังไม่ได้สำรองข้อมูล'+(last?(' มา '+Math.floor(days)+' วัน'):' (ยังไม่เคยสำรอง)')+' — แนะนำให้ผู้พัฒนาส่งออก JSON เก็บไว้ (ตั้งค่า → สำรองข้อมูล)','');
+        if(DB.meta.notifs[0])DB.meta.notifs[0].tag='backup:'+isoL(new Date());
       }
     }
   }catch(e){}
@@ -5787,7 +6098,7 @@ function hdUpload(inp){const f=inp.files&&inp.files[0];if(!f)return;inp.value=''
   rd.readAsDataURL(f);}
 /* mode: 'hold' = เรื่องที่รอแจ้ง (ของโครงการ/ของการประชุม) · 'free' = แจ้งเอง/แจ้งซ้ำ (เลือกผู้รับ แก้ข้อความได้) */
 /* v42.52: ดูย้อนหลังว่าแนบรายงานการประชุมแล้วหรือยัง + เปิดไฟล์ที่แนบ */
-function minIso(t){try{return new Date(+t).toISOString().slice(0,10);}catch(e){return '';}}
+function minIso(t){try{return isoL(new Date(+t));}catch(e){return '';}}
 function minAuto(p,h){return !h.sent&&!!h.minutesReady&&stepDone(p,'vendor');}   // แนบก่อน แล้วระบบส่งแผนเองตอนการเงินบันทึกเลข Vendor
 function minSt(h,p){if(h.sent)return {k:'done',t:'ส่งถึง '+holdRoles(h)+' แล้ว '+fmtDate(minIso(h.sent))};if(p&&minAuto(p,h)){const va=p.steps&&p.steps.vendor&&p.steps.vendor.at;return {k:'done',t:'ส่งถึง แผน แล้ว'+(va?' '+fmtDate(minIso(va)):'')+' (เมื่อได้เลข Vendor)'};}if(h.minutesReady)return {k:'memo',t:'แนบแล้ว รอการเงินบันทึกเลข Vendor'};return {k:'wait',t:'รอแนบรายงานการประชุม'};}
 function minFilesHtml(h){const L=/^https:\/\/[^\s"'<>]+$/.test(h.link||'')?`<a class="btn ghost sm" href="${esc(h.link)}" target="_blank" rel="noopener">เปิดลิงก์รายงานการประชุม</a>`:'';
@@ -5819,7 +6130,7 @@ function holdDlg(no,again,meet){if(ROLE!=='admin')return;HDF=[];
   const to=[...new Set(sug.map(x=>x.to))];const first=sug[0]||{title:'',body:''};
   HD={mode:'free',no:p.projNo,sug};
   openModal(`<div class="mh">แจ้งแผน/การเงิน — ${esc(p.projNo)}</div>
-  <div class="mt-h" style="margin:-4px 0 10px">${esc(p.shortName||p.fullName||'')}${last?' · แจ้งล่าสุด '+esc(fmtDate(new Date(last.sent).toISOString().slice(0,10))):''}</div>
+  <div class="mt-h" style="margin:-4px 0 10px">${esc(p.shortName||p.fullName||'')}${last?' · แจ้งล่าสุด '+esc(fmtDate(isoL(new Date(last.sent)))):''}</div>
   ${hdOldHtml(p)}
   <div class="fld"><label>แจ้งถึง <span class="req">*</span></label><div style="display:flex;gap:18px;padding-top:4px">
    <label style="font-weight:400;display:flex;gap:6px;align-items:center"><input type="checkbox" id="hd_pol" ${to.includes('policy')?'checked':''} style="width:18px;height:18px;min-height:0;margin:0"> เจ้าหน้าที่แผน</label>
@@ -6022,29 +6333,31 @@ function holdPanel42(m){if(ROLE!=='admin'||!m)return '';
   if(!P.length&&!S.length)return '';
   const tr=(x,act)=>`<tr><td>${pnm42(x.p)}</td><td>${esc(HOLD_KIND[x.h.kind]||'')}</td><td>${esc(holdRoles(x.h))}</td><td class="nowrap">${act}</td></tr>`;
   return `<div class="panel p42"><div class="panel-h"><h2>แจ้งแผนและการเงิน (หลังรายงานการประชุมเสร็จ)</h2>${P.some(x=>!x.h.minutesReady)?`<button class="btn primary sm" onclick="hmOpen('${esc(m.no)}')">รายงานการประชุมเสร็จแล้ว — แจ้งแผน/การเงิน (${P.filter(x=>!x.h.minutesReady).length})</button>`:''}</div>
-  ${tbl42(['โครงการ','มติ','แจ้งถึง',''],P.map(x=>tr(x,minAuto(x.p,x.h)?st42('ok','แจ้งแล้ว (เมื่อได้เลข Vendor)'):x.h.minutesReady?st42('ok','แนบแล้ว รอเลข Vendor'):st42('wait','รอแนบรายงาน'))).concat(S.map(x=>tr(x,st42('ok','แจ้งแล้ว '+fmtDate(new Date(x.h.sent).toISOString().slice(0,10)))+(x.h.resent&&x.h.resent.length?` <span class="mt-h">(ซ้ำ ${x.h.resent.length})</span>`:'')+` <button class="btn ghost sm" onclick="holdDlg('${esc(x.p.projNo)}',1)">แจ้งอีกครั้ง / แนบรายงาน</button>`))))}</div>`;}
+  ${tbl42(['โครงการ','มติ','แจ้งถึง',''],P.map(x=>tr(x,minAuto(x.p,x.h)?st42('ok','แจ้งแล้ว (เมื่อได้เลข Vendor)'):x.h.minutesReady?st42('ok','แนบแล้ว รอเลข Vendor'):st42('wait','รอแนบรายงาน'))).concat(S.map(x=>tr(x,st42('ok','แจ้งแล้ว '+fmtDate(isoL(new Date(x.h.sent))))+(x.h.resent&&x.h.resent.length?` <span class="mt-h">(ซ้ำ ${x.h.resent.length})</span>`:'')+` <button class="btn ghost sm" onclick="holdDlg('${esc(x.p.projNo)}',1)">แจ้งอีกครั้ง / แนบรายงาน</button>`))))}</div>`;}
 function weekTag(){const d=new Date();const onejan=new Date(d.getFullYear(),0,1);return d.getFullYear()+'w'+Math.ceil((((d-onejan)/86400000)+onejan.getDay()+1)/7);}
+function remTag(before,tag){const L=(DB.meta&&DB.meta.notifs)||[];for(let i=0;i<L.length&&i<4;i++){if(L[i]===before)break;L[i].tag=tag;}}   // v42.57: ติดแท็กทุกรายการที่เพิ่งสร้าง
+function remMine(p,role){if(ROLE!=='staff')return true;if(role==='head')return isHeadOf(p);if(role==='coord')return isCoordOf(p)||(!p.coordinator&&isHeadOf(p));return false;}   // v42.57: เจ้าหน้าที่สร้างแจ้งเตือนเฉพาะที่ถึงตัวเอง (เห็นแท็กของคนอื่นไม่ได้ จึงเคยแจ้งซ้ำ)
 function checkStale(){ // v26: งานค้างเกิน 7 วัน → แจ้งผู้รับผิดชอบสัปดาห์ละครั้ง · เกินกำหนดสิ้นสุดและยังไม่ปิด → แจ้งหัวหน้าโครงการ+หัวหน้างาน
   try{
-    const wk=weekTag();const todayISO=new Date().toISOString().slice(0,10);
+    const wk=weekTag();const todayISO=isoL(new Date());
     (DB.projects||[]).forEach(p=>{
       if(String(p.status||'').indexOf('ปิดแล้ว')===0)return;
       const ns=nextStepHint(p);const age=daysSince(lastActivityAt(p));
-      if(ns&&age!=null&&age>=7){
+      if(ns&&!ns.idle&&age!=null&&age>=7){
         const tag='stale:'+p.projNo+':'+wk;
         if(!(DB.meta.notifs||[]).some(n=>n.tag===tag)){
           const role=WHO_ROLE[ns.who];const to=role==='head'?p.head:role==='coord'?(p.coordinator||p.head):role;
-          if(to){notify(to,'โครงการเลขที่ '+(p.projNo||'')+' ค้างขั้นตอน '+age+' วัน','ขั้นถัดไป: '+ns.what+' (ผู้รับผิดชอบ: '+ns.who+') — ยังไม่มีความเคลื่อนไหวมา '+age+' วัน',p.projNo,null);if(DB.meta.notifs[0])DB.meta.notifs[0].tag=tag;}
+          if(to&&remMine(p,role)){notify(to,'โครงการเลขที่ '+(p.projNo||'')+' ค้างขั้นตอน '+age+' วัน','ขั้นถัดไป: '+ns.what+' (ผู้รับผิดชอบ: '+ns.who+') — ยังไม่มีความเคลื่อนไหวมา '+age+' วัน',p.projNo,null);if(DB.meta.notifs[0])DB.meta.notifs[0].tag=tag;}
         }
       }
       const end=p.endDate||'';
       if(end&&end<todayISO&&String(p.status||'').indexOf('รอปิด')!==0){
         const tag='overdue:'+p.projNo+':'+wk;
-        if(!(DB.meta.notifs||[]).some(n=>n.tag===tag)){
-          const over=daysSince(tlDate(end));const body='โครงการสิ้นสุดเมื่อ '+fmtDate(end)+' (เกินมา '+over+' วัน) และยังไม่ได้ขอปิดโครงการหรือขยายเวลา';
+        if(!(DB.meta.notifs||[]).some(n=>n.tag===tag)&&(ROLE!=='staff'||isHeadOf(p))){
+          const _b0=(DB.meta.notifs||[])[0];const over=daysSince(tlDate(end));const body='โครงการสิ้นสุดเมื่อ '+fmtDate(end)+' (เกินมา '+over+' วัน) และยังไม่ได้ขอปิดโครงการหรือขยายเวลา';
           if(p.head)notify(p.head,'โครงการเลขที่ '+(p.projNo||'')+' เกินกำหนดสิ้นสุด',body+' — กรุณาขอปิดโครงการ หรือยื่นขอขยายเวลาในระบบ',p.projNo,null);
           notify('admin','โครงการเลขที่ '+(p.projNo||'')+' เกินกำหนดสิ้นสุด',body,p.projNo,null);
-          if(DB.meta.notifs[0])DB.meta.notifs[0].tag=tag;
+          remTag(_b0,tag);
         }
       }
     });
@@ -6052,14 +6365,15 @@ function checkStale(){ // v26: งานค้างเกิน 7 วัน →
 }
 function checkExpiry(){
   const today=new Date();const soon=new Date();soon.setDate(today.getDate()+60);
-  const tISO=today.toISOString().slice(0,10), sISO=soon.toISOString().slice(0,10);
+  const tISO=isoL(today), sISO=isoL(soon);
   const cc=(DB.meta&&DB.meta.ccEmails)||'';
   (DB.projects||[]).forEach(p=>{
     if((p.status||'').indexOf('ปิด')===0)return;   // ข้ามโครงการที่ปิดแล้ว ("ปิดแล้ว"/"ปิดโครงการแล้ว")
     const end=p.endDate||'';if(!end||end<tISO||end>sISO)return;
     const tag='exp:'+p.projNo+':'+end;
     if((DB.meta.notifs||[]).some(n=>n.tag===tag))return; // แจ้งแล้ว
-    const days=Math.ceil((new Date(end)-today)/86400000);
+    if(ROLE==='staff'&&!isHeadOf(p)&&!isCoordOf(p))return;   // v42.57
+    const _b0=(DB.meta.notifs||[])[0];const days=h7Days(end);   // v42.57: นับวันแบบเดียวกับหน้าโครงการ
     const subj='แจ้งเตือน: โครงการ '+(p.projNo||'')+' ใกล้สิ้นสุด ('+fmtDate(end)+')';
     const ebody='เรียน หัวหน้าโครงการ/ผู้ประสานงาน\n\nโครงการ '+(p.projNo||'')+' "'+(p.fullName||'')+'"\nจะสิ้นสุดวันที่ '+fmtDate(end)+' (อีก '+days+' วัน)\n\nกรุณาพิจารณาดำเนินการปิดโครงการ หรือขออนุมัติขยายระยะเวลา\nหากต้องการขยายเวลา กรุณาเตรียมเอกสารเพื่อเสนอคณะกรรมการบริหารพิจารณาอนุมัติ\n\nศูนย์สัตว์ทดลอง จุฬาฯ';
     const hEmail=headEmailOf(p)||'', cEmail=coordEmailOf(p)||'';
@@ -6068,8 +6382,8 @@ function checkExpiry(){
     const body='โครงการจะสิ้นสุดวันที่ '+fmtDate(end)+' (อีก '+days+' วัน) — กรุณาพิจารณาปิดโครงการ หรือหากต้องการขยายเวลา กรุณาเตรียมเอกสารเพื่อเสนอคณะกรรมการบริหารพิจารณาอนุมัติ';
     if(p.head)notify(p.head,'โครงการเลขที่ '+(p.projNo||'')+' ⏰ ใกล้สิ้นสุด',body,p.projNo,mail);
     if(p.coordinator&&p.coordinator!==p.head)notify(p.coordinator,'โครงการเลขที่ '+(p.projNo||'')+' ⏰ ใกล้สิ้นสุด',body,p.projNo,p.head?null:mail);
-    // แท็กกันแจ้งซ้ำ (ติดกับ notif ล่าสุด)
-    if(DB.meta.notifs&&DB.meta.notifs[0])DB.meta.notifs[0].tag=tag;
+    // แท็กกันแจ้งซ้ำ (v42.57: ติดทุกรายการที่เพิ่งสร้าง ทั้งของหัวหน้าโครงการและผู้ประสานงาน)
+    remTag(_b0,tag);
   });
 }
 document.addEventListener('keydown',function(e){
@@ -6149,7 +6463,7 @@ function vRqMenu42(arg){
   const A=rqAll42().filter(x=>ROLE==='admin'||isHeadOf(x.p)||isCoordOf(x.p));
   const T={wait:A.filter(x=>x.r.status==='รออนุมัติ'),cuerp:A.filter(x=>x.r.status==='รอดำเนินการใน CUERP'),done:A.filter(x=>x.r.status!=='รออนุมัติ'&&x.r.status!=='รอดำเนินการใน CUERP')};
   const L=T[T42.rq]||[];
-  const rows=L.map(x=>`<tr><td>${pnm42(x.p)}</td><td><b>${esc(x.r.type)}</b><div style="font-size:12.5px;white-space:pre-line">${esc(x.r.detail||'')}</div>${crFileLinks(x.r)}</td><td class="nowrap">${x.r.at?fmtDate(new Date(x.r.at).toISOString().slice(0,10)):'-'}</td><td>${rqPill42(x.r.status)}${x.r.decision?`<div class="mt-h">มติครั้งที่ ${esc(x.r.decision.meetingNo||'-')}</div>`:''}</td><td class="nowrap">${ROLE==='admin'&&x.r.status==='รออนุมัติ'?`<button class="btn primary sm" onclick="openRenew('${esc(x.p.projNo)}',${x.i})">บันทึกมติ</button>`:''}<button class="btn ghost sm" onclick="doPrint(crReport('${esc(x.p.projNo)}',${x.i}))">พิมพ์คำขอ</button><button class="btn ghost sm" onclick="go('reg','${esc(x.p.projNo)}')">ดูโครงการ</button></td></tr>`);
+  const rows=L.map(x=>`<tr><td>${pnm42(x.p)}</td><td><b>${esc(x.r.type)}</b><div style="font-size:12.5px;white-space:pre-line">${esc(x.r.detail||'')}</div>${crFileLinks(x.r)}</td><td class="nowrap">${x.r.at?fmtDate(isoL(new Date(x.r.at))):'-'}</td><td>${rqPill42(x.r.status)}${x.r.decision?`<div class="mt-h">มติครั้งที่ ${esc(x.r.decision.meetingNo||'-')}</div>`:''}</td><td class="nowrap">${ROLE==='admin'&&x.r.status==='รออนุมัติ'?`<button class="btn primary sm" onclick="openRenew('${esc(x.p.projNo)}',${x.i})">บันทึกมติ</button>`:''}<button class="btn ghost sm" onclick="doPrint(crReport('${esc(x.p.projNo)}',${x.i}))">พิมพ์คำขอ</button><button class="btn ghost sm" onclick="go('reg','${esc(x.p.projNo)}')">ดูโครงการ</button></td></tr>`);
   const neu=rqPickBox42(sel,arg);
   return head42('คำขอเปลี่ยนแปลง','ช่วงที่ 2 ระหว่างดำเนินโครงการ · ยื่นต่อคณะกรรมการบริหาร และติดตามผล · ขอปิดโครงการอยู่ที่เมนู "ปิดโครงการ"')+
   `<div class="panel p42" id="rq42box"><div class="panel-h"><h2>ยื่นคำขอใหม่</h2></div>${neu}</div>
@@ -6177,7 +6491,7 @@ function vCuerpUpd42(){
   const P=(DB.projects||[]).filter(p=>p.pendingCuerp&&!holdWaiting(p));
   const cards=P.map(p=>`<div class="panel p42"><div class="panel-h"><h2>${esc(p.projNo)} · ${esc(p.shortName||p.fullName||'')}</h2>${(ROLE==='policy'||ROLE==='admin')?`<button class="btn primary sm" onclick="confirmCuerp('${esc(p.projNo)}')">✓ ทำใน CUERP แล้ว</button>`:''}</div>${cuerpWorkHtml(p)}</div>`).join('');
   const H=[];(DB.projects||[]).forEach(p=>(p.cuerpLog||[]).forEach(l=>H.push({p,l})));H.sort((a,b)=>(b.l.at||0)-(a.l.at||0));
-  const hr=H.slice(0,30).map(x=>`<tr><td class="nowrap">${x.l.at?fmtDate(new Date(x.l.at).toISOString().slice(0,10)):'-'}</td><td>${pnm42(x.p)}</td><td>${esc(x.l.label||'')}</td><td>${esc(x.l.by||'')}</td></tr>`);
+  const hr=H.slice(0,30).map(x=>`<tr><td class="nowrap">${x.l.at?fmtDate(isoL(new Date(x.l.at))):'-'}</td><td>${pnm42(x.p)}</td><td>${esc(x.l.label||'')}</td><td>${esc(x.l.by||'')}</td></tr>`);
   return head42('ปรับใน CUERP ตามมติ','รายการที่คณะกรรมการอนุมัติแล้ว รอเจ้าหน้าที่นโยบายและแผนปรับในระบบ CUERP แล้วกดยืนยัน · ระบบแจ้งหัวหน้าโครงการให้ทันที')+
   (cards||`<div class="panel p42"><div class="empty" style="padding:14px">ไม่มีรายการรอปรับใน CUERP</div></div>`)+
   `<div class="panel p42"><div class="panel-h"><h2>ยืนยันแล้วล่าสุด</h2></div>${tbl42(['วันที่','โครงการ','รายการ','ผู้ยืนยัน'],hr)}</div>`;}
@@ -6229,7 +6543,7 @@ function agendaPool42(){const A=[];
     if(String(p.status||'').indexOf('รอปิด')===0)A.push({k:'close',p,at:(p.closeInfo&&p.closeInfo.askAt)||0,meet:(p.closeInfo&&p.closeInfo.agendaMeet)||''});});
   return A.sort((a,b)=>(a.at||0)-(b.at||0));}
 function agendaMeetOf42(x){const M=meetActive42();if(x.meet&&M.some(m=>m.id===x.meet))return x.meet;
-  const sd=x.at?new Date(x.at).toISOString().slice(0,10):todayISO(),t=todayISO();
+  const sd=x.at?isoL(new Date(x.at)):todayISO(),t=todayISO();
   const m=M.find(m=>String(m.date)>=t&&(!m.cutoff||sd<=m.cutoff));return m?m.id:'';}
 function agenda42Items(m){return agendaPool42().filter(x=>agendaMeetOf42(x)===m.id);}
 function agKind42(x){return x.k==='prop'?'ข้อเสนอโครงการใหม่':x.k==='req'?'คำขอเปลี่ยนแปลง':'ขอปิดโครงการ';}
@@ -6252,7 +6566,7 @@ function vAgenda42(arg){
     if(x.k==='prop'){ttl=esc(x.pr.projName||'');sub='หัวหน้าโครงการ '+esc(x.pr.headName||'')+(x.pr.round>1?' · ยื่นครั้งที่ '+x.pr.round:'')+' · รายรับ '+fmt2(x.pr.budgetRevenue||0)+' บาท';key=x.pr.id;}
     else if(x.k==='req'){ttl=esc(x.p.projNo)+' '+esc(x.p.shortName||x.p.fullName||'')+' — '+esc(x.r.type);sub='<span style="white-space:pre-line">'+esc(x.r.detail||'')+'</span>';key=x.p.projNo;ri=x.ri;}
     else{ttl=esc(x.p.projNo)+' '+esc(x.p.shortName||x.p.fullName||'');sub='ผลการดำเนินงาน: '+esc((x.p.closeInfo&&x.p.closeInfo.resultNote)||'-');key=x.p.projNo;}
-    return `<div class="ag-item"><div style="font-weight:800;color:var(--pink-d)">${n}</div><div class="ag-b"><b>${ttl}</b><div class="mt-h">${sub}</div><div class="mt-h">ยื่นเมื่อ ${x.at?fmtDate(new Date(x.at).toISOString().slice(0,10)):'-'}</div>${x.k==='req'?crFileLinks(x.r):''}</div>
+    return `<div class="ag-item"><div style="font-weight:800;color:var(--pink-d)">${n}</div><div class="ag-b"><b>${ttl}</b><div class="mt-h">${sub}</div><div class="mt-h">ยื่นเมื่อ ${x.at?fmtDate(isoL(new Date(x.at))):'-'}</div>${x.k==='req'?crFileLinks(x.r):''}</div>
     <div class="ag-a no-print">${done?'':`<button class="btn primary sm" onclick="agDecide42('${x.k}','${esc(key)}',${ri===''?'undefined':ri})">บันทึกมติ</button><button class="btn ghost sm" onclick="agMove42('${x.k}','${esc(key)}',${ri===''?'undefined':ri})">เลื่อนไปครั้งถัดไป</button>`}</div></div>`;};
   const sec=(k,t)=>{const L=I.filter(x=>x.k===k);return L.length?`<div class="ag-sec">${t} (${L.length})</div>`+L.map((x,i)=>item(x,(k==='prop'?'4.1.':k==='req'?'4.2.':'4.3.')+(i+1))).join(''):'';};
   return head42('วาระการประชุม','เรื่องเพื่อพิจารณาของคณะกรรมการบริหาร · ระบบรวมให้อัตโนมัติจากเรื่องที่ยื่นก่อนวันปิดรับ · บันทึกมติจากหน้านี้ได้เลย (เติมครั้งที่/วันที่ประชุมให้)',
@@ -6285,8 +6599,8 @@ function rpt42Html(kind,fy,screen){
     const sum=`<table class="rpt-tbl" style="font-size:13px;max-width:520px"><tr><th>สถานะ</th><th class="r">จำนวน (โครงการ)</th></tr>${order.filter(k=>S[k]).map(k=>`<tr><td>${k}</td><td class="r">${S[k].length}</td></tr>`).join('')}<tr><td style="font-weight:700">รวม</td><td class="r" style="font-weight:700">${P.length}</td></tr></table>`;
     const att=['เกินกำหนด ยังไม่ปิด','ยุติแล้ว รอปิด','ใกล้สิ้นสุด (60 วัน)'].filter(k=>S[k]).map(k=>`<h3 class="rpt-h3">${k}</h3><table class="rpt-tbl" style="font-size:12.5px;table-layout:fixed;width:100%"><colgroup><col style="width:13%"><col style="width:52%"><col style="width:20%"><col style="width:15%"></colgroup><tr><th>เลขโครงการ</th><th>ชื่อโครงการ</th><th>หัวหน้าโครงการ</th><th>วันสิ้นสุด</th></tr>${S[k].map(p=>`<tr><td>${esc(p.projNo)}</td><td>${esc(p.fullName||p.shortName||'')}</td><td>${esc(personName(p.head)||'')}</td><td>${p.endDate?fmtDate(p.endDate):'-'}</td></tr>`).join('')}</table>`).join('');
     return `<div class="rpt" data-title="สรุปสถานะโครงการบริการวิชาการ">${rptHead('สรุปสถานะโครงการบริการวิชาการ','ข้อมูล ณ วันที่ '+fmtDate(todayISO()))}${sum}${att}${rptSign()}</div>`;}
-  if(kind==='req'){const A=[];P.forEach(p=>(p.changeReqs||[]).forEach(r=>{if(String(fy42(r.at?new Date(r.at).toISOString().slice(0,10):''))===String(fy))A.push({p,r});}));
-    const rows=A.map((x,i)=>`<tr><td>${i+1}</td><td>${esc(x.p.projNo)}</td><td>${esc(x.p.shortName||x.p.fullName||'')}</td><td>${esc(x.r.type)}</td><td>${x.r.at?fmtDate(new Date(x.r.at).toISOString().slice(0,10)):'-'}</td><td>${esc(x.r.status==='รออนุมัติ'?'รอพิจารณา':x.r.status==='ไม่อนุมัติ'?'ไม่อนุมัติ':'อนุมัติ')}</td><td>${x.r.decision?esc(x.r.decision.meetingNo||'')+(x.r.decision.date?' ('+fmtDate(x.r.decision.date)+')':''):'-'}</td></tr>`).join('');
+  if(kind==='req'){const A=[];P.forEach(p=>(p.changeReqs||[]).forEach(r=>{if(String(fy42(r.at?isoL(new Date(r.at)):''))===String(fy))A.push({p,r});}));
+    const rows=A.map((x,i)=>`<tr><td>${i+1}</td><td>${esc(x.p.projNo)}</td><td>${esc(x.p.shortName||x.p.fullName||'')}</td><td>${esc(x.r.type)}</td><td>${x.r.at?fmtDate(isoL(new Date(x.r.at))):'-'}</td><td>${esc(x.r.status==='รออนุมัติ'?'รอพิจารณา':x.r.status==='ไม่อนุมัติ'?'ไม่อนุมัติ':'อนุมัติ')}</td><td>${x.r.decision?esc(x.r.decision.meetingNo||'')+(x.r.decision.date?' ('+fmtDate(x.r.decision.date)+')':''):'-'}</td></tr>`).join('');
     return `<div class="rpt" data-orient="landscape" data-title="คำขอเปลี่ยนแปลงโครงการ ปีงบประมาณ ${esc(fy)}">${rptHead('คำขอเปลี่ยนแปลงโครงการและมติคณะกรรมการ','ปีงบประมาณ '+esc(fy)+' · '+A.length+' คำขอ')}<table class="rpt-tbl" style="font-size:12.5px;table-layout:fixed;width:100%"><colgroup><col style="width:4%"><col style="width:10%"><col style="width:30%"><col style="width:26%"><col style="width:10%"><col style="width:8%"><col style="width:12%"></colgroup><tr><th>#</th><th>เลขโครงการ</th><th>โครงการ</th><th>เรื่อง</th><th>ยื่นเมื่อ</th><th>ผล</th><th>มติครั้งที่</th></tr>${rows||'<tr><td colspan="7">— ไม่มีคำขอ —</td></tr>'}</table>${rptSign()}</div>`;}
   /* v42.18: ทะเบียนฉบับสมบูรณ์ — รหัส CUERP · ประมาณการ · รับจริง · จ่ายจริง · คงเหลือ · แยกตามปีงบประมาณ */
   const fyOf=p=>fy42(p.startDate||p.approveDate)||'';
@@ -6701,6 +7015,7 @@ function applyRole(){
   updNotifBell();
   if(!allow.includes(VIEW)){VIEW='dash';document.querySelectorAll('#nav button').forEach(x=>x.classList.toggle('on',x.dataset.v==='dash'));}
   tidyNavGroups();
+  try{topRender();}catch(e){}
 }
 function tidyNavGroups(){
   // ซ่อนหัวข้อกลุ่มที่ไม่มีเมนูแสดงอยู่ใต้มัน (ตามสิทธิ์ผู้ใช้)
