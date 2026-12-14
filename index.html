@@ -283,6 +283,20 @@ body.role-viewer .canedit{display:none!important}
 /* report / print document */
 #printArea{display:none}
 #printArea .rpt-tbl td,#printArea .rpt-tbl th{padding:5px 8px;line-height:1.45}
+/* v42.62: แบบคำขอเปลี่ยนแปลงโครงการ (รูปแบบบันทึก) */
+.cr-doc{font-size:14.5px}
+.cr-hd{text-align:center;border-bottom:2.5px solid var(--pink);padding-bottom:9px;margin-bottom:12px}
+.cr-hd-t{font-family:'Sarabun';font-weight:700;font-size:18px;color:var(--pink-d)}
+.cr-hd-s{font-size:13.5px;color:#000;margin-top:2px}
+.cr-ln{display:flex;font-size:14.5px;line-height:1.75}.cr-ln b{width:58px;flex:none}
+.cr-p{font-size:14.5px;line-height:1.7;margin:8px 0 0;text-indent:58px}
+.cr-det{font-size:14.5px;line-height:1.7;margin:5px 0 0;padding-left:58px}
+.rpt-tbl.cr-bud{font-size:12.5px;margin-top:10px}
+.rpt-tbl.cr-bud td,.rpt-tbl.cr-bud th,#printArea .rpt-tbl.cr-bud td,#printArea .rpt-tbl.cr-bud th{padding:2.5px 8px;line-height:1.32}
+.rpt-tbl.cr-bud th.cr-now{background:#f9dcea}.rpt-tbl.cr-bud td.cr-now{background:#fff7fb}
+.rpt-tbl.cr-bud .cr-thd{font-weight:600;font-size:11.5px;color:#000}
+.cr-sign{text-align:center;font-size:14px;line-height:1.7;margin-top:18px}
+.cr-dec{margin-top:18px;font-size:14px;line-height:1.7;border-top:1px solid #000;padding-top:8px}
 #printArea .rpt-logo{height:44px}
 .rpt{font-family:'Sarabun',sans-serif;color:#000;background:#fff;max-width:820px;margin:0 auto;padding:4px}
 .rpt-head{display:flex;align-items:center;gap:14px;border-bottom:2.5px solid var(--pink);padding-bottom:10px;margin-bottom:14px}
@@ -1096,11 +1110,11 @@ h1,.head h1{color:#0F2A5F!important;font-weight:800!important}
 <div class="nav-group">ช่วยเหลือ</div>
 <button data-v="flow"><svg class="ni" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="5" rx="1"/><rect x="14" y="10" width="7" height="5" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/><path d="M10 5.5h3a2 2 0 0 1 2 2V10M14 12.5h-3a2 2 0 0 0-2 2V16"/></svg>ผังงานระบบ</button>
 </nav>
-<div class="foot"><div id="clockBox" class="clock"></div><div id="roleBadge" style="margin-bottom:8px"></div><div id="syncBadge" style="margin-bottom:8px;font-size:12.5px"></div><span class="ver">v42.61</span></div>
+<div class="foot"><div id="clockBox" class="clock"></div><div id="roleBadge" style="margin-bottom:8px"></div><div id="syncBadge" style="margin-bottom:8px;font-size:12.5px"></div><span class="ver">v42.62</span></div>
 </aside>
 <button class="menu-toggle" onclick="toggleMenu()" aria-label="เปิดเมนู" aria-controls="side"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
 <div class="mainw"><header class="topbar no-print" id="topbar"><div class="tb-t">ระบบบริหารโครงการบริการวิชาการ</div><label class="tb-s"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="tbSearch" autocomplete="off" placeholder="ค้นหาเลขที่โครงการ ชื่อโครงการ หรือหัวหน้าโครงการ" onkeydown="if(event.key==='Enter')tbSearch(this.value)"></label><button class="help-btn" onclick="openHelp()" title="วิธีใช้หน้านี้ (กด ?)" aria-label="วิธีใช้หน้านี้">?</button>
-<button class="notif-btn" onclick="openNotifs()" title="การแจ้งเตือน" aria-label="การแจ้งเตือน"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#0F2A5F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span id="notifDot"></span></button><div class="tb-uw"><button class="tb-u" id="tbUser" type="button" onclick="tbMenu(event)"></button><div class="tb-m" id="tbMenu"></div></div></header><main class="main" id="main" tabindex="-1"></main><footer class="appfoot no-print"><span><b>ระบบบริหารโครงการบริการวิชาการ</b> v42.61 วันที่ 14 ธ.ค. 2569</span><span>ศูนย์สัตว์ทดลอง จุฬาลงกรณ์มหาวิทยาลัย (CULAC)</span></footer></div>
+<button class="notif-btn" onclick="openNotifs()" title="การแจ้งเตือน" aria-label="การแจ้งเตือน"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#0F2A5F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span id="notifDot"></span></button><div class="tb-uw"><button class="tb-u" id="tbUser" type="button" onclick="tbMenu(event)"></button><div class="tb-m" id="tbMenu"></div></div></header><main class="main" id="main" tabindex="-1"></main><footer class="appfoot no-print"><span><b>ระบบบริหารโครงการบริการวิชาการ</b> v42.62 วันที่ 14 ธ.ค. 2569</span><span>ศูนย์สัตว์ทดลอง จุฬาลงกรณ์มหาวิทยาลัย (CULAC)</span></footer></div>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="modal-scrim" id="modalScrim" onclick="closeModal()"></div>
@@ -3090,21 +3104,95 @@ function doChangeReq(no){
   logAct('ยื่นคำขอเปลี่ยนแปลง ('+ty+') โครงการ '+no);
   save();closeModal();render(no);updNotifBell();toast('ยื่นคำขอแล้ว · แจ้งหัวหน้างานแล้ว','ok');
 }
-/* v42.3: แบบคำขอเปลี่ยนแปลงโครงการ (พิมพ์จากข้อมูลที่ยื่น + ตราการยื่นทางระบบ) */
-function crReport(no,i){const p=(DB.projects||[]).find(x=>x.projNo===no);const r=p&&(p.changeReqs||[])[i];if(!r)return '';
-  const row=(k,v)=>`<tr><td class="k" style="width:28%">${k}</td><td>${v}</td></tr>`;
-  const F=r.files||{};const att=[F.memo?'บันทึกข้อความ':'',...(F.extra||[]).map((f,j)=>'เอกสารประกอบ '+(j+1)+(f.name?' ('+esc(f.name)+')':''))].filter(Boolean);
+/* v42.3: แบบคำขอเปลี่ยนแปลงโครงการ (พิมพ์จากข้อมูลที่ยื่น + ตราการยื่นทางระบบ)
+   v42.62: รูปแบบบันทึก เรียน/เรื่อง · ปรับงบประมาณเป็นตาราง อนุมัติ / ปรับครั้งที่ n / ขอปรับครั้งนี้ */
+function crThD(v){const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(String(v||''));return m?(+m[3])+' '+THMON[+m[2]-1]+' '+(+m[1]+543):String(v||'');}
+/* ลำดับงบของคำขอที่ i: งบที่อนุมัติครั้งแรก → งบหลังปรับแต่ละครั้งก่อนหน้า → งบที่ขอครั้งนี้ (คืน null ถ้าคำขอไม่มีข้อมูลตาราง) */
+function crBudStates(p,i){const r=(p.changeReqs||[])[i]||{},D=r.data||{};if(!Array.isArray(D.rev)||!D.cats)return null;
+  const side=k=>({rev:D.rev.map(x=>({label:x.label||'',amount:bnum(x[k])})),cats:Object.keys(D.cats).reduce((o,c)=>{o[c]=(D.cats[c]||[]).map(x=>({label:x.label||'',gl:x.gl||'',amount:bnum(x[k])}));return o;},{})});
+  const pr=(DB.proposals||[]).find(x=>x.id===p.fromProposal);
+  let RV=((pr&&pr.budgetRevisions)||[]).filter(v=>v&&v.changeBudget&&v.status==='อนุมัติแล้ว'&&v.oldBudget&&v.newBudget);
   const dec=r.decision;
-  return `<div class="rpt" data-title="คำขอเปลี่ยนแปลงโครงการ ${esc(no)}">${rptHead('แบบคำขอเปลี่ยนแปลงโครงการบริการวิชาการ','เสนอคณะกรรมการบริหาร')}
-<table class="rpt-tbl">${row('เลขที่โครงการ',esc(no))}${row('ชื่อโครงการ',esc(p.fullName||p.shortName||''))}${row('หัวหน้าโครงการ',esc(personName(p.head)||''))}${(()=>{const _rn=(p.renewals||[]).find(x=>x&&x.reqIndex===i);   /* v42.28: คำขอที่อนุมัติแล้ว → ใช้ค่าเดิมที่บันทึกไว้ตอนอนุมัติ */
-  const _per=_rn&&_rn.oldPeriod?_rn.oldPeriod:((p.startDate?fmtDate(p.startDate):'-')+' – '+(p.endDate?fmtDate(p.endDate):'-'));
-  const _rev=_rn&&_rn.oldRevenue!=null?+_rn.oldRevenue:(+p.estRevenue||0);
-  return row('ระยะเวลาเดิม',esc(_per))+row('ประมาณการรายรับเดิม',fmt2(_rev)+' บาท');})()}</table>
-<h3 class="rpt-h3">เรื่องที่ขอ: ${esc(r.type||'')}</h3><div style="white-space:pre-line;font-size:14px">${esc(r.detail||'')}</div>
-<h3 class="rpt-h3">เหตุผลความจำเป็น</h3><div style="white-space:pre-line;font-size:14px">${esc(r.reason||'-')}</div>
-${att.length?`<div style="margin-top:8px;font-size:14px"><b>สิ่งที่ส่งมาด้วย: </b>${att.join(' · ')}</div>`:''}
-<div style="text-align:center;margin-top:30px">${sysStamp(r.by,r.at,'หัวหน้าโครงการ')}</div>
-${dec&&r.status!=='รออนุมัติ'?`<div style="margin-top:18px;font-size:14px;border-top:1px solid #000;padding-top:8px"><b>มติคณะกรรมการบริหาร:</b> ${esc(r.status==='ไม่อนุมัติ'?'ไม่อนุมัติ':'อนุมัติ')} · ครั้งที่ ${esc(dec.meetingNo||'-')}${dec.date?' วันที่ '+esc(fmtDate(dec.date)):''}${dec.note?'<br>'+esc(dec.note):''}</div>`:''}
+  if(dec&&r.status!=='รออนุมัติ'){           // คำขอที่มีมติแล้ว → ไม่นับการปรับของคำขอนี้เองและครั้งหลังจากนี้
+    let k=RV.findIndex(v=>v.reqIndex===i);
+    if(k<0){const rn=(p.renewals||[]).find(x=>x&&x.reqIndex===i);if(rn)RV.forEach((v,j)=>{if(v.reqIndex==null&&v.date===rn.date&&(v.meetingNo||'')===(rn.meetingNo||''))k=j;});}
+    RV=k>=0?RV.slice(0,k):RV.filter(v=>!v.date||!dec.date||v.date<dec.date);
+  }
+  const apD=(pr&&pr.approveDate)||p.approveDate||'';
+  const S=[{h:'อนุมัติ',d:apD,B:RV.length?RV[0].oldBudget:side('old')}];
+  RV.forEach((v,j)=>S.push({h:'ปรับครั้งที่ '+(j+1),d:v.date||'',B:v.newBudget}));
+  S.push({h:'ขอปรับครั้งนี้',d:'',B:side('neu'),now:true});
+  return S;}
+/* ตารางงบหลายคอลัมน์ — โครงและรูปแบบแถวตาม revReportTable (เดิม / ขอปรับใหม่) */
+function crBudTable(S){const n=S.length,w=Math.min(19,Math.floor(62/n)),money=v=>fmt2(v||0);
+  const L=x=>x?(x.label||(x.gl?GLN(x.gl):'')):'';
+  const lab=get=>{for(let j=n-1;j>=0;j--){const t=L(get(S[j].B||{}));if(t)return t;}return '';};
+  const cells=(f,st)=>S.map(x=>`<td class="r${x.now?' cr-now':''}"${st?` style="${st}"`:''}>${f(x.B||{})}</td>`).join('');
+  const sumRev=b=>(b.rev||[]).reduce((a,r)=>a+bnum(r.amount),0);
+  const sumCat=(b,k)=>((b.cats&&b.cats[k])||[]).reduce((a,r)=>a+bnum(r.amount),0);
+  const sumExp=b=>BUD_CATS.reduce((a,x)=>a+sumCat(b,x[0]),0);
+  let h=`<table class="rpt-tbl cr-bud"><tr><th>รายละเอียด</th>${S.map(x=>`<th class="r${x.now?' cr-now':''}" style="width:${w}%">${esc(x.h)}${x.now?'':`<div class="cr-thd">(${x.d?esc(fmtDate(x.d)):'..............'})</div>`}</th>`).join('')}</tr>`;
+  h+=`<tr><td colspan="${n+1}" style="background:#faedf3;font-weight:600">ประมาณการรายรับ</td></tr>`;
+  const mr=Math.max(0,...S.map(x=>((x.B||{}).rev||[]).length));
+  for(let q=0;q<mr;q++)h+=`<tr><td style="padding-left:18px">${esc(lab(b=>(b.rev||[])[q]))||'-'}</td>${cells(b=>{const a=bnum(((b.rev||[])[q]||{}).amount);return a?money(a):'-';})}</tr>`;
+  h+=`<tr><td style="font-weight:700">รวมประมาณการรายรับ</td>${cells(b=>money(sumRev(b)),'font-weight:700')}</tr>`;
+  h+=`<tr><td colspan="${n+1}" style="background:#faedf3;font-weight:600">ประมาณการรายจ่าย</td></tr>`;
+  BUD_CATS.forEach((x,ci)=>{const k=x[0];
+    h+=`<tr><td style="font-weight:600">${x[1]}</td>${cells(b=>{const a=sumCat(b,k);return a?money(a):'-';},'font-weight:600')}</tr>`;
+    const mx=Math.max(0,...S.map(z=>(((z.B||{}).cats||{})[k]||[]).length));
+    for(let q=0;q<mx;q++){const it=b=>((b.cats||{})[k]||[])[q];
+      if(!S.some(z=>{const o=it(z.B||{});return o&&(L(o)||bnum(o.amount));}))continue;
+      h+=`<tr><td style="padding-left:26px">${(ci+1)}.${(q+1)} ${esc(lab(it))||'-'}</td>${cells(b=>{const a=bnum((it(b)||{}).amount);return a?money(a):'-';})}</tr>`;}});
+  h+=`<tr><td style="font-weight:700">รวมประมาณการรายจ่าย</td>${cells(b=>money(sumExp(b)),'font-weight:700')}</tr>`;
+  h+=`<tr><td style="font-weight:700;background:#eef6f0">ประมาณการรายรับเหนือรายจ่าย</td>${cells(b=>money(sumRev(b)-sumExp(b)),'font-weight:700;background:#eef6f0')}</tr>`;
+  return h+`</table>`;}
+function crReport(no,i){const p=(DB.projects||[]).find(x=>x.projNo===no);const r=p&&(p.changeReqs||[])[i];if(!r)return '';
+  const pr=(DB.proposals||[]).find(x=>x.id===p.fromProposal)||null;
+  const F=r.files||{};const att=[F.memo?'บันทึกข้อความ':'',...(F.extra||[]).map((f,j)=>'เอกสารประกอบ '+(j+1)+(f.name?' ('+esc(f.name)+')':''))].filter(Boolean);
+  const dec=r.decision,decided=!!dec&&r.status!=='รออนุมัติ',D=r.data||{},dots='....................';
+  const tyOf=q=>String(q.type||'เปลี่ยนแปลงโครงการ').split(' + ').join(' และ');const ty=tyOf(r);
+  const nm=String(p.fullName||p.shortName||'').trim(),pnm=/^โครงการ/.test(nm)?nm:'โครงการ'+nm;
+  /* มติอนุมัติโครงการครั้งแรก — ไม่มีข้อมูล เว้นเส้นประไว้กรอกเอง */
+  let apM=(pr&&pr.approveMeetingNo)||'',apD=(pr&&pr.approveDate)||'';
+  if(!apM&&!apD){apM=p.meetingNo||'';apD=p.approveDate||'';if((apM||apD)&&(p.renewals||[]).some(x=>x&&(x.date||'')===apD&&(x.meetingNo||'')===apM))apM=apD='';}
+  const meet=(m,d)=>'ในการประชุมครั้งที่ '+(m?esc(m):dots)+' เมื่อวันที่ '+(d?esc(crThD(d)):dots);
+  /* การเปลี่ยนแปลงที่เคยได้รับอนุมัติก่อนคำขอนี้ */
+  const prior=[];
+  (p.changeReqs||[]).forEach((q,j)=>{if(j<i&&q&&q.decision&&q.status!=='รออนุมัติ'&&q.status!=='ไม่อนุมัติ')prior.push({t:tyOf(q),m:q.decision.meetingNo||'',d:q.decision.date||''});});
+  (p.renewals||[]).forEach(x=>{if(!x||x.reqIndex!=null||!(x.changePeriod||x.changeBudget))return;if(decided&&dec.date&&x.date&&!(x.date<dec.date))return;
+    prior.push({t:[x.changeBudget?'ปรับงบประมาณ':'',x.changePeriod?'เปลี่ยนแปลงระยะเวลาโครงการ':''].filter(Boolean).join(' และ'),m:x.meetingNo||'',d:x.date||''});});
+  prior.sort((a,b)=>String(a.d).localeCompare(String(b.d)));
+  let p1='ตามที่'+esc(pnm)+' เลขที่โครงการ '+esc(no)+' โดยมี '+esc(personName(p.head)||'-')+' เป็นหัวหน้าโครงการ ได้รับอนุมัติจากคณะกรรมการบริหาร '+meet(apM,apD),priorList='';
+  if(prior.length===1)p1+=' และได้รับอนุมัติให้'+esc(prior[0].t)+'มาแล้ว 1 ครั้ง '+meet(prior[0].m,prior[0].d)+' นั้น';
+  else if(prior.length>1){p1+=' และได้รับอนุมัติให้เปลี่ยนแปลงโครงการมาแล้ว '+prior.length+' ครั้ง ดังนี้';priorList=prior.map((x,j)=>`<div>ครั้งที่ ${j+1} ${esc(x.t)} ${meet(x.m,x.d)}</div>`).join('');}
+  else p1+=' นั้น';
+  /* รายละเอียดที่ขอ */
+  const S=crBudStates(p,i);
+  let lines=String(r.detail||'').split('\n').map(x=>x.trim()).filter(Boolean).filter(l=>!(S&&l.indexOf('ปรับงบประมาณ: ')===0)&&l!==String(r.type||''));
+  if(D.committee)lines=lines.filter(l=>l!=='เปลี่ยนคณะกรรมการดำเนินงาน');
+  if(D.newEnd){const _rn=(p.renewals||[]).find(x=>x&&x.reqIndex===i);   /* v42.28: คำขอที่อนุมัติแล้ว → ใช้ค่าเดิมที่บันทึกไว้ตอนอนุมัติ */
+    lines.unshift('ระยะเวลาเดิม '+(_rn&&_rn.oldPeriod?_rn.oldPeriod:((p.startDate?fmtDate(p.startDate):'-')+' – '+(p.endDate?fmtDate(p.endDate):'-'))));}
+  if(D.termWork)lines.push('ผลการดำเนินงานถึงวันที่ยุติ '+D.termWork);
+  const hasDet=!!(lines.length||S||D.committee);
+  const rs=String(r.reason||'').replace(/\s*\n\s*/g,' ').trim().replace(/^เนื่องจาก\s*/,'');
+  const p2='การนี้ '+(rs&&rs!=='-'?'เนื่องจาก'+esc(rs)+' ':'')+'จึงมีความประสงค์ขอให้พิจารณาอนุมัติ'+esc(ty)+(hasDet?' โดยมีรายละเอียดดังนี้':'');
+  /* ส่วนท้าย: ชื่อ / หัวหน้าโครงการ / ยื่นคำขอผ่านระบบ */
+  const x=stampDT(r.at),low=v=>String(v||'').toLowerCase();
+  const U=((DB.meta&&DB.meta.users)||[]).find(u=>r.byEmail&&low(u.email)===low(r.byEmail))||{email:r.byEmail||'',name:r.by||''};
+  const byHead=!r.byEmail||personMatch(p.head,U)||(!!p.headUser&&low(p.headUser)===low(r.byEmail));
+  const byNm=personName(r.by)||r.by||'';
+  const sign=`<div class="cr-sign"><b>${esc(byHead?(byNm||personName(p.head)||'-'):(personName(p.head)||'-'))}</b><br>หัวหน้าโครงการ<br>ยื่นคำขอเปลี่ยนแปลงโครงการผ่านระบบ${byHead?'':' โดย '+esc(byNm||'-')+' (ยื่นแทนหัวหน้าโครงการ)'}${x?' เมื่อวันที่ '+x.d+' เวลา '+String(x.t).replace(':','.')+' น.':''}</div>`;
+  return `<div class="rpt cr-doc" data-title="คำขอเปลี่ยนแปลงโครงการ ${esc(no)}"${S&&S.length>4?' data-orient="landscape"':''} style="font-family:'Sarabun';color:#000">
+<div class="cr-hd"><div class="cr-hd-t rpt-t">แบบคำขอเปลี่ยนแปลงโครงการบริการวิชาการ</div><div class="cr-hd-s">ศูนย์สัตว์ทดลอง จุฬาลงกรณ์มหาวิทยาลัย (CULAC)</div></div>
+<div class="cr-ln"><b>เรียน</b><span>คณะกรรมการบริหาร ศูนย์สัตว์ทดลอง จุฬาลงกรณ์มหาวิทยาลัย</span></div>
+<div class="cr-ln"><b>เรื่อง</b><span>ขออนุมัติ${esc(ty)} โครงการเลขที่ ${esc(no)}</span></div>
+<div class="cr-p">${p1}</div>${priorList?`<div class="cr-det">${priorList}</div>`:''}
+<div class="cr-p">${p2}</div>
+${lines.length?`<div class="cr-det">${lines.map(l=>`<div>${esc(l)}</div>`).join('')}</div>`:''}${D.committee?`<div class="cr-det"><div><b>คณะกรรมการดำเนินงานที่ขอเปลี่ยน</b></div><div style="white-space:pre-line">${esc(D.committee)}</div></div>`:''}
+${S?crBudTable(S):''}
+${att.length?`<div class="cr-det"><div><b>สิ่งที่ส่งมาด้วย</b></div>${att.map(a=>`<div>${a}</div>`).join('')}</div>`:''}
+<div class="pp-keep"><div class="cr-p" style="margin-top:12px">จึงเรียนมาเพื่อโปรดพิจารณาอนุมัติ</div>${sign}</div>
+${decided?`<div class="cr-dec pp-keep"><b>มติคณะกรรมการบริหาร</b> ${esc(r.status==='ไม่อนุมัติ'?'ไม่อนุมัติ':'อนุมัติ')} ในการประชุมครั้งที่ ${esc(dec.meetingNo||'-')}${dec.date?' เมื่อวันที่ '+esc(crThD(dec.date)):''}${dec.note?'<br>'+esc(dec.note):''}</div>`:''}
 </div>`;}
 function crFileLinks(r){const F=r&&r.files;if(!F)return '';const a=[];if(F.memo)a.push(`<button type="button" class="btn ghost sm" onclick="qfOpenId('${esc(F.memo.id)}')">📎 บันทึกข้อความ</button>`);(F.extra||[]).forEach((f,i)=>a.push(`<button type="button" class="btn ghost sm" onclick="qfOpenId('${esc(f.id)}')">📎 เอกสารประกอบ ${i+1}</button>`));return a.length?`<div class="min-links">${a.join('')}</div>`:'';}
 
@@ -3383,7 +3471,7 @@ function saveRenew(no,ri,xtra){xtra=xtra||[];
     const oldBudget=JSON.parse(JSON.stringify(prop.budget||{}));
     prop.budget=newBudget;prop.budgetRevenue=newRev;prop.budgetExpense=newExp;
     prop.budgetRevisions=prop.budgetRevisions||[];
-    prop.budgetRevisions.push({date:rn.date,meetingNo:rn.meetingNo,note:rn.note,changeTime:!!newPeriod,changeBudget:true,status:'อนุมัติแล้ว',oldBudget,newBudget,oldRev,newRev,oldExp,newExp,oldStart:ns,oldEnd:ne,newStart:ns,newEnd:ne});
+    prop.budgetRevisions.push({reqIndex:rn.reqIndex,date:rn.date,meetingNo:rn.meetingNo,note:rn.note,changeTime:!!newPeriod,changeBudget:true,status:'อนุมัติแล้ว',oldBudget,newBudget,oldRev,newRev,oldExp,newExp,oldStart:ns,oldEnd:ne,newStart:ns,newEnd:ne});
   }
   if(newRev!==null)p.estRevenue=newRev;
   if(newExp!==null)p.estExpense=newExp;
