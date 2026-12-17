@@ -1113,11 +1113,11 @@ h1,.head h1{color:#0F2A5F!important;font-weight:800!important}
 <div class="nav-group">ช่วยเหลือ</div>
 <button data-v="flow"><svg class="ni" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="5" rx="1"/><rect x="14" y="10" width="7" height="5" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/><path d="M10 5.5h3a2 2 0 0 1 2 2V10M14 12.5h-3a2 2 0 0 0-2 2V16"/></svg>ผังงานระบบ</button>
 </nav>
-<div class="foot"><div id="clockBox" class="clock"></div><div id="roleBadge" style="margin-bottom:8px"></div><div id="syncBadge" style="margin-bottom:8px;font-size:12.5px"></div><span class="ver">v42.67</span></div>
+<div class="foot"><div id="clockBox" class="clock"></div><div id="roleBadge" style="margin-bottom:8px"></div><div id="syncBadge" style="margin-bottom:8px;font-size:12.5px"></div><span class="ver">v42.68</span></div>
 </aside>
 <button class="menu-toggle" onclick="toggleMenu()" aria-label="เปิดเมนู" aria-controls="side"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
 <div class="mainw"><header class="topbar no-print" id="topbar"><div class="tb-t">ระบบบริหารโครงการบริการวิชาการ</div><label class="tb-s"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="tbSearch" autocomplete="off" placeholder="ค้นหาเลขที่โครงการ ชื่อโครงการ หรือหัวหน้าโครงการ" onkeydown="if(event.key==='Enter')tbSearch(this.value)"></label><button class="help-btn" onclick="openHelp()" title="วิธีใช้หน้านี้ (กด ?)" aria-label="วิธีใช้หน้านี้">?</button>
-<button class="notif-btn" onclick="openNotifs()" title="การแจ้งเตือน" aria-label="การแจ้งเตือน"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#0F2A5F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span id="notifDot"></span></button><div class="tb-uw"><button class="tb-u" id="tbUser" type="button" onclick="tbMenu(event)"></button><div class="tb-m" id="tbMenu"></div></div></header><main class="main" id="main" tabindex="-1"></main><footer class="appfoot no-print"><span><b>ระบบบริหารโครงการบริการวิชาการ</b> v42.67 วันที่ 17 ธันวาคม 2569</span><span>ศูนย์สัตว์ทดลอง จุฬาลงกรณ์มหาวิทยาลัย (CULAC)</span></footer></div>
+<button class="notif-btn" onclick="openNotifs()" title="การแจ้งเตือน" aria-label="การแจ้งเตือน"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#0F2A5F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span id="notifDot"></span></button><div class="tb-uw"><button class="tb-u" id="tbUser" type="button" onclick="tbMenu(event)"></button><div class="tb-m" id="tbMenu"></div></div></header><main class="main" id="main" tabindex="-1"></main><footer class="appfoot no-print"><span><b>ระบบบริหารโครงการบริการวิชาการ</b> v42.68 วันที่ 17 ธันวาคม 2569</span><span>ศูนย์สัตว์ทดลอง จุฬาลงกรณ์มหาวิทยาลัย (CULAC)</span></footer></div>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="modal-scrim" id="modalScrim" onclick="closeModal()"></div>
@@ -3110,6 +3110,11 @@ function doChangeReq(no){
 /* v42.3: แบบคำขอเปลี่ยนแปลงโครงการ (พิมพ์จากข้อมูลที่ยื่น + ตราการยื่นทางระบบ)
    v42.62: รูปแบบบันทึก เรียน/เรื่อง · ปรับงบประมาณเป็นตาราง อนุมัติ / ปรับครั้งที่ n / ขอปรับครั้งนี้ */
 const THMON_FULL=['มกราคม','กุมภาพันธ์','มีนาคม','เมษายน','พฤษภาคม','มิถุนายน','กรกฎาคม','สิงหาคม','กันยายน','ตุลาคม','พฤศจิกายน','ธันวาคม'];
+/* v42.68: แปลงวันที่แบบย่อในข้อความของเอกสารเป็นวันที่เต็ม (วัน เดือนเต็ม ปี พ.ศ. 4 หลัก ไม่ตัดบรรทัดกลางวันที่) — ใช้กับแบบคำขอเปลี่ยนแปลง */
+function fullDateText(t){if(!t||!/\d/.test(t))return t;const NB='\u00A0';
+  return t.replace(/(^|[^\d])(\d{1,2})[ \u00A0]?(ม\.ค\.|ก\.พ\.|มี\.ค\.|เม\.ย\.|พ\.ค\.|มิ\.ย\.|ก\.ค\.|ส\.ค\.|ก\.ย\.|ต\.ค\.|พ\.ย\.|ธ\.ค\.)[ \u00A0]?(\d{4}|\d{2})(?!\d)(?![:.]\d)/g,(m,a,d,mo,y)=>{if(+d<1||+d>31)return m;return a+(+d)+NB+THMON_FULL[THMON.indexOf(mo)]+NB+(y.length===2?2500+(+y):+y);});}
+function rptFullHtml(html){try{const d=document.createElement('div');d.innerHTML=html;const w=document.createTreeWalker(d,NodeFilter.SHOW_TEXT,null);const L=[];let n;while((n=w.nextNode()))L.push(n);
+  L.forEach(x=>{const v=x.nodeValue,r=fullDateText(v);if(r!==v)x.nodeValue=r;});return d.innerHTML;}catch(e){return html;}}
 /* v42.67: วันที่เต็ม (เดือนเต็ม + ปี พ.ศ. 4 หลัก) — ไม่ใช้เดือนย่อคู่กับปี 4 หลัก */
 function crThD(v){const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(String(v||''));return m?(+m[3])+' '+THMON_FULL[+m[2]-1]+' '+(+m[1]+543):String(v||'');}
 /* v42.63: รายละเอียดคำขอสำหรับแสดงบนจอ/อีเมล/วาระ — คำขอปรับงบที่มีข้อมูลตาราง สรุปเป็น 3 บรรทัด (ข้อมูลที่เก็บไว้ไม่เปลี่ยน) */
@@ -3195,12 +3200,13 @@ function crReport(no,i){const p=(DB.projects||[]).find(x=>x.projNo===no);const r
   const byHead=!r.byEmail||personMatch(p.head,U)||(!!p.headUser&&low(p.headUser)===low(r.byEmail));
   const byNm=personName(r.by)||r.by||'';
   const sign=`<div class="cr-sign"><b>${esc(byHead?(byNm||personName(p.head)||'-'):(personName(p.head)||'-'))}</b><br>หัวหน้าโครงการ<br>ยื่นคำขอเปลี่ยนแปลงโครงการผ่านระบบ${byHead?'':'<br>โดย '+esc(byNm||'-')+' (ยื่นแทนหัวหน้าโครงการ)'}${x?'<br>เมื่อวันที่ '+x.d+' เวลา '+String(x.t).replace(':','.')+' น.':''}</div>`;
-  return `<div class="rpt cr-doc" data-title="คำขอเปลี่ยนแปลงโครงการ ${esc(no)}"${S&&S.length>4?' data-orient="landscape"':''} style="font-family:'Sarabun';color:#000">
+  const _html=`<div class="rpt cr-doc" data-title="คำขอเปลี่ยนแปลงโครงการ ${esc(no)}"${S&&S.length>4?' data-orient="landscape"':''} style="font-family:'Sarabun';color:#000">
 <div class="cr-hd"><div class="cr-hd-t rpt-t">แบบคำขอเปลี่ยนแปลงโครงการบริการวิชาการ</div><div class="cr-hd-s">ศูนย์สัตว์ทดลอง จุฬาลงกรณ์มหาวิทยาลัย (CULAC)</div></div>
 <table class="rpt-tbl cr-kv">${row('เรียน','คณะกรรมการบริหาร')}${row('เรื่อง','ขออนุมัติ'+esc(ty))}${row('เลขที่โครงการ',esc(no))}${row('ชื่อโครงการ',esc(p.fullName||p.shortName||''))}${row('หัวหน้าโครงการ',esc(personName(p.head)||'-'))}${row('ระยะเวลาโครงการ',esc(_per))}${row('คณะกรรมการบริหารอนุมัติ',meet(apM,apD))}${prior.map((q,j)=>row('อนุมัติเปลี่ยนแปลงครั้งที่ '+(j+1),esc(q.t)+' ตามมติการประชุมครั้งที่ '+(q.m?esc(q.m):dots)+' เมื่อวันที่ '+(q.d?esc(crThD(q.d)):dots))).join('')}${lines.length?row('รายละเอียดที่ขอ',lines.map(l=>`<div>${esc(l)}</div>`).join('')):''}${D.committee?row('คณะกรรมการดำเนินงานที่ขอเปลี่ยน',`<div style="white-space:pre-line">${esc(D.committee)}</div>`):''}${row('เหตุผลความจำเป็น',`<div style="white-space:pre-line">${esc(r.reason||'-')}</div>`)}${att.length?row('สิ่งที่ส่งมาด้วย',att.map(a=>`<div>${a}</div>`).join('')):''}</table>
 ${S?`<h3 class="rpt-h3">รายละเอียดงบประมาณที่ขอปรับ</h3>${crBudTable(S)}`:''}
 <div class="pp-keep" style="padding-bottom:6px">${sign}${decided?`<div class="cr-dec"><b>มติคณะกรรมการบริหาร</b> ${esc(r.status==='ไม่อนุมัติ'?'ไม่อนุมัติ':'อนุมัติ')} ในการประชุมครั้งที่ ${esc(dec.meetingNo||'-')}${dec.date?' เมื่อวันที่ '+esc(crThD(dec.date)):''}${dec.note?'<br>'+esc(dec.note):''}</div>`:''}</div>
-</div>`;}
+</div>`;
+  return rptFullHtml(_html);}   /* v42.68: เสนอคณะกรรมการ → วันที่เต็มทุกจุดในแบบ */
 function crFileLinks(r){const F=r&&r.files;if(!F)return '';const a=[];if(F.memo)a.push(`<button type="button" class="btn ghost sm" onclick="qfOpenId('${esc(F.memo.id)}')">📎 บันทึกข้อความ</button>`);(F.extra||[]).forEach((f,i)=>a.push(`<button type="button" class="btn ghost sm" onclick="qfOpenId('${esc(f.id)}')">📎 เอกสารประกอบ ${i+1}</button>`));return a.length?`<div class="min-links">${a.join('')}</div>`:'';}
 
 function openDisb(no){
