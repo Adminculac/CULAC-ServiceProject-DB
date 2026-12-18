@@ -1117,11 +1117,11 @@ h1,.head h1{color:#0F2A5F!important;font-weight:800!important}
 <div class="nav-group">ช่วยเหลือ</div>
 <button data-v="flow"><svg class="ni" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="5" rx="1"/><rect x="14" y="10" width="7" height="5" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/><path d="M10 5.5h3a2 2 0 0 1 2 2V10M14 12.5h-3a2 2 0 0 0-2 2V16"/></svg>ผังงานระบบ</button>
 </nav>
-<div class="foot"><div id="clockBox" class="clock"></div><div id="roleBadge" style="margin-bottom:8px"></div><div id="syncBadge" style="margin-bottom:8px;font-size:12.5px"></div><span class="ver">v42.70</span></div>
+<div class="foot"><div id="clockBox" class="clock"></div><div id="roleBadge" style="margin-bottom:8px"></div><div id="syncBadge" style="margin-bottom:8px;font-size:12.5px"></div><span class="ver">v42.71</span></div>
 </aside>
 <button class="menu-toggle" onclick="toggleMenu()" aria-label="เปิดเมนู" aria-controls="side"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
 <div class="mainw"><header class="topbar no-print" id="topbar"><div class="tb-t">ระบบบริหารโครงการบริการวิชาการ</div><label class="tb-s"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="tbSearch" autocomplete="off" placeholder="ค้นหาเลขที่โครงการ ชื่อโครงการ หรือหัวหน้าโครงการ" onkeydown="if(event.key==='Enter')tbSearch(this.value)"></label><button class="help-btn" onclick="openHelp()" title="วิธีใช้หน้านี้ (กด ?)" aria-label="วิธีใช้หน้านี้">?</button>
-<button class="notif-btn" onclick="openNotifs()" title="การแจ้งเตือน" aria-label="การแจ้งเตือน"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#0F2A5F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span id="notifDot"></span></button><div class="tb-uw"><button class="tb-u" id="tbUser" type="button" onclick="tbMenu(event)"></button><div class="tb-m" id="tbMenu"></div></div></header><main class="main" id="main" tabindex="-1"></main><footer class="appfoot no-print"><span><b>ระบบบริหารโครงการบริการวิชาการ</b> v42.70 วันที่ 17 ธันวาคม 2569</span><span>ศูนย์สัตว์ทดลอง จุฬาลงกรณ์มหาวิทยาลัย (CULAC)</span></footer></div>
+<button class="notif-btn" onclick="openNotifs()" title="การแจ้งเตือน" aria-label="การแจ้งเตือน"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#0F2A5F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span id="notifDot"></span></button><div class="tb-uw"><button class="tb-u" id="tbUser" type="button" onclick="tbMenu(event)"></button><div class="tb-m" id="tbMenu"></div></div></header><main class="main" id="main" tabindex="-1"></main><footer class="appfoot no-print"><span><b>ระบบบริหารโครงการบริการวิชาการ</b> v42.71 วันที่ 18 ธันวาคม 2569</span><span>ศูนย์สัตว์ทดลอง จุฬาลงกรณ์มหาวิทยาลัย (CULAC)</span></footer></div>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="modal-scrim" id="modalScrim" onclick="closeModal()"></div>
@@ -1984,7 +1984,7 @@ function auditRun(){const A=[],P=DB.projects||[],today=isoL(new Date());
     const ad=days(p.approveDate);if(p.fromProposal&&!stepDone(p,'vendor')&&ad!=null&&ad>14)add('warn','ขั้นตอนหลังอนุมัติ',no,'อนุมัติมา '+ad+' วัน การเงินยังไม่บันทึกเลข Vendor');
     if(!stepDone(p,'bank')&&!String(p.bankAccount||'').trim())add('warn','ขั้นตอนหลังอนุมัติ',no,'ยังไม่มีบัญชีธนาคาร'+(bankMain()?'':' (ยังไม่ได้ตั้งบัญชีกลางที่หน้า ตั้งค่า)'));
     holdsOf(p).forEach(h=>{if(h.sent)return;
-      if(!h.minutesReady){const hd=days(h.at||p.approveDate);if(hd!=null&&hd>14)add('warn','แจ้งแผนและการเงิน',no,'ยังไม่ได้แนบรายงานการประชุม'+(h.meetingNo?' ครั้งที่ '+h.meetingNo:'')+' (ค้าง '+hd+' วัน)','hold');}});});
+      if(!h.minutesReady){const hd=days(h.at||p.approveDate);if(hd!=null&&hd>14)add('warn','รายงานการประชุม',no,'ยังไม่ได้แนบรายงานการประชุม'+(h.meetingNo?' ครั้งที่ '+h.meetingNo:'')+' (ค้าง '+hd+' วัน)','hold');}});});
   const pm={};P.forEach(p=>pm[p.projNo]=p);const seen={};const TT=new Set(TXTYPES.map(x=>x.t));
   (DB.ledger||[]).forEach(x=>{if(isVoid(x))return;const p=pm[x.projNo],no=x.projNo;
     if(!p){add('err','รายการรับ-จ่าย',no,'รายการ '+fmtDate(x.date||'')+' '+txL(x.type)+' '+fmt2((+x.in||0)+(+x.out||0))+' ไม่มีโครงการนี้ในทะเบียน — ยกเลิกรายการหรือแก้เลขโครงการ','none');return;}
@@ -2083,7 +2083,7 @@ function homeView(){
 }
 function projAction(p,what){
   const no=p.projNo;what=String(what||'');
-  if(/กดแจ้งแผนและการเงิน/.test(what))return ()=>{go('reg',no);holdDlg(no,0);};
+  if(/แนบรายงานการประชุม.*เพื่อแจ้งแผน/.test(what))return ()=>{go('reg',no);holdDlg(no,0);};
   if(/ออกรหัสโครงการ/.test(what)){const pj=DB.projects.find(x=>x.projNo===no);if(pj&&pj.fromProposal)return ()=>{PROPSEL=pj.fromProposal;go('proposal',pj.fromProposal);assignPropNo(pj.fromProposal);};}
   if(/CUERP แล้วกดยืนยัน/.test(what))return ()=>{go('reg',no);focusPanel(/รอดำเนินการในระบบ CUERP/);};   // ให้อ่านรายการที่ต้องทำใน CUERP ก่อน แล้วค่อยกดยืนยันเอง
   if(/คำขอเปลี่ยนแปลงเข้าคณะกรรมการ/.test(what)){const i=(p.changeReqs||[]).findIndex(r=>r.status==='รออนุมัติ');return ()=>{go('reg',no);openRenew(no,i<0?0:i);};}
@@ -2377,7 +2377,7 @@ function projTimeline(p){
 function nextStepHint(p){
   const st=p.steps||{};
   if(String(p.status||'').indexOf('ปิดแล้ว')===0)return null;
-  if(holdPend(p).some(h=>h.kind!=='approve')){const h=holdPend(p).find(h=>h.kind!=='approve');return {who:'หัวหน้างาน',what:'รายงานการประชุม'+(h.meetingNo?' ครั้งที่ '+h.meetingNo:'')+' เสร็จแล้ว กดแจ้งแผนและการเงิน'};}
+  if(holdPend(p).some(h=>h.kind!=='approve')){const h=holdPend(p).find(h=>h.kind!=='approve');return {who:'หัวหน้างาน',what:'แนบรายงานการประชุม'+(h.meetingNo?' ครั้งที่ '+h.meetingNo:'')+' เพื่อแจ้งแผน'};}
   if(p.pendingCuerp)return {who:'นโยบายและแผน',what:'ดำเนินการในระบบ CUERP แล้วกดยืนยัน'};
   if(String(p.projNo||'').indexOf('รอเลข')===0&&p.fromProposal)return {who:'นโยบายและแผน',what:'ออกรหัสโครงการ (ขอเลขชุดงบประมาณ)'};
   if((p.changeReqs||[]).some(r=>r.status==='รออนุมัติ'))return {who:'หัวหน้างาน',what:'นำคำขอเปลี่ยนแปลงเข้าคณะกรรมการและบันทึกมติ (ทีละคำขอ)'};
@@ -2385,7 +2385,7 @@ function nextStepHint(p){
   if(oldProj(p))return null;   // v42: โครงการเดิม ขั้นก่อนหน้าทำครบแล้ว
   if(!(st.vendor&&st.vendor.done))return {who:'การเงิน',what:'ขอเลข Vendor และบันทึกในระบบ'};
   if(!stepDone(p,'bank'))return {who:'การเงิน',what:'เปิดบัญชีธนาคารและบันทึกในระบบ'};
-  {const ha=holdPend(p).find(h=>h.kind==='approve');if(ha&&!(st.cuerp&&st.cuerp.done))return {who:'หัวหน้างาน',what:'แนบรายงานการประชุม'+(ha.meetingNo?' ครั้งที่ '+ha.meetingNo:'')+' แล้วกดแจ้งแผนและการเงิน (การเงินได้ Vendor แล้ว)'};}
+  {const ha=holdPend(p).find(h=>h.kind==='approve');if(ha&&!(st.cuerp&&st.cuerp.done))return {who:'หัวหน้างาน',what:'แนบรายงานการประชุม'+(ha.meetingNo?' ครั้งที่ '+ha.meetingNo:'')+' เพื่อแจ้งแผน (การเงินได้ Vendor แล้ว)'};}
   if(!(st.cuerp&&st.cuerp.done))return {who:'นโยบายและแผน',what:'ขอชุดงบประมาณและขึ้นงบใน CUERP'};   /* v42.13: ใบแจ้งหนี้ไม่บังคับ */
   return {who:'ผู้ประสานงาน',what:'บันทึกรับ-จ่ายตามหมวดงบประมาณระหว่างดำเนินโครงการ',idle:true};   // v42.59: งานประจำระหว่างโครงการ ไม่นับเป็นงานค้าง
 }
@@ -2849,13 +2849,15 @@ function closeProject(no){
 ${minBox()}
     ${ci.resultNote?`<div class="card" style="font-size:13px"><b>ผลการดำเนินงาน (หัวหน้าโครงการเขียนไว้):</b><br>${esc(ci.resultNote).replace(/\n/g,'<br>')}</div>`:'<div class="sp-hintline" style="color:#b26a1a">ยังไม่มีผลการดำเนินงาน — กด "แก้ผลการดำเนินงาน" เพื่อเพิ่มก่อน (ถ้าต้องการ)</div>'}
 <div class="card" style="margin-top:6px;font-size:13px">รับจริง:<b>${fmt2(f.c.received)}</b>· เงินคงเหลือ:<b>${fmt2(f.c.cash)}</b>บาท</div>
+${mnBox()}
 <div class="mf"><button class="btn ghost" onclick="closeModal()">ยกเลิก</button><button class="btn primary" id="clBtn" onclick="doCloseProject('${esc(no)}')">✓ ยืนยันปิดโครงการ</button></div>`);
   MINF=[];minRender();
 }
 function clToggle(){const k=(document.querySelector('input[name=clk]:checked')||{}).value;
   document.querySelectorAll('.dec-o').forEach(x=>x.classList.toggle('on',!!x.querySelector('input:checked')));
   const l=document.getElementById('clNoteL');if(l)l.innerHTML=k==='ret'?'ข้อสังเกตของคณะกรรมการ (แจ้งหัวหน้าโครงการ)<span class="req">*</span>':'หมายเหตุ (ถ้ามี)';
-  const b=document.getElementById('clBtn');if(b)b.textContent=k==='ret'?'บันทึกมติ: ส่งกลับให้แก้ไข':'✓ ยืนยันปิดโครงการ';}
+  const b=document.getElementById('clBtn');if(b)b.textContent=k==='ret'?'บันทึกมติ: ส่งกลับให้แก้ไข':'✓ ยืนยันปิดโครงการ';
+  const ms=document.getElementById('mnSec');if(ms)ms.style.display=k==='ret'?'none':'';mnBtn();}
 function doCloseProject(no){
   const p=DB.projects.find(x=>x.projNo===no);if(!p)return;
   if(ROLE!=='admin'){toast('เฉพาะหัวหน้างาน','bad');return;}
@@ -2880,7 +2882,7 @@ function doCloseProject(no){
   var _ct='โครงการเลขที่ '+no+' ปิดโครงการแล้ว';
   if(p.head)notify(p.head,_ct,_cmsg,no,mkMail(headEmailOf(p),_ct,_cmsg));
   if(p.coordinator)notify(p.coordinator,_ct,_cmsg,no,mkMail(coordEmailOf(p),_ct,_cmsg));
-  notify('finance',_ct,_cmsg,no,mkMail('',_ct,_cmsg,'finance'));
+  clSendFinance(p,meet);   // v42.71: การเงินได้รับแจ้งทันที (พร้อมเอกสารปิดโครงการ)
   notify('policy',_ct,_cmsg,no,mkMail('',_ct,_cmsg,'policy'));
   notify('admin',_ct,_cmsg,no,mkMail('',_ct,_cmsg,'admin'));
   save();closeModal();render(no);updNotifBell();toast('ปิดโครงการแล้ว · แจ้งเตือนทุกคนแล้ว','ok');
@@ -3308,6 +3310,7 @@ function openRenew(no,ri){
 <div class="fld"><label>เลขที่บันทึกข้อความ</label><input id="rn_disbMemo" placeholder="เช่น อว 64.xx/xxx"></div>
 </div>
 </div>
+${mnBox()}
 <div class="mf"><button class="btn ghost" onclick="closeModal()">ยกเลิก</button><button class="btn primary" onclick="saveRenew('${esc(no)}')">บันทึก</button></div>`,{wide:hasBud});
 }
 function openReqDecision(p,prop,hasBud,ri){
@@ -3345,9 +3348,11 @@ function openReqDecision(p,prop,hasBud,ri){
 ${minBox()}
 </div>
 <div class="fsec" id="rd_valBox" style="margin-top:10px;padding:12px 14px"><div class="fsec-t" style="font-size:13px">3. ค่าที่อนุมัติ (ปรับได้หากมติต่างจากที่ขอ)</div>${vals}</div>
+${(isBud||isPer||K.includes('name')||K.includes('terminate')||K.includes('cancel'))?mnBox('4. '):''}
 <div class="mf"><button class="btn ghost" onclick="closeModal()">ยกเลิก</button><button class="btn primary" onclick="saveReqDecision('${esc(p.projNo)}',${ri})">บันทึกมติ</button></div>`,{wide:true});
 }
 function rdToggle(){const v=(document.getElementById('rd_result')||{}).value;const b=document.getElementById('rd_valBox');if(b)b.style.display=v==='ไม่อนุมัติ'?'none':'';
+  const ms=document.getElementById('mnSec');if(ms)ms.style.display=v==='ไม่อนุมัติ'?'none':'';mnBtn();
   const l=document.getElementById('rdNoteL');if(l)l.innerHTML=v==='ไม่อนุมัติ'?'เหตุผลที่ไม่อนุมัติ<span class="req">*</span>':'หมายเหตุ';
   const n=document.getElementById('rn_note');if(n)n.placeholder=v==='ไม่อนุมัติ'?'ระบุเหตุผลตามมติ (แจ้งหัวหน้าโครงการ)':'เช่น อนุมัติตามที่เสนอ / มีเงื่อนไข';}
 function saveReqDecision(no,ri){
@@ -3385,6 +3390,7 @@ function saveReqDecision(no,ri){
   if(ok===false){delete r.decision;return;}
   if(head){const body='โครงการเลขที่ '+no+' คำขอ'+r.type+'\n'+crDetail(r)+'\nคณะกรรมการบริหาร ครั้งที่ '+meet+' วันที่ '+fmtDate(date)+' มีมติ "อนุมัติ"'+(note?'\nหมายเหตุ: '+note:'')+(_files.length?'\nมีรายงานการประชุมแนบไว้ในระบบ':'')+'\nฝ่ายแผนจะดำเนินการในระบบ CUERP ต่อไป';
     notifyM(head,'โครงการเลขที่ '+no+' คำขอ'+r.type+' — อนุมัติแล้ว',body,no);updNotifBell();}
+  finFyi(p,'คำขอ'+r.type+' — อนุมัติแล้ว',[['เรื่อง','คำขอ'+r.type],['มติคณะกรรมการบริหาร','ครั้งที่ '+meet+' วันที่ '+fmtDate(date)+' อนุมัติ']].concat(String(crDetail(r)||'').split('\n').filter(Boolean).map((x,i)=>[i?'':'รายละเอียด',x]),note?[['หมายเหตุ',note]]:[]));save();updNotifBell();   // v42.71
 }
 function rnFiscal(){const y=document.getElementById('rn_fy').value;const be=parseInt(y);if(!(be>2400)){toast('พิมพ์ปีงบประมาณ พ.ศ. เช่น 2570','bad');return;}document.getElementById('rn_ne').value=(be-543)+'-09-30';}
 
@@ -3506,6 +3512,9 @@ function saveRenew(no,ri,xtra){xtra=xtra||[];
   var _lbl=[newPeriod?'ขยายเวลาโครงการ':'', _budReal?'ปรับงบประมาณ':'', (newDisb||newPeriod)?'ขยายเวลาเบิกจ่าย':''].concat(xtra).filter(Boolean).join(' + ');
   var _pm='โครงการเลขที่ '+no+' ('+_lbl+') ได้รับอนุมัติแล้ว ตามมติคณะกรรมการบริหาร ครั้งที่ '+(rn.meetingNo||'-')+'\n'+cuerpWorkText(p)+'\nกรุณาดำเนินการในระบบ CUERP แล้วกดยืนยัน "ทำใน CUERP แล้ว" ในระบบ';
   notify('policy','โครงการเลขที่ '+no+' อนุมัติแล้ว — ดำเนินการในระบบ CUERP',_pm,no,mkMail('','โครงการเลขที่ '+no+' อนุมัติแล้ว — ดำเนินการในระบบ CUERP',_pm,'policy'));
+  if(ri===undefined){const _dl=String(cuerpWorkText(p)||'').split('\n').filter(x=>x&&!/^ชุดงบประมาณ CUERP/.test(x));   // v42.71: หัวหน้างานบันทึกเอง → แจ้งหัวหน้าโครงการและการเงินทันทีเหมือนกัน
+    finFyi(p,'อนุมัติการเปลี่ยนแปลง ('+_lbl+')',[['เรื่อง',_lbl],['มติคณะกรรมการบริหาร','ครั้งที่ '+(rn.meetingNo||'-')+' อนุมัติ']].concat(_dl.map((x,i)=>[i?'':'รายละเอียด',x])));
+    if(p.head){const _ht='โครงการเลขที่ '+no+' อนุมัติการเปลี่ยนแปลง ('+_lbl+')',_hb='โครงการเลขที่ '+no+' ('+_lbl+') ได้รับอนุมัติแล้ว ตามมติคณะกรรมการบริหาร ครั้งที่ '+(rn.meetingNo||'-')+(_dl.length?'\n'+_dl.join('\n'):'')+'\nฝ่ายแผนจะดำเนินการในระบบ CUERP ต่อไป';notify(p.head,_ht,_hb,no,mkMail(headEmailOf(p),_ht,_hb));}}
   logAct('อนุมัติการเปลี่ยนแปลง ('+_lbl+') โครงการ '+no+' — รอแผนทำใน CUERP');save();closeModal();render(no);updNotifBell();toast('บันทึกอนุมัติแล้ว · แจ้งแผนให้ดำเนินการในระบบ CUERP','ok');
   return true;
 }
@@ -4117,7 +4126,7 @@ function mailMeta(title,projNo){
   let topic=String(title||'').replace(/โครงการเลขที่\s+\S+/,'').replace(/(ข้อเสนอโครงการ|โครงการ)?\s*"[^"]*"/,'').replace(/^[\s\-–—:·]+|[\s\-–—:·]+$/g,'').trim();
   let link='';try{if(/^https:/.test(location.protocol))link=location.origin+location.pathname;}catch(e){}
   return {projNo:no,projName:name,topic:topic,link:link};}
-function notify(to,title,body,projNo,mail){if(HOLD&&(to==='policy'||(to==='finance'&&HOLD.kind!=='approve'))){HOLD.items.push({to,title,body,projNo:projNo||''});return;}if(MUTE_OLD&&projNo&&noMailProj(projNo))return;if(projNo&&!/^[0-9A-Za-z\-]+$/.test(String(projNo))&&!(DB.projects||[]).some(x=>x.projNo===projNo)&&!(DB.proposals||[]).some(x=>x.id===projNo))projNo='';   // v42: ยังไม่มีเลขโครงการ (ส่งชื่อมา) → ไม่ใช้เป็นเลข
+function notify(to,title,body,projNo,mail){if(HOLD&&to==='policy'){HOLD.items.push({to,title,body,projNo:projNo||''});return;}if(MUTE_OLD&&projNo&&noMailProj(projNo))return;if(projNo&&!/^[0-9A-Za-z\-]+$/.test(String(projNo))&&!(DB.projects||[]).some(x=>x.projNo===projNo)&&!(DB.proposals||[]).some(x=>x.id===projNo))projNo='';   // v42: ยังไม่มีเลขโครงการ (ส่งชื่อมา) → ไม่ใช้เป็นเลข
 if(mail){try{Object.assign(mail,mailMeta(title,projNo));}catch(e){}}if(mail&&!mail.facts&&(to==='policy'||to==='finance')){try{const pj=(DB.projects||[]).find(x=>x.projNo===projNo);if(pj&&typeof hdCompose==='function'){const _f=HDF,_d=HD_PDOC,_l=HDL;HDF=[];HD_PDOC={};HDL='';const c=hdCompose(pj,to,'','',false);HDF=_f;HD_PDOC=_d;HDL=_l;Object.assign(mail,{facts:c.facts,todo:c.todo,after:'',intro:'',todoTitle:c.todoTitle,path:c.path,pathTitle:c.pathTitle});}}catch(e){}}   /* v42.12: อีเมลอัตโนมัติถึงแผน/การเงินจัดวางแบบเดียวกัน */DB.meta.notifs=DB.meta.notifs||[];DB.meta.notifs.unshift({id:'n'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),to:(to||''),title:title,body:body||'',projNo:projNo||'',ts:Date.now(),read:false,mail:mail||null,by:((CURRENT_USER&&CURRENT_USER.email)||'')});if((DB.meta.notifs.length)>300)DB.meta.notifs=DB.meta.notifs.slice(0,300);}
 function myKeys(){const u=CURRENT_USER||{};return [u.email,ROLE,u.coordName,u.vetName,u.headName,u.name].filter(Boolean).map(x=>(''+x).toLowerCase());}
 function nfByAdmin(n){const e=String(n&&n.by||'').toLowerCase();return !!e&&((DB.meta.users||[]).some(u=>String(u.email||'').toLowerCase()===e&&u.role==='admin')||(CURRENT_USER&&ROLE==='admin'&&String(CURRENT_USER.email||'').toLowerCase()===e));}
@@ -4325,7 +4334,7 @@ function myTasks(){
     if(end&&end<todayISO&&(isHeadOf(p)||ROLE==='admin')&&String(p.status||'').indexOf('รอปิด')!==0&&!(ns&&WHO_ROLE[ns.who]===ROLE&&/ปิด/.test(ns.what)))
       out.push({no:p.projNo,name:p.shortName||p.fullName||'',what:isHeadOf(p)?'โครงการเกินกำหนดสิ้นสุด — ขอปิดโครงการ หรือยื่นขอขยายเวลา':'โครงการเกินกำหนดสิ้นสุดและยังไม่ปิด — ติดตามหัวหน้าโครงการ',sub:'สิ้นสุด '+fmtDate(end),age:daysSince(tlDate(end)),view:'reg',arg:p.projNo,bad:true});
   });
-  if(ROLE==='admin')(DB.projects||[]).forEach(p=>{if(isClosed(p)&&holdPend(p).length){const h=holdPend(p)[0];out.push({no:p.projNo,name:p.shortName||p.fullName||'',what:'รายงานการประชุม'+(h.meetingNo?' ครั้งที่ '+h.meetingNo:'')+' เสร็จแล้ว กดแจ้งแผนและการเงิน',sub:'แจ้งปิดโครงการ',view:'reg',arg:p.projNo});}});
+  if(ROLE==='admin')(DB.projects||[]).forEach(p=>{if(isClosed(p)&&holdPend(p).length){const h=holdPend(p)[0];out.push({no:p.projNo,name:p.shortName||p.fullName||'',what:'แนบรายงานการประชุม'+(h.meetingNo?' ครั้งที่ '+h.meetingNo:'')+' เพื่อแจ้งแผน',sub:'แจ้งปิดโครงการ',view:'reg',arg:p.projNo});}});
   // ตัดซ้ำ (โครงการเดียวกัน งานเดียวกัน)
   const seen=new Set();return out.filter(t=>{const k=t.no+'|'+t.what;if(seen.has(k))return false;seen.add(k);return true;}).sort((a,b)=>(b.bad?1:0)-(a.bad?1:0)||(b.age||0)-(a.age||0));
 }
@@ -4765,7 +4774,7 @@ ${ch?`<div class="dec-chg">แก้ไขจากครั้งก่อน: 
 <div class="fld"><label>วันที่ประชุม<span class="req">*</span></label><input id="ap_date" type="date"></div>
 </div>
 <div class="fld"><label id="decNoteL">หมายเหตุ (ถ้ามี)</label><textarea id="ap_note" rows="3"></textarea></div>
-<div id="decMin">${minBox()}</div>
+<div id="decMin">${mnBox()}</div>
 ${self?`<div id="decSelf" style="background:#fdf6e9;border:1.5px solid #e0c58a;border-radius:10px;padding:10px 13px;font-size:13px;color:#6e4405;margin-top:10px">
   <b>โครงการนี้ท่านเป็นผู้เสนอเอง</b> — ตามหลักการแบ่งแยกหน้าที่ การอนุมัติต้องอ้างอิงมติคณะกรรมการบริหารเท่านั้น ระบบจะบันทึกไว้ในประวัติการใช้งาน
   <label style="display:flex;gap:8px;align-items:flex-start;margin-top:8px;font-weight:600"><input type="checkbox" id="ap_self" style="margin-top:4px">ยืนยันว่าโครงการนี้ได้รับอนุมัติจากมติคณะกรรมการบริหารตามครั้งที่ระบุ</label></div>`:''}
@@ -4777,9 +4786,9 @@ function decToggle(){const k=(document.querySelector('input[name=dk]:checked')||
   const B={approve:'บันทึกมติ: อนุมัติ',ret:'บันทึกมติ: ส่งกลับให้แก้ไข',rej:'บันทึกมติ: ไม่อนุมัติ',pre:'ส่งกลับให้แก้ไข'};
   const nl=document.getElementById('decNoteL');if(nl)nl.innerHTML=esc(L[k])+(k==='approve'?'':'<span class="req">*</span>');
   const show=(id,v)=>{const e=document.getElementById(id);if(e)e.style.display=v?'':'none';};
-  show('decMeet',k!=='pre');show('decMin',k!=='pre');show('decSelf',k==='approve');
+  show('decMeet',k!=='pre');show('decMin',k==='approve');show('decSelf',k==='approve');
   const b=document.getElementById('decBtn');if(b){b.textContent=B[k];b.className='btn '+(k==='rej'?'danger':'primary');}
-  document.querySelectorAll('.dec-o').forEach(x=>x.classList.toggle('on',!!x.querySelector('input:checked')));}
+  document.querySelectorAll('.dec-o').forEach(x=>x.classList.toggle('on',!!x.querySelector('input:checked')));mnBtn();}
 function propDecPush(pr,kind,meet,date,note,files){pr.decisions=Array.isArray(pr.decisions)?pr.decisions:[];
   pr.decisions.push({kind,round:+pr.round||1,meetingNo:meet||'',date:date||'',note:note||'',files:(files||[]).map(f=>({id:f.id,name:f.name||''})),by:(CURRENT_USER||{}).name||'',at:Date.now()});}
 function doDecideProp(id){
@@ -6164,24 +6173,51 @@ function holdsOf(p){return (p&&p.ext&&Array.isArray(p.ext.holds))?p.ext.holds:[]
 function holdPend(p){return holdsOf(p).filter(h=>!h.sent&&!h.minutesReady);}   // ยังรอหัวหน้างานแนบรายงานการประชุม
 function holdWaiting(p){if(ROLE==='admin'||!p)return false;const r=ROLE==='policy'?'policy':ROLE==='finance'?'finance':'';if(!r)return false;
   return holdsOf(p).some(h=>!h.sent&&(h.items||[]).some(i=>i.to===r)&&!(h.minutesReady&&stepDone(p,'vendor')));}
-function holdWrap(f,kind,find){return function(){const outer=!HOLD;if(outer)HOLD={items:[],kind};let ret;
+function holdWrap(f,kind,find){return function(){const outer=!HOLD;
+  if(outer&&mnOn()&&/กำลังอัปโหลด/.test((document.getElementById('hdMsg')||{}).textContent||'')){toast('รอให้อัปโหลดไฟล์เสร็จก่อน','bad');return;}
+  const mn=(outer&&mnOn())?{files:HDF.slice(),note:((document.getElementById('hd_note')||{}).value||'').trim()}:null;   // v42.71: รายงานการประชุมที่แนบในหน้าบันทึกมติ
+  if(outer)HOLD={items:[],kind};let ret;
   try{ret=f.apply(this,arguments);}finally{if(outer){const H=HOLD;HOLD=null;
     if(H.items.length){try{const x=find.apply(this,arguments)||{};const p=x.p;
       if(p){const E=ex42(p);E.holds=Array.isArray(E.holds)?E.holds:[];const me=CURRENT_USER||{};
         E.holds.push({id:'H'+Date.now().toString(36),kind,meetingNo:x.meetingNo||'',date:x.date||'',items:H.items,at:Date.now(),by:me.name||me.email||''});
         save();render(VIEW==='reg'?p.projNo:undefined);updNotifBell();
-        setTimeout(()=>toast('บันทึกมติแล้ว · แจ้งหัวหน้าโครงการแล้ว — แผน/การเงินจะได้รับแจ้งเมื่อกด "แจ้งแผนและการเงิน" หลังรายงานการประชุมเสร็จ','ok'),60);}}catch(e){}}}}
+        if(mn&&mn.files.length){HDF=[];setTimeout(()=>toast('บันทึกมติแล้ว กำลังแจ้งแผนพร้อมรายงานการประชุม','ok'),60);mnSendNow(p.projNo,mn);}
+        else setTimeout(()=>toast('บันทึกมติแล้ว แจ้งหัวหน้าโครงการและการเงินแล้ว แผนจะได้รับแจ้งเมื่อแนบรายงานการประชุม','ok'),60);}}catch(e){}}}}
   return ret;};}
 doApproveProp=holdWrap(doApproveProp,'approve',function(id){const pr=(DB.proposals||[]).find(x=>x.id===id)||{};return {p:DB.projects.find(x=>x.fromProposal===id),meetingNo:pr.approveMeetingNo,date:pr.approveDate};});
 saveReqDecision=holdWrap(saveReqDecision,'req',function(no,ri){const p=DB.projects.find(x=>x.projNo===no);const r=p&&(p.changeReqs||[])[ri];const d=r&&r.decision;const rn=p&&(p.renewals||[]).slice(-1)[0];return {p,meetingNo:(d&&d.meetingNo)||(rn&&rn.meetingNo)||'',date:(d&&d.date)||(rn&&rn.date)||''};});
 saveRenew=holdWrap(saveRenew,'req',function(no){const p=DB.projects.find(x=>x.projNo===no);const rn=p&&(p.renewals||[]).slice(-1)[0];return {p,meetingNo:(rn&&rn.meetingNo)||'',date:(rn&&rn.date)||''};});
 doCloseProject=holdWrap(doCloseProject,'close',function(no){const p=DB.projects.find(x=>x.projNo===no);const c=(p&&p.closeInfo)||{};return {p,meetingNo:c.meetingNo,date:c.date};});
+/* ===== v42.71: การแจ้งทุกขั้นอยู่ที่หน้าบันทึกมติ =====
+   กดบันทึกมติ → หัวหน้าโครงการและการเงินได้รับแจ้งทันที · แนบรายงานการประชุมเมื่อใด ระบบแจ้งแผนเมื่อนั้น
+   แนบได้ 2 จังหวะ: ในหน้าบันทึกมติ (mnBox) หรือภายหลังจากปุ่ม "แนบรายงานการประชุม" (holdDlg) */
+function mnBox(n){return `<div class="fsec" id="mnSec" style="margin-top:10px;padding:12px 14px"><div class="fsec-t" style="font-size:13px">${n||''}รายงานการประชุม (แนบเมื่อใด ระบบแจ้งแผนเมื่อนั้น)</div><div id="hdFiles"></div><div class="fld" id="mnNoteF" style="margin:8px 0 0;display:none"><label>หมายเหตุถึงแผน (ถ้ามี)</label><input id="hd_note"></div></div>`;}
+function mnOn(){const s=document.getElementById('mnSec'),m=document.getElementById('modal');if(!s||!m||!m.classList.contains('show')||s.style.display==='none')return false;const d=document.getElementById('decMin');return !(d&&d.contains(s)&&d.style.display==='none');}
+function mnBtn(){const s=document.getElementById('mnSec');if(!s)return;const nf=document.getElementById('mnNoteF');if(nf)nf.style.display=HDF.length?'':'none';
+  const b=[...document.querySelectorAll('#modal .mf .btn.primary,#modal .mf .btn.danger')].pop();if(!b)return;b.textContent=b.textContent.replace(/ และแจ้งแผน$/,'')+((mnOn()&&HDF.length)?' และแจ้งแผน':'');}
+let MN_Q=Promise.resolve();
+function mnQ(fn){const r=MN_Q.then(fn,fn);MN_Q=r.catch(()=>{});return r;}   // ทำเอกสารแนบทีละชุด ไม่ชนกัน
+function mnSendNow(no,mn){return mnQ(async()=>{let p=DB.projects.find(x=>x.projNo===no);if(!p)return;let docs=[];try{docs=await projDocFiles(p);}catch(e){docs=[];}
+  p=DB.projects.find(x=>x.projNo===no)||p;const _f=HDF,_d=HD_PDOC,_l=HDL;HDF=mn.files.slice();HD_PDOC={};HD_PDOC[no]=docs;HDL='';HD_WAITN=0;let w=0;
+  try{holdSendP(p,false,mn.note);w=HD_WAITN;HD_WAITN=0;logAct('แนบรายงานการประชุมพร้อมบันทึกมติ โครงการ '+no);}finally{HDF=_f;HD_PDOC=_d;HDL=_l;}
+  save();render(VIEW==='reg'?no:undefined);updNotifBell();
+  toast(w?'เก็บรายงานการประชุมไว้แล้ว ระบบจะแจ้งแผนเมื่อการเงินบันทึกเลข Vendor':'แจ้งแผนพร้อมรายงานการประชุมแล้ว','ok');});}
+function clSendFinance(p0,meet){const no=p0.projNo;return mnQ(async()=>{let p=DB.projects.find(x=>x.projNo===no);if(!p)return;let docs=[];try{docs=await projDocFiles(p);}catch(e){docs=[];}
+  p=DB.projects.find(x=>x.projNo===no)||p;const _f=HDF,_d=HD_PDOC,_l=HDL;HDF=[];HD_PDOC={};HD_PDOC[no]=docs;HDL='';
+  try{hdSendProj(p,['finance'],meet,'',false);}finally{HDF=_f;HD_PDOC=_d;HDL=_l;}save();updNotifBell();});}
+function finFyi(p,subject,lines){const no=p.projNo;const t='โครงการเลขที่ '+no+' '+subject+' (แจ้งเพื่อทราบ)';
+  const b='โครงการเลขที่ '+no+' "'+(p.fullName||'')+'"\n'+lines.map(x=>(x[0]?x[0]+': ':'')+x[1]).join('\n');
+  const ml=mkMail('',t,b,'finance');if(ml)Object.assign(ml,{facts:lines.map(x=>[x[0],x[1]]),todo:[],todoTitle:'',path:[],pathTitle:'',after:'',intro:'แจ้งเพื่อทราบ'});
+  notify('finance',t,b,no,ml);}
+{const _om71=openModal;openModal=function(){const r=_om71.apply(this,arguments);if(document.getElementById('mnSec')){HDF=[];HDL='';HD=null;hdFilesRender();}return r;};
+ const _ap71=apSendFinance;apSendFinance=function(p,meet){return mnQ(()=>_ap71(p,meet));};}
 function holdRoles(h){const R=[...new Set((h.items||[]).map(i=>i.to))];return R.map(r=>r==='policy'?'แผน':'การเงิน').join(' · ');}
 /* v42.6: หน้าต่างแจ้งแผน/การเงิน — แนบรายงานการประชุมได้ · แจ้งได้ทุกโครงการ (รวมมติที่บันทึกก่อน v42.4) · แจ้งซ้ำได้ */
 let HDF=[];let HD=null;
 function hdSuggest(p){const R=[];const nm=(p.shortName||p.fullName||'');
   const noReal=!/^[0-9A-Za-z\-]+$/.test(String(p.projNo||''))||String(p.projNo||'').indexOf('รอเลข')===0;
-  if(isClosed(p)){R.push({to:'policy',title:'ปิดโครงการแล้ว',body:'โครงการ "'+nm+'" คณะกรรมการบริหารอนุมัติปิดโครงการแล้ว กรุณาปิดชุดงบประมาณใน CUERP'});R.push({to:'finance',title:'ปิดโครงการแล้ว',body:'โครงการ "'+nm+'" คณะกรรมการบริหารอนุมัติปิดโครงการแล้ว กรุณาดำเนินการด้านการเงินเพื่อปิดโครงการ'});return R;}
+  if(isClosed(p)){R.push({to:'policy',title:'ปิดโครงการแล้ว',body:'โครงการ "'+nm+'" คณะกรรมการบริหารอนุมัติปิดโครงการแล้ว แจ้งเพื่อทราบ'});R.push({to:'finance',title:'ปิดโครงการแล้ว',body:'โครงการ "'+nm+'" คณะกรรมการบริหารอนุมัติปิดโครงการแล้ว กรุณาดำเนินการด้านการเงินเพื่อปิดโครงการ'});return R;}
   if(p.pendingCuerp){R.push({to:'policy',title:'ดำเนินการใน CUERP ตามมติ',body:'โครงการ "'+nm+'" มีรายการที่ต้องปรับใน CUERP ตามมติคณะกรรมการบริหาร ดูที่เมนู ปรับใน CUERP ตามมติ'});return R;}
   if(noReal){R.push({to:'policy',title:'อนุมัติแล้ว — ขอเลขชุดงบประมาณ + ออกรหัสโครงการ',body:'โครงการ "'+nm+'" ได้รับอนุมัติจากคณะกรรมการบริหารแล้ว กรุณาขอเลขชุดงบประมาณและออกรหัสโครงการ'});return R;}
   if(!stepDone(p,'vendor')||!stepDone(p,'bank')){R.push({to:'finance',title:finTask(),body:'โครงการ '+p.projNo+' "'+nm+'" ได้รับอนุมัติแล้ว กรุณา'+finTask()+' ดูที่เมนู บันทึกรหัสและบัญชี'});return R;}
@@ -6189,7 +6225,7 @@ function hdSuggest(p){const R=[];const nm=(p.shortName||p.fullName||'');
   R.push({to:'policy',title:'แจ้งเพื่อทราบ',body:'โครงการ '+p.projNo+' "'+nm+'"'});R.push({to:'finance',title:'แจ้งเพื่อทราบ',body:'โครงการ '+p.projNo+' "'+nm+'"'});return R;}
 function hdFilesRender(){const b=document.getElementById('hdFiles');if(!b)return;
   b.innerHTML=HDF.map((f,i)=>`<div class="qf-row">📎 <b>${esc(f.name||'รายงานการประชุม')}</b><button type="button" class="btn ghost sm" onclick="qfOpenId('${esc(f.id)}')">เปิดดู</button><button type="button" class="btn ghost sm" onclick="HDF.splice(${i},1);hdFilesRender()">เอาออก</button></div>`).join('')
-   +(HDF.length<3?`<label class="btn ghost sm qf-pick">📎 แนบรายงานการประชุม<input type="file" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document,image/jpeg,image/png" hidden onchange="hdUpload(this)"></label>`:'')+`<div id="hdMsg" class="hd-msg"></div>`;}
+   +(HDF.length<3?`<label class="btn ghost sm qf-pick">📎 แนบรายงานการประชุม<input type="file" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document,image/jpeg,image/png" hidden onchange="hdUpload(this)"></label>`:'')+`<div id="hdMsg" class="hd-msg"></div>`;mnBtn();}
 const HD_EXT={pdf:'application/pdf',jpg:'image/jpeg',jpeg:'image/jpeg',png:'image/png',doc:'application/msword',docx:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'};
 function hdSay(t,bad){const m=document.getElementById('hdMsg');if(m){m.textContent=t||'';m.className='hd-msg'+(bad?' bad':'');}}
 function hdUpload(inp){const f=inp.files&&inp.files[0];if(!f)return;inp.value='';
@@ -6222,14 +6258,13 @@ function holdDlg(no,again,meet){if(ROLE!=='admin')return;HDF=[];
   if(pend){HD={mode:'hold',no:no||'',meet:meet||''};
     const rows=P.map(p=>holdPend(p).map(h=>`<tr><td>${esc(p.projNo)}<div class="mt-h">${esc(p.shortName||p.fullName||'')}</div></td><td>${esc(HOLD_KIND[h.kind]||'')}${h.meetingNo?' · ครั้งที่ '+esc(h.meetingNo):''}</td><td>${esc(holdRoles(h))}</td></tr>`).join('')).join('');
     const mn=meet||((holdPend(P[0])[0]||{}).meetingNo)||'';
-    openModal(`<div class="mh">แจ้งแผนและการเงิน${mn?' — มติครั้งที่ '+esc(mn):''}</div>
+    openModal(`<div class="mh">แนบรายงานการประชุม${mn?' — มติครั้งที่ '+esc(mn):''}</div>
   <table class="tbl" style="font-size:13.5px;width:100%"><tr><th>โครงการ</th><th>เรื่อง</th><th>แจ้งถึง</th></tr>${rows}</table>
-  <div class="fld" style="margin-top:12px"><label>รายงานการประชุม <span class="hint">PDF/Word/JPG/PNG ไม่เกิน 10 MB · แนบไปกับอีเมล และเปิดดูได้จากกระดิ่ง</span></label><div id="hdFiles"></div></div>
+  <div class="fld" style="margin-top:12px"><label>รายงานการประชุม</label><div id="hdFiles"></div></div>
   <div class="fld"><label>หรือลิงก์รายงานการประชุม (Google Drive) <span class="hint">ถ้าไฟล์ใหญ่หรืออยู่ใน Drive แล้ว</span></label><input id="hd_link" placeholder="https://drive.google.com/..."></div>
   <label style="display:flex;gap:10px;align-items:center;margin:10px 0 2px;font-weight:600;cursor:pointer"><input type="checkbox" id="hd_docs" checked> แนบเอกสารของโครงการไปด้วย <span class="hint" style="font-weight:400">${esc(P.map(projDocsTxt).filter(Boolean)[0]||'')}</span></label><div id="hdProg" class="hd-msg"></div>
-  <label style="display:flex;gap:10px;align-items:center;margin:12px 0 4px;font-weight:600;cursor:pointer"><input type="checkbox" id="hd_ok" style="width:18px;height:18px;min-height:0;flex:none;margin:0"> รายงานการประชุม${mn?' ครั้งที่ '+esc(mn):''} เสร็จเรียบร้อยแล้ว</label>
   <div class="fld" style="margin-top:8px"><label>หมายเหตุถึงแผน/การเงิน (ถ้ามี)</label><input id="hd_note"></div>
-  <div class="mf"><button class="btn ghost" onclick="closeModal()">ยกเลิก</button><button class="btn primary" onclick="holdGo()">แจ้งแผนและการเงิน</button></div>`);
+  <div class="mf"><button class="btn ghost" onclick="closeModal()">ยกเลิก</button><button class="btn primary" onclick="holdGo()">แนบ และแจ้งแผน</button></div>`);
     hdFilesRender();return;}
   const p=P[0];const last=holdsOf(p).filter(h=>h.sent).slice(-1)[0];
   const sug=(last&&last.items&&last.items.length)?last.items.map(it=>({to:it.to,title:it.title,body:it.body})):hdSuggest(p);
@@ -6258,8 +6293,8 @@ function hdCompose(p,role,meet,note,again,opt){
   const real=/^[0-9A-Za-z\-]+$/.test(String(p.projNo||''))&&String(p.projNo).indexOf('รอเลข')!==0;
   const pr=propOfProj(p)||{};const st=(k)=>stepDone(p,k);
   let topic='แจ้งเพื่อทราบ',todo=[],after='';
-  if(isClosed(p)){topic='อนุมัติปิดโครงการ';
-    todo=role==='policy'?['ปิดชุดงบประมาณของโครงการในระบบ CUERP']:['ตรวจสอบยอดคงเหลือตามงบรายรับ-รายจ่ายที่แนบ','โอนเงินคงเหลือเป็นรายรับศูนย์ แล้วบันทึกในระบบ (รายการ “โอนเงินคงเหลือเป็นรายรับศูนย์”)'];}
+  if(isClosed(p)&&!(role==='policy'&&p.pendingCuerp)){topic=role==='policy'?'อนุมัติปิดโครงการ — แจ้งเพื่อทราบ':'อนุมัติปิดโครงการ';   // v42.71: แผนรับทราบ ไม่มีงานใน CUERP
+    todo=role==='policy'?[]:['ตรวจสอบยอดคงเหลือตามงบรายรับ-รายจ่ายที่แนบ','โอนเงินคงเหลือเป็นรายรับศูนย์ แล้วบันทึกในระบบ (รายการ “โอนเงินคงเหลือเป็นรายรับศูนย์”)'];}
   else if(role==='policy'&&p.pendingCuerp){topic='อนุมัติคำขอเปลี่ยนแปลง — ปรับข้อมูลใน CUERP';
     const w=String(cuerpWorkText(p)||'').split('\n').map(x=>x.trim()).filter(x=>x&&!/^กรุณา/.test(x)&&!/^ชุดงบประมาณ CUERP/.test(x));
     todo=(w.length?w.map(x=>'ปรับใน CUERP — '+x):['ปรับข้อมูลในระบบ CUERP ตามมติ']).concat(['กดยืนยันในระบบที่เมนู “ปรับใน CUERP ตามมติ”']);after='เมื่อยืนยันแล้ว ระบบจะแจ้งหัวหน้าโครงการและหัวหน้างานให้ทราบโดยอัตโนมัติ';}
@@ -6278,11 +6313,12 @@ function hdCompose(p,role,meet,note,again,opt){
   else if(role==='policy'&&!st('cuerp')){if(vend)facts.push(vend);facts.push(per);if(mt)facts.push(['มติคณะกรรมการบริหาร','ครั้งที่ '+mt]);}
   else{if(vend)facts.push(vend);facts.push(per);}
   if(!facts.length)facts.push(head);
-  after='';const docs=[],intro='';
+  after='';const docs=[],intro=(isClosed(p)&&role==='policy'&&!p.pendingCuerp)?'แจ้งเพื่อทราบ ไม่มีงานที่ต้องทำในระบบ CUERP':'';
   const L=[(real?p.projNo+' ':'')+(p.fullName||p.shortName||pr.projName||'')].concat(facts.map(f=>'• '+f[0]+': '+f[1]));
   if(HDL)L.push('รายงานการประชุม: '+HDL);
   const todoTitle=role==='policy'?'สิ่งที่แผนต้องทำ':'สิ่งที่การเงินต้องทำ';
   const path=isClosed(p)||p.pendingCuerp?[]:(role==='finance'&&!st('vendor'))?apPath(1):(role==='policy'&&!st('cuerp'))?apPath(2):[];
+  if(intro)L.push('',intro);
   if(todo.length)L.push('',todoTitle,...todo.map((t,i)=>(todo.length>1?(i+1)+'. ':'')+t));
   if(path.length)L.push('','เส้นทางของงาน',...path.map(x=>x[2]+' '+x[0]));
   if(note)L.push('','หมายเหตุจากหัวหน้างาน: '+note);
@@ -6306,7 +6342,7 @@ function holdSendP(p,again,note,meetIn){const me=CURRENT_USER||{};const L=again?
 async function holdGo(){if(ROLE!=='admin'||!HD)return;const g=id=>document.getElementById(id);const note=((g('hd_note')||{}).value||'').trim();const me=CURRENT_USER||{};let n=0;
   HDL=((g('hd_link')||{}).value||'').trim();if(HDL&&!/^https:\/\/[^\s"'<>]+$/.test(HDL)){toast('ลิงก์ต้องขึ้นต้นด้วย https://','bad');return;}
   if(/กำลังอัปโหลด/.test((g('hdMsg')||{}).textContent||'')){toast('รอให้อัปโหลดไฟล์เสร็จก่อน','bad');return;}
-  if(HD.mode==='hold'){if(g('hd_ok')&&!g('hd_ok').checked){toast('ติ๊กยืนยันว่ารายงานการประชุมเสร็จแล้ว','bad');return;}
+  if(HD.mode==='hold'){if(!HDF.length&&!HDL){toast('แนบรายงานการประชุม หรือใส่ลิงก์ก่อน','bad');return;}   // v42.71: แนบแล้วจึงแจ้งแผน
     const P0=HD.meet?(DB.projects||[]).filter(p=>holdPend(p).some(h=>h.meetingNo===HD.meet)):[DB.projects.find(x=>x.projNo===HD.no)].filter(Boolean);
     if(!(await hdMakeDocs(P0)))return;
     const P=HD.meet?(DB.projects||[]).filter(p=>holdPend(p).some(h=>h.meetingNo===HD.meet)):[DB.projects.find(x=>x.projNo===HD.no)].filter(Boolean);
@@ -6340,7 +6376,7 @@ function vendorToPolicy(p){const H=holdsOf(p).filter(h=>!h.sent&&h.kind==='appro
   if(h.minutesReady){const _f=HDF,_d=HD_PDOC,_l=HDL;HDF=(h.files||[]).slice();HD_PDOC={};HDL=h.link||'';
     try{hdSendProj(p,['policy'],h.meetingNo||'',h.note||'',false,{intro:'การเงินบันทึกเลข Vendor แล้ว · มติคณะกรรมการบริหาร'+(h.meetingNo?' ครั้งที่ '+h.meetingNo:'')+' · รายงานการประชุมเรียบร้อยแล้ว'});}finally{HDF=_f;HD_PDOC=_d;HDL=_l;}}
   else{const t='โครงการเลขที่ '+p.projNo+' การเงินได้เลข Vendor แล้ว — แนบรายงานการประชุมเพื่อส่งแผน';
-    notify('admin',t,'การเงินบันทึกเลข Vendor ('+(p.vendorId||'-')+') แล้ว\nกรุณาแนบรายงานการประชุม'+(h.meetingNo?' ครั้งที่ '+h.meetingNo:'')+' แล้วกด "แจ้งแผน/การเงิน" ระบบจะส่งต่อให้แผนขอชุดงบประมาณ',p.projNo,mkMail('',t,'การเงินบันทึกเลข Vendor แล้ว กรุณาแนบรายงานการประชุมเพื่อส่งแผน','admin'));}
+    notify('admin',t,'การเงินบันทึกเลข Vendor ('+(p.vendorId||'-')+') แล้ว\nกรุณาแนบรายงานการประชุม'+(h.meetingNo?' ครั้งที่ '+h.meetingNo:'')+' ระบบจะส่งต่อให้แผนขอชุดงบประมาณ',p.projNo,mkMail('',t,'การเงินบันทึกเลข Vendor แล้ว กรุณาแนบรายงานการประชุมเพื่อส่งแผน','admin'));}
   return true;}
 /* ===== v42.10: แนบเอกสารของโครงการไปกับอีเมลแจ้งแผน/การเงิน (พร้อมรายงานการประชุม) ===== */
 let PDFLIB=null;
@@ -6398,7 +6434,6 @@ function hmOpen(meet){if(ROLE!=='admin')return;HDF=[];HDL='';
   <div class="fld"><label>หรือลิงก์รายงานการประชุม (Google Drive)</label><input id="hd_link" placeholder="https://drive.google.com/..."></div>
   <label style="display:flex;gap:10px;align-items:center;margin:8px 0 2px;font-weight:600;cursor:pointer"><input type="checkbox" id="hd_docs" checked> แนบเอกสารของโครงการไปด้วย <span class="hint" style="font-weight:400">(แบบเสนอ · คำขอเปลี่ยนแปลง · รายงานปิด + งบรายรับ-รายจ่าย ตามเรื่อง)</span></label>
   <div id="hdProg" class="hd-msg"></div>
-  <label id="hmOkL" style="display:none;gap:10px;align-items:center;margin:10px 0 2px;font-weight:600;cursor:pointer"><input type="checkbox" id="hd_ok" style="width:18px;height:18px;min-height:0;flex:none;margin:0"> รายงานการประชุมเสร็จเรียบร้อยแล้ว</label>
   <div class="mf"><button class="btn ghost" onclick="closeModal()">ยกเลิก</button><button class="btn primary" id="hmGo" onclick="hmGo()">แจ้ง</button></div>`);
   hdFilesRender();hmList();}
 function hmPick(m){if(!HM)return;if(m==='none')HM.sel.clear();else HM.P.forEach(no=>{const p=DB.projects.find(x=>x.projNo===no);if(p&&holdPend(p).length)HM.sel.add(no);});hmList();}
@@ -6422,7 +6457,7 @@ async function hdMakeDocs(P){HD_PDOC={};const c=document.getElementById('hd_docs
 async function hmGo(){if(ROLE!=='admin'||!HM)return;const g=id=>document.getElementById(id);
   if(!HM.sel.size){toast('เลือกโครงการอย่างน้อย 1 โครงการ','bad');return;}
   const P=[...HM.sel].map(no=>DB.projects.find(x=>x.projNo===no)).filter(Boolean);
-  if(P.some(p=>holdPend(p).length)&&!(g('hd_ok')&&g('hd_ok').checked)){toast('ติ๊กยืนยันว่ารายงานการประชุมเสร็จแล้ว','bad');return;}
+  if(P.some(p=>holdPend(p).length)&&!HDF.length&&!((g('hd_link')||{}).value||'').trim()){toast('แนบรายงานการประชุม หรือใส่ลิงก์ก่อน','bad');return;}   // v42.71
   if(/กำลังอัปโหลด/.test((g('hdMsg')||{}).textContent||'')){toast('รอให้อัปโหลดไฟล์เสร็จก่อน','bad');return;}
   HDL=((g('hd_link')||{}).value||'').trim();if(HDL&&!/^https:\/\/[^\s"'<>]+$/.test(HDL)){toast('ลิงก์ต้องขึ้นต้นด้วย https://','bad');return;}
   const note=((g('hd_note')||{}).value||'').trim(),meet=((g('hd_meet')||{}).value||'').trim();const me=CURRENT_USER||{};let n=0;
@@ -6432,13 +6467,13 @@ async function hmGo(){if(ROLE!=='admin'||!HM)return;const g=id=>document.getElem
       const E=ex42(p);E.holds=Array.isArray(E.holds)?E.holds:[];E.holds.push({id:'H'+Date.now().toString(36)+p.projNo,kind:'manual',meetingNo:meet,date:'',items:items.map(it=>({to:it.to,title:it.title,body:it.body,projNo:p.projNo})),at:Date.now(),by:me.name||me.email||'',sent:Date.now(),sentBy:me.name||me.email||'',files:HDF.map(f=>({id:f.id,name:f.name}))});}
     logAct('แจ้งแผน/การเงิน โครงการ '+p.projNo);});
   const k=P.length,w=HD_WAITN;HD_WAITN=0;HM=null;HDF=[];HDL='';HD_PDOC={};save();closeModal();render();updNotifBell();toast((n?'แจ้งแล้ว '+n+' ข้อความ':'')+(w?(n?' · ':'')+'เก็บรายงานการประชุมไว้ '+w+' โครงการ — ระบบจะส่งแผนเองเมื่อการเงินบันทึก Vendor':'')||'ไม่มีรายการให้แจ้ง','ok');}
-function holdBtn(p){if(ROLE!=='admin')return '';if(holdPend(p).length)return `<button class="btn primary sm" onclick="holdDlg('${esc(p.projNo)}',0)">แจ้งแผนและการเงิน</button>`;
+function holdBtn(p){if(ROLE!=='admin')return '';if(holdPend(p).length)return `<button class="btn primary sm" onclick="holdDlg('${esc(p.projNo)}',0)">แนบรายงานการประชุม</button>`;
   return `<button class="btn ghost sm" onclick="holdDlg('${esc(p.projNo)}',1)">แจ้งแผน/การเงิน</button>`;}
 function holdPanel42(m){if(ROLE!=='admin'||!m)return '';
   const P=[],S=[];(DB.projects||[]).forEach(p=>holdsOf(p).forEach(h=>{if(String(h.meetingNo||'')!==String(m.no||''))return;(h.sent?S:P).push({p,h});}));
   if(!P.length&&!S.length)return '';
   const tr=(x,act)=>`<tr><td>${pnm42(x.p)}</td><td>${esc(HOLD_KIND[x.h.kind]||'')}</td><td>${esc(holdRoles(x.h))}</td><td class="nowrap">${act}</td></tr>`;
-  return `<div class="panel p42"><div class="panel-h"><h2>แจ้งแผนและการเงิน (หลังรายงานการประชุมเสร็จ)</h2>${P.some(x=>!x.h.minutesReady)?`<button class="btn primary sm" onclick="hmOpen('${esc(m.no)}')">รายงานการประชุมเสร็จแล้ว — แจ้งแผน/การเงิน (${P.filter(x=>!x.h.minutesReady).length})</button>`:''}</div>
+  return `<div class="panel p42"><div class="panel-h"><h2>รายงานการประชุม (แนบแล้วระบบแจ้งแผน)</h2>${P.some(x=>!x.h.minutesReady)?`<button class="btn primary sm" onclick="hmOpen('${esc(m.no)}')">แนบรายงานการประชุม (${P.filter(x=>!x.h.minutesReady).length})</button>`:''}</div>
   ${tbl42(['โครงการ','มติ','แจ้งถึง',''],P.map(x=>tr(x,minAuto(x.p,x.h)?st42('ok','แจ้งแล้ว (เมื่อได้เลข Vendor)'):x.h.minutesReady?st42('ok','แนบแล้ว รอเลข Vendor'):st42('wait','รอแนบรายงาน'))).concat(S.map(x=>tr(x,st42('ok','แจ้งแล้ว '+fmtDate(isoL(new Date(x.h.sent))))+(x.h.resent&&x.h.resent.length?` <span class="mt-h">(ซ้ำ ${x.h.resent.length})</span>`:'')+` <button class="btn ghost sm" onclick="holdDlg('${esc(x.p.projNo)}',1)">แจ้งอีกครั้ง / แนบรายงาน</button>`))))}</div>`;}
 function weekTag(){const d=new Date();const onejan=new Date(d.getFullYear(),0,1);return d.getFullYear()+'w'+Math.ceil((((d-onejan)/86400000)+onejan.getDay()+1)/7);}
 function remTag(before,tag){const L=(DB.meta&&DB.meta.notifs)||[];for(let i=0;i<L.length&&i<4;i++){if(L[i]===before)break;L[i].tag=tag;}}   // v42.57: ติดแท็กทุกรายการที่เพิ่งสร้าง
@@ -6569,7 +6604,7 @@ function vRqMenu42(arg){
   const A=rqAll42().filter(x=>ROLE==='admin'||isHeadOf(x.p)||isCoordOf(x.p));
   const T={wait:A.filter(x=>x.r.status==='รออนุมัติ'),cuerp:A.filter(x=>x.r.status==='รอดำเนินการใน CUERP'),done:A.filter(x=>x.r.status!=='รออนุมัติ'&&x.r.status!=='รอดำเนินการใน CUERP')};
   const L=T[T42.rq]||[];
-  const rows=L.map(x=>`<tr><td>${pnm42(x.p)}</td><td><b>${esc(x.r.type)}</b><div style="font-size:12.5px;white-space:pre-line">${esc(crDetail(x.r))}</div>${crFileLinks(x.r)}</td><td class="nowrap">${x.r.at?fmtDate(isoL(new Date(x.r.at))):'-'}</td><td>${rqPill42(x.r.status)}${x.r.decision?`<div class="mt-h">มติครั้งที่ ${esc(x.r.decision.meetingNo||'-')}</div>`:''}</td><td class="nowrap">${ROLE==='admin'&&x.r.status==='รออนุมัติ'?`<button class="btn primary sm" onclick="openRenew('${esc(x.p.projNo)}',${x.i})">บันทึกมติ</button>`:''}<button class="btn ghost sm" onclick="doPrint(crReport('${esc(x.p.projNo)}',${x.i}))">พิมพ์คำขอ</button><button class="btn ghost sm" onclick="go('reg','${esc(x.p.projNo)}')">ดูโครงการ</button></td></tr>`);
+  const rows=L.map(x=>`<tr><td>${pnm42(x.p)}</td><td><b>${esc(x.r.type)}</b><div style="font-size:12.5px;white-space:pre-line">${esc(crDetail(x.r))}</div>${crFileLinks(x.r)}</td><td class="nowrap">${x.r.at?fmtDate(isoL(new Date(x.r.at))):'-'}</td><td>${rqPill42(x.r.status)}${x.r.decision?`<div class="mt-h">มติครั้งที่ ${esc(x.r.decision.meetingNo||'-')}</div>`:''}</td><td class="nowrap">${ROLE==='admin'&&x.r.status==='รออนุมัติ'?`<button class="btn primary sm" onclick="openRenew('${esc(x.p.projNo)}',${x.i})">บันทึกมติ</button>`:''}${ROLE==='admin'&&x.r.status==='รอดำเนินการใน CUERP'&&holdPend(x.p).length?`<button class="btn primary sm" onclick="holdDlg('${esc(x.p.projNo)}',0)">แนบรายงานการประชุม</button>`:''}<button class="btn ghost sm" onclick="doPrint(crReport('${esc(x.p.projNo)}',${x.i}))">พิมพ์คำขอ</button><button class="btn ghost sm" onclick="go('reg','${esc(x.p.projNo)}')">ดูโครงการ</button></td></tr>`);
   const neu=rqPickBox42(sel,arg);
   return head42('คำขอเปลี่ยนแปลง','ช่วงที่ 2 ระหว่างดำเนินโครงการ · ยื่นต่อคณะกรรมการบริหาร และติดตามผล · ขอปิดโครงการอยู่ที่เมนู "ปิดโครงการ"')+
   `<div class="panel p42" id="rq42box"><div class="panel-h"><h2>ยื่นคำขอใหม่</h2></div>${neu}</div>
